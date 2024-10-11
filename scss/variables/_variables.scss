@@ -1,0 +1,158 @@
+@use '../functions/px-to-rem' as *;
+
+$noglobal: true !default;
+$prefix: 'ul-' !default;
+$body-font-family: 'Open Sans', 'Segoe UI', 'Helvetica Neue', 'Helvetica',
+  'Arial', sans-serif;
+$line-height: 1.4;
+
+/* Background colours */
+$background-body: #fafaf9 !default;
+$background-contrast: #595958 !default;
+$background-placeholder: #f2f0f0 !default;
+$background-surface: #ebebea !default;
+
+/* Border colours */
+$border-contrast: #59595a !default;
+$border-primary: #d3d3d3 !default;
+
+/* Semantics colours */
+$success: #146615 !default;
+$success-hover: #0d470e !default;
+$success-light: #eaf0e9 !default;
+$success-pressed: #093308 !default;
+
+// warning colours
+$warning: #ffa700 !default;
+$warning-hover: #eb9a25 !default;
+$warning-light: #fff4d6 !default;
+$warning-pressed: #d18820 !default;
+
+// danger colours
+$danger: #e12d33 !default;
+$danger-hover: #c01b21 !default;
+$danger-light: #fdf0f2 !default;
+$danger-pressed: #931519 !default;
+
+// info colours
+$info: #096072 !default;
+$info-hover: #054e5d !default;
+$info-light: #e7f4f7 !default;
+$info-pressed: #033d48 !default;
+
+/* Data series colours */
+$series-completed: #88929c !default;
+$series-critical: #ec001b !default;
+$series-done: #0d7c8a !default;
+$series-high: #fe7f21 !default;
+$series-progress: #ffbe2c !default;
+$series-total: #c2c2c7 !default;
+
+/* Grey shades */
+$gray-2: #fafafa !default;
+$gray-4: #f5f5f5 !default;
+$gray-8: #ebebeb !default;
+$gray-10: #e6e6e6 !default;
+$gray-20: #ccc !default;
+$gray-30: #b3b3b3 !default;
+$gray-40: #999 !default;
+$gray-70: #4d4d4d !default;
+$gray-90: #1a1a1a !default;
+
+/* Shades of green */
+$green-1: #238424 !default;
+$green-2: #0d470e !default;
+$green-3: #093308 !default;
+$green-4: rgb(35 132 36 / 50%) !default;
+
+/* Shades of blue */
+$blue-1: #005999 !default;
+
+/* Control colours */
+$primary: #01518a !default;
+$primary-disabled: rgb(1 81 138 / 50%) !default;
+$primary-hover: #003357 !default;
+$primary-light: #ecf5fc !default;
+$primary-pressed: #001524 !default;
+
+// secondary colours
+$secondary: #e6e6e6 !default;
+$secondary-disabled: rgb(230 230 230 / 50%) !default;
+$secondary-hover: #ccc !default;
+$secondary-pressed: #999 !default;
+
+// tertiary colours
+$tertiary: #fffffe !default;
+$tertiary-disabled: rgb(255 255 255 / 50%) !default;
+$tertiary-hover: #000003 !default;
+$tertiary-pressed: #cccccd !default;
+
+/* Text colours */
+$text-focus: #000001 !default;
+$text-hover-focus: #0a99ff !default;
+$text-link: #01518a !default;
+$text-primary: #3e3e3e !default;
+
+/* UL brand colours */
+$ul-black: #000 !default;
+$ul-red: #ca0123 !default;
+$ul-red-disabled: #dba1aa !default;
+$ul-red-hover: #9b011b !default;
+$ul-red-light: #f7d9de !default;
+$ul-red-pressed: #6e0113 !default;
+$ul-white: #fff !default;
+
+// Temporary patch until colors are published on https://designsystem.ul.com
+$ul-red-hover: #9b011b !default;
+$ul-red-light: #f7d9de !default;
+$ul-red-disabled: #dba1aa !default;
+$ul-red-pressed: #6e0113 !default;
+$ul-red: #ca0123 !default;
+
+/* button */
+$border-radius: pxtorem(3);
+$border-width: pxtorem(1);
+$btn-padding-vertical: pxtorem(8);
+$btn-padding-horizontal: pxtorem(16);
+$btn-padding-no-label: pxtorem(8);
+$btn-min-height: pxtorem(40);
+$btn-min-height-small: pxtorem(32);
+$btn-padding-with-icon: pxtorem(12);
+
+/* font */
+$font-weight: 600;
+$font-size-small: pxtorem(14);
+$font-size-medium: pxtorem(18);
+
+
+/* Line height */
+$line-height-small: pxtorem(16);
+$line-height-medium: pxtorem(24);
+
+/* Spacing */
+$spacing-sm: 0.5rem;
+$spacing-md: 1rem;
+$spacing-lg: 2rem;
+$spacing-xl: 4rem;
+
+/* Form */
+$form-border-size: $border-width;
+$form-horizontal-padding: $spacing-md * 0.75;
+$form-vertical-padding: $spacing-md * 0.75;
+
+/* Breakpoints */
+$breakpoints: (
+  sm: 575px,
+  // 30rem, phone
+  md: 768px,
+  // 48rem, tablet
+  lg: 989px,
+  // 62rem, desktop
+  xl: 1200px // 75rem, widescreen
+);
+$breakpoint-dictionary: (
+  sm: 'mobile',
+  md: 'tablet',
+  lg: 'desktop',
+  xl: 'widescreen'
+);

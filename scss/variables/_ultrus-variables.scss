@@ -1,0 +1,22 @@
+@use '../functions/px-to-rem' as *;
+
+/* button */
+$border-radius: pxtorem(100);
+$border-width: pxtorem(1);
+$btn-padding-vertical: pxtorem(8);
+$btn-padding-horizontal: pxtorem(24);
+$btn-padding-horizontal-with-icons: pxtorem(16);
+$btn-padding-vertical-small: pxtorem(8);
+$btn-padding-horizontal-small: pxtorem(12);
+$btn-padding-no-label: pxtorem(8);
+$btn-min-height: pxtorem(40);
+$btn-min-height-small: pxtorem(32);
+
+/* font wheight */
+$font-weight: 500;
+$font-size-small: pxtorem(12);
+$font-size-medium: pxtorem(14);
+
+/* Line height */
+$line-height-small: pxtorem(16);
+$line-height-medium: pxtorem(20);

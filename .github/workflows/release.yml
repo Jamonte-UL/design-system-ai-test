@@ -1,0 +1,96 @@
+# This script requires a Personal access token to be created. The token
+# should be added as a repository secret called "RELEASE_PLEASE" under
+# https://github.com/OWNER/REPO/settings/secrets/actions
+#
+# NB: Fine grained PATs do NOT work, only classic PATs work at this time
+# The permissions required are:
+# repo
+# write-packages (for writing to the github registry)
+
+name: Release Please
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  release-please:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          registry-url: 'https://npm.pkg.github.com'
+          always-auth: true
+
+      - name: Install npm packages
+        run: yarn --frozen-lockfile
+
+      - name: Build package
+        run: yarn build
+
+      - name: Release Please
+        uses: googleapis/release-please-action@v4
+        id: release
+        with:
+          token: ${{secrets.REPO_TOKEN}}
+
+      - name: Report ref
+        if: ${{ steps.release.outputs.release_created  == 'true' }}
+        run: echo ${{ steps.release.outputs.tag_name }}
+
+      # Publish to Github's NPM registry
+      - name: Publish to Github NPM registry
+        if: ${{ steps.release.outputs.release_created  == 'true' }}
+        id: create_release
+        run: |
+          echo "Starting the publish process..."
+          if yarn publish --access public dist; then
+            echo "Publish successful!"
+          else
+            echo "Publish failed!" >&2
+            exit 1
+          fi
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # zip the dist folder and store it as a release asset
+      - name: Compress dist folder with zip
+        if: ${{ steps.release.outputs.release_created  == 'true' }}
+        run: |
+          echo "Starting the zip process..."
+          if cd dist && zip -r ../release.zip ./*; then
+            echo "zip successful!"
+          else
+            echo "zip failed!" >&2
+            exit 1
+          fi
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Upload the zip file to the release 
+      - name: Upload Zip into GitHub assets
+        if: ${{ steps.release.outputs.release_created  == 'true' }}
+        uses: actions/upload-release-asset@v1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          upload_url: ${{ steps.release.outputs.upload_url }}
+          asset_path: ./release.zip
+          asset_name: ${{ steps.release.outputs.tag_name }}.zip
+          asset_content_type: application/zip
+
+      # Publish Storybook 
+      - name: Publish documentation
+        if: ${{ steps.release.outputs.release_created  == 'true' }}
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: './dist-storybook/sb'

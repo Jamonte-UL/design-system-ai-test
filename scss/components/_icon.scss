@@ -1,0 +1,62 @@
+@use '../variables/variables';
+
+@font-face {
+  font-family: 'Material Symbols Filled';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../assets/fonts/MaterialSymbolsFilled/woff2/Material_Symbols_Filled-400.woff2') format('woff2'), url('../assets/fonts/MaterialSymbolsFilled/ttf/Material_Symbols_Filled-400.ttf') format('truetype');
+}
+
+$icon-themes: (
+  danger: variables.$danger,
+  warning: variables.$warning,
+  success: variables.$success,
+  info: variables.$info,
+  inactive: variables.$secondary-hover,
+);
+$icon-sizes: (
+  small: pxtorem(16),
+  medium: pxtorem(24),
+  large: pxtorem(32),
+);
+$padded-icon-sizes: (
+  small: pxtorem(8),
+  medium: pxtorem(16),
+  large: pxtorem(24),
+);
+
+#{variables.$prefix}icon {
+  direction: ltr;
+  display: inline-block;
+  /* stylelint-disable-next-line font-family-no-missing-generic-family-keyword */
+  font-family: 'Material Symbols Filled';
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 1;
+  text-transform: none;
+  white-space: nowrap;
+  word-wrap: normal;
+
+  @each $key, $value in $icon-themes {
+    &.#{$key} {
+      color: $value;
+    }
+  }
+
+  @each $key, $value in $icon-sizes {
+    &.#{$key} {
+      font-size: $value;
+    }
+  }
+
+  &.padded {
+    padding: pxtorem(4);
+
+    @each $key, $value in $padded-icon-sizes {
+      &.#{$key} {
+        font-size: $value;
+      }
+    }
+  }
+}
