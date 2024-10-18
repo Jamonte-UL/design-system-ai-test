@@ -25,13 +25,16 @@ jobs:
           node-version: 20
 
       - name: Install npm packages
-        run: yarn --frozen-lockfile
+        run: yarn install
 
       - name: Check stylelint
         run: yarn stylelint
 
       - name: Build package
         run: yarn build
+
+      - name: Build Storybook
+        run: yarn build-storybook
 
       - name: Run Chromatic
         uses: chromaui/action@latest

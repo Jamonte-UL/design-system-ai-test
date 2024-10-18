@@ -1,0 +1,93 @@
+@use 'sass:map';
+@use '../variables/variables';
+@use '../variables/palette';
+@use '../functions/px-to-rem';
+
+$avatar-sizes: (
+  'tiny': (
+    'size': pxtorem(24),
+    'fontSize': pxtorem(12)
+  ),
+  'small': (
+    'size': pxtorem(32),
+    'fontSize': pxtorem(14)
+  ),
+  'medium': (
+    'size': pxtorem(40),
+    'fontSize': pxtorem(18)
+
+  ),
+  'large': (
+    'size': pxtorem(56),
+    'fontSize': pxtorem(18)
+  )
+);
+
+#{variables.$prefix}avatar {
+  align-items: center;
+  background-color: var(--avatar-brand);
+  border-radius: pxtorem(160);
+  box-sizing: content-box;
+  color: palette.$brand-ul-white;
+  cursor: default;
+  display: flex;
+  font-family: var(--apphead-font-family);
+  font-weight: var(--font-weight);
+  justify-content: center;
+  min-width: pxtorem(24);
+  position: relative;
+  width: pxtorem(40);
+
+  @each $name, $avt in $avatar-sizes {
+    &.#{variables.$prefix}avt-#{$name} {
+      font-size: map.get($avt, 'fontSize');
+      height: map.get($avt, 'size');
+      width: map.get($avt, 'size');
+    }
+  }
+
+  &.-initials {
+    background-color: var(--avatar-team) !important;
+    color: var(--avatar-team-text) !important;
+  }
+
+  &.-initials-1 {
+    background-color: var(--avatar-team-1) !important;
+    color: var(--avatar-team-1-text) !important;
+  }
+
+  &.-initials-2 {
+    background-color: var(--avatar-team-2) !important;
+    color: var(--avatar-team-2-text) !important;
+  }
+
+  &.-initials-3 {
+    background-color: var(--avatar-team-3) !important;
+    color: var(--avatar-team-3-text) !important;
+  }
+
+  &.-initials-4 {
+    background-color: var(--avatar-team-4) !important;
+    color: var(--avatar-team-4-text) !important;
+  }
+
+  &.-initials-5 {
+    background-color: var(--avatar-team-5) !important;
+    color: var(--avatar-team-5-text) !important;
+  }
+
+  &.-initials-6 {
+    background-color: var(--avatar-team-6) !important;
+    color: var(--avatar-team-6-text) !important;
+  }
+
+  &.-initials-7 {
+    background-color: var(--avatar-team-7) !important;
+    color: var(--avatar-team-7-text) !important;
+  }
+
+  &.-initials-8 {
+    background-color: var(--avatar-team-8) !important;
+    color: var(--avatar-team-8-text) !important;
+  }
+}

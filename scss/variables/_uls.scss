@@ -1,5 +1,5 @@
 @use './variables';
-@use './palette' ;
+@use './palette';
 
 :root,
 .uls {
@@ -73,7 +73,7 @@
   --btn-primary-padding-with-icons: #{variables.$btn-padding-vertical
     variables.$btn-padding-horizontal};
   --btn-primary-padding-small: #{variables.$btn-padding-vertical
-      variables.$btn-padding-horizontal};
+    variables.$btn-padding-horizontal};
   --btn-primary-icon-padding: #{variables.$btn-padding-with-icon};
 
   /* secondary button */
@@ -97,7 +97,7 @@
   --btn-secondary-padding-with-icons: #{variables.$btn-padding-vertical
     variables.$btn-padding-horizontal};
   --btn-secondary-padding-small: #{variables.$btn-padding-vertical
-      variables.$btn-padding-horizontal};
+    variables.$btn-padding-horizontal};
   --btn-secondary-icon-padding: #{variables.$btn-padding-with-icon};
 
   /* tertiary button */
@@ -121,7 +121,7 @@
   --btn-tertiary-padding-with-icons: #{variables.$btn-padding-vertical
     variables.$btn-padding-horizontal};
   --btn-tertiary-padding-small: #{variables.$btn-padding-vertical
-      variables.$btn-padding-horizontal};
+    variables.$btn-padding-horizontal};
   --btn-tertiary-icon-padding: #{variables.$btn-padding-with-icon};
 
   /* alternative button */
@@ -145,7 +145,7 @@
   --btn-alternative-padding-with-icons: #{variables.$btn-padding-vertical
     variables.$btn-padding-horizontal};
   --btn-alternative-padding-small: #{variables.$btn-padding-vertical
-      variables.$btn-padding-horizontal};
+    variables.$btn-padding-horizontal};
   --btn-alternative-icon-padding: #{variables.$btn-padding-with-icon};
 
   /* save button */
@@ -169,7 +169,7 @@
   --btn-save-padding-with-icons: #{variables.$btn-padding-vertical
     variables.$btn-padding-horizontal};
   --btn-save-padding-small: #{variables.$btn-padding-vertical
-      variables.$btn-padding-horizontal};
+    variables.$btn-padding-horizontal};
   --btn-save-icon-padding: #{variables.$btn-padding-with-icon};
   
   /* delete button */
@@ -193,8 +193,10 @@
   --btn-delete-padding-with-icons: #{variables.$btn-padding-vertical
     variables.$btn-padding-horizontal};
   --btn-delete-padding-small: #{variables.$btn-padding-vertical
-      variables.$btn-padding-horizontal};
+    variables.$btn-padding-horizontal};
   --btn-delete-icon-padding: #{variables.$btn-padding-with-icon};
+  
+  /* other button variables */
   --btn-border-radius: #{variables.$border-radius};
   --font-weight: #{variables.$font-weight};
   --btn-padding-vertical: #{variables.$btn-padding-vertical};
@@ -210,4 +212,25 @@
   --btn-min-height-small: #{variables.$btn-min-height-small};
   --btn-padding-small: #{variables.$btn-padding-vertical
     variables.$btn-padding-horizontal};
+  
+    /* avatar */
+  --avatar-team: #{palette.$neutral-neutral-gray-70};
+  --avatar-team-text: #{palette.$neutral-neutral-gray-20};
+  --avatar-brand: #{palette.$brand-ul-red};
+  --avatar-team-1: #{palette.$master-color-brown-1};
+  --avatar-team-1-text: #{palette.$brand-ul-white};
+  --avatar-team-2: #{palette.$master-color-brown-2};
+  --avatar-team-2-text: #{palette.$brand-ul-white};
+  --avatar-team-3: #{palette.$master-color-brown-3};
+  --avatar-team-3-text: #{palette.$brand-ul-white};
+  --avatar-team-4: #{palette.$master-color-brown-4};
+  --avatar-team-4-text: #{palette.$brand-ul-black};
+  --avatar-team-5: #{palette.$master-color-green-2};
+  --avatar-team-5-text: #{palette.$brand-ul-black};
+  --avatar-team-6: #{palette.$master-color-green-1};
+  --avatar-team-6-text: #{palette.$brand-ul-white};
+  --avatar-team-7: #{palette.$master-color-green-3};
+  --avatar-team-7-text: #{palette.$brand-ul-black};
+  --avatar-team-8: #{palette.$master-color-blue-1};
+  --avatar-team-8-text: #{palette.$brand-ul-black};
 }

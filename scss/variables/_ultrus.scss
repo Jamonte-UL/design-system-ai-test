@@ -72,10 +72,10 @@
   --btn-primary-padding-with-icons: #{ultrus-variables.$btn-padding-vertical-small
     ultrus-variables.$btn-padding-horizontal-with-icons};
   --btn-primary-padding-small: #{ultrus-variables.$btn-padding-vertical-small
-      ultrus-variables.$btn-padding-horizontal-small};
+    ultrus-variables.$btn-padding-horizontal-small};
   --btn-primary-icon-padding: #{ultrus-variables.$btn-padding-horizontal-small};
-  
-  /* secondary button */  
+
+  /* secondary button */
   --btn-secondary-background: #{palette.$master-transparent-white};
   --btn-secondary-background-hover: #{palette.$ultrus-secondary-background};
   --btn-secondary-background-active: #{palette.$ultrus-secondary-background};
@@ -96,9 +96,9 @@
   --btn-secondary-padding-with-icons: #{ultrus-variables.$btn-padding-vertical-small
     ultrus-variables.$btn-padding-horizontal-with-icons};
   --btn-secondary-padding-small: #{ultrus-variables.$btn-padding-vertical-small
-      ultrus-variables.$btn-padding-horizontal-small};
+    ultrus-variables.$btn-padding-horizontal-small};
   --btn-secondary-icon-padding: #{ultrus-variables.$btn-padding-horizontal-small};
-  
+
   /* tertiary button */
   --btn-tertiary-background: #{palette.$master-transparent-white};
   --btn-tertiary-background-hover: #{palette.$ultrus-secondary-background};
@@ -120,9 +120,9 @@
   --btn-tertiary-padding-with-icons: #{ultrus-variables.$btn-padding-vertical-small
     ultrus-variables.$btn-padding-horizontal-small};
   --btn-tertiary-padding-small: #{ultrus-variables.$btn-padding-vertical-small
-      ultrus-variables.$btn-padding-horizontal-small};
+    ultrus-variables.$btn-padding-horizontal-small};
   --btn-tertiary-icon-padding: #{ultrus-variables.$btn-padding-horizontal-small};
-  
+
   /* alternative button */
   --btn-alternative-background: #{palette.$ultrus-alternative};
   --btn-alternative-background-hover: #{palette.$ultrus-alternative-hover};
@@ -144,9 +144,9 @@
   --btn-alternative-padding-with-icons: #{ultrus-variables.$btn-padding-vertical-small
     ultrus-variables.$btn-padding-horizontal-with-icons};
   --btn-alternative-padding-small: #{ultrus-variables.$btn-padding-vertical-small
-      ultrus-variables.$btn-padding-horizontal-small};
+    ultrus-variables.$btn-padding-horizontal-small};
   --btn-variables-icon-padding: #{ultrus-variables.$btn-padding-horizontal-small};
-  
+
   /* save button */
   --btn-save-background: #{palette.$ultrus-positive};
   --btn-save-background-hover: #{palette.$ultrus-positive-hover};
@@ -168,9 +168,9 @@
   --btn-save-padding-with-icons: #{ultrus-variables.$btn-padding-vertical-small
     ultrus-variables.$btn-padding-horizontal-with-icons};
   --btn-save-padding-small: #{ultrus-variables.$btn-padding-vertical-small
-      ultrus-variables.$btn-padding-horizontal-small};
+    ultrus-variables.$btn-padding-horizontal-small};
   --btn-save-icon-padding: #{ultrus-variables.$btn-padding-horizontal-small};
-  
+
   /* delete button */
   --btn-delete-background: #{palette.$ultrus-destructive};
   --btn-delete-background-hover: #{palette.$ultrus-destructive-8};
@@ -192,8 +192,10 @@
   --btn-delete-padding-with-icons: #{ultrus-variables.$btn-padding-vertical-small
     ultrus-variables.$btn-padding-horizontal-with-icons};
   --btn-delete-padding-small: #{ultrus-variables.$btn-padding-vertical-small
-      ultrus-variables.$btn-padding-horizontal-small};
+    ultrus-variables.$btn-padding-horizontal-small};
   --btn-delete-icon-padding: #{ultrus-variables.$btn-padding-horizontal-small};
+
+  /* other button variables */
   --btn-border-radius: #{ultrus-variables.$border-radius};
   --font-weight: #{ultrus-variables.$font-weight};
   --btn-padding-vertical: #{ultrus-variables.$btn-padding-vertical};
@@ -209,4 +211,25 @@
   --btn-min-height-small: #{ultrus-variables.$btn-min-height-small};
   --btn-padding-small: #{ultrus-variables.$btn-padding-vertical-small
     ultrus-variables.$btn-padding-horizontal};
+    
+  /* avatar */
+  --avatar-team: #{palette.$neutral-neutral-gray-70};
+  --avatar-team-text: #{palette.$neutral-neutral-gray-20};
+  --avatar-brand: #{palette.$brand-ul-dark-red};
+  --avatar-team-1: #{palette.$ultrus-aqua};
+  --avatar-team-1-text: #{palette.$brand-ul-white};
+  --avatar-team-2: #{palette.$ultrus-sky-blue};
+  --avatar-team-2-text: #{palette.$brand-ul-white};
+  --avatar-team-3: #{palette.$ultrus-atumn};
+  --avatar-team-3-text: #{palette.$brand-ul-white};
+  --avatar-team-4: #{palette.$ultrus-camel};
+  --avatar-team-4-text: #{palette.$brand-ul-white};
+  --avatar-team-5: #{palette.$ultrus-coral};
+  --avatar-team-5-text: #{palette.$brand-ul-white};
+  --avatar-team-6: #{palette.$ultrus-moss};
+  --avatar-team-6-text: #{palette.$brand-ul-white};
+  --avatar-team-7: #{palette.$ultrus-steel-blue};
+  --avatar-team-7-text: #{palette.$brand-ul-white};
+  --avatar-team-8: #{palette.$ultrus-orange};
+  --avatar-team-8-text: #{palette.$brand-ul-white};
 }

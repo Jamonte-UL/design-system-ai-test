@@ -7,3 +7,4 @@ package-lock.json
 .yarnrc.yml
 *storybook.log
 *build-storybook.log
+*storybook-static

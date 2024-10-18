@@ -6,8 +6,6 @@ const meta = {
   title: 'Components/Icon',
   tags: ['autodocs'],
   render: (args) => {
-    // You can either use a function to create DOM elements or use a plain html string!
-    // return `<div>${label}</div>`;
     return createIcon(args);
   },
   argTypes: {
