@@ -232,4 +232,9 @@
   --avatar-team-7-text: #{palette.$brand-ul-white};
   --avatar-team-8: #{palette.$ultrus-orange};
   --avatar-team-8-text: #{palette.$brand-ul-white};
+
+    /* card */
+    --card-border: #{pxtorem(1)} solid #{palette.$neutral-neutral-gray-50};
+    --card-border-radius: #{ultrus-variables.$card-border-radius};
+    --card-drop-shadow: #{palette.$ultrus-drop-shadow-card};
 }

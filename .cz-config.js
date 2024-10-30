@@ -19,6 +19,7 @@ module.exports = {
   scopes: [
     { name: 'avatar' },
     { name: 'button' },
+    { name: 'card' },
     { name: 'icon' },
     { name: 'header' },
     { name: 'config' },

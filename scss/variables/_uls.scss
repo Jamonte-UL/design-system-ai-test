@@ -233,4 +233,9 @@
   --avatar-team-7-text: #{palette.$brand-ul-black};
   --avatar-team-8: #{palette.$master-color-blue-1};
   --avatar-team-8-text: #{palette.$brand-ul-black};
+
+  /* card */
+  --card-border: #{pxtorem(1)} solid #{palette.$neutral-neutral-gray-50};
+  --card-border-radius: none;
+  --card-drop-shadow: none;
 }
