@@ -1,0 +1,52 @@
+@use 'sass:map';
+@use '../variables/palette';
+@use '../variables/variables';
+
+$tabs-sizes: (
+  'medium': (
+    font-size: pxtorem(14),
+    font-weight: 400,
+    height: pxtorem(32),
+    padding: pxtorem(8) pxtorem(16)
+  ),
+  'large': (
+    font-size: pxtorem(16),
+    font-weight: 400,
+    height: pxtorem(40),
+    padding: pxtorem(8) pxtorem(16)
+  )
+);
+
+.#{variables.$prefix}nav {
+  font-family: var(--apphead-font-family);
+  font-size: pxtorem(16);
+
+  &__item {
+    align-items: center;
+    border-bottom: pxtorem(3) solid variables.$gray-8;
+    box-sizing: border-box;
+    cursor: pointer;
+    display: flex;
+    height: pxtorem(40);
+  }
+
+  &__item:focus {
+    border: pxtorem(1) solid variables.$text-hover-focus;
+  }
+
+  &__item-active {
+    border-bottom: pxtorem(3) solid var(--apphead-tab-nav-active-border);
+  }
+
+  &__group {
+    align-items: center;
+    background: variables.$gray-8;
+    column-gap: pxtorem(16);
+    display: flex;
+    padding: 0 pxtorem(24);
+  }
+
+  &__content {
+    padding: pxtorem(16);
+  }
+}

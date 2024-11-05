@@ -1,0 +1,71 @@
+@use 'sass:map';
+@use '../variables/palette';
+@use '../variables/variables';
+
+$tabs-sizes: (
+  'medium': (
+    font-size: pxtorem(14),
+    height: pxtorem(32),
+    height-active: pxtorem(36)
+  ),
+  'large': (
+    font-size: pxtorem(16),
+    height: pxtorem(40),
+    height-active: pxtorem(44)
+  )
+);
+
+.#{variables.$prefix}tabs {
+  font-family: var(--tabs-font-family);
+  font-weight: 400;
+  height: pxtorem(200);
+  
+  @each $size, $settings in $tabs-sizes {
+    &.-#{$size} {
+      font-size: map.get($settings, "font-size");
+    }
+
+    &__item {
+      align-items: center;
+      background: variables.$gray-8;
+      box-sizing: border-box;
+      cursor: pointer;
+      display: flex;
+      padding: pxtorem(8) pxtorem(16);
+
+      &--#{$size} {
+        height: map.get($settings, "height");
+      }
+    }
+
+    &__item-active {  
+      &--#{$size} {
+        height: map.get($settings, "height-active");
+      }
+    }
+  }
+
+  &__group {
+    display: flex;
+    width: fit-content;
+  }
+
+  &__item:focus {
+    border: pxtorem(1) solid variables.$text-hover-focus;
+  }
+
+  &__item-active {
+    background: variables.$ul-white;
+    border-top: pxtorem(4) solid var(--apphead-tab-nav-active-border);
+    margin-top: pxtorem(-4);
+  }
+
+  &__content {
+    padding: pxtorem(16);
+  }
+}
+
+.-dividers.#{variables.$prefix}tabs__group {
+  background-color: palette.$neutral-neutral-gray-60;
+  column-gap: pxtorem(1);
+}

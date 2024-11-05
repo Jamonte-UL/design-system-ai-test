@@ -22,6 +22,7 @@ module.exports = {
     { name: 'card' },
     { name: 'icon' },
     { name: 'header' },
+    { name: 'tabs' },
     { name: 'config' },
     { name: 'core' },
     { name: 'docs' },
