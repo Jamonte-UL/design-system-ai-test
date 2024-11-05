@@ -3,8 +3,8 @@ import type { Meta, StoryObj } from '@storybook/html';
 
 function getToolIcon(args, iconName, tooltip) {
   if (args.icons && args.icons.includes(tooltip)) {
-    return `<button type="button" class="btn-tertiary btn-small" id="${iconName}">
-              <ul-icon class="small">${iconName}</ul-icon> 
+    return `<button type="button" class="btn-tertiary btn-medium" id="${iconName}">
+              <ul-icon class="medium">${iconName}</ul-icon> 
             </button>`;
   }
   return '';
@@ -59,8 +59,8 @@ const meta = {
         <div class="ul-application-header__left">
           <div class='ul-application-header__logo'></div>
           <span class="ul-application-header__separator"></span>
-          <button type="button"  class="btn-tertiary btn-small">
-            <ul-icon class="small">apps</ul-icon> 
+          <button type="button"  class="btn-tertiary btn-medium">
+            <ul-icon class="medium">apps</ul-icon> 
           </button>
           <h1 class="ul-application-header__appname"><a href="#">OneUL - Design System</a></h1>
         </div>

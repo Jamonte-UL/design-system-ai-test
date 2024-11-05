@@ -4,6 +4,7 @@
 @use '../mixins/breakpoint';
 
 $header-gap-8: pxtorem(8);
+$header-gap-12: pxtorem(12);
 
 .#{variables.$prefix}application-header {
   align-items: center;
@@ -36,7 +37,7 @@ $header-gap-8: pxtorem(8);
     background-image: var(--apphead-logo);
     background-repeat: no-repeat;
     background-size: contain;
-    display: flex;
+    display: inherit;
     height: var(--apphead-logo-height);
     justify-content: flex-end;
     width: var(--apphead-logo-width);
@@ -59,7 +60,7 @@ $header-gap-8: pxtorem(8);
 
   &__center {
     align-items: center;
-    display: flex;
+    display: inherit;
     flex: 1;
     gap: 0;
     justify-content: center;
@@ -75,12 +76,17 @@ $header-gap-8: pxtorem(8);
 
   &__left {
     align-items: center;
-    display: flex;
+    display: inherit;
     gap: 0;
-    justify-content: center;
 
     &:has(:nth-child(2)) {
       gap: $header-gap-8;
+    }
+
+    @media (max-width: map.get($breakpoints, 'md')) {
+      &:has(:nth-child(2)) {
+        gap: $header-gap-12;
+      }
     }
   }
 
@@ -104,45 +110,50 @@ $header-gap-8: pxtorem(8);
 
   &__right {
     align-items: center;
-    display: flex;
+    display: inherit;
     flex-grow: 0;
     gap: 0;
     justify-content: flex-end;
 
-    @media (max-width: map.get($breakpoints, 'md')) {
-      flex-grow: 1;
-    }
-
     &:has(:nth-child(2)) {
       gap: $header-gap-8;
+    }
+
+    @media (max-width: map.get($breakpoints, 'md')) {
+      flex-grow: 1;
+
+      &:has(:nth-child(2)) {
+        gap: $header-gap-12;
+      }
     }
   }
 
   button.btn-tertiary {
     color: var(--apphead-button-color);
+    justify-content: center;
+    min-width: 2.5rem;
+    width: auto;
 
     &:hover {
-      color: var(--btn-tertiary-text-color-hover);
+      background-color: var(--apphead-button-active-state);
+      box-shadow: none;
+      color: var(--apphead-button-color);
     }
 
     &:active {
-      color: var(--btn-tertiary-text-color-active);
-    }
-
-    &:active:hover {
-      color: var(--btn-tertiary-text-color-hover);
-    }
-
-    &:focus:hover {
-      color: var(--btn-tertiary-text-color-hover);
+      background-color: var(--apphead-button-active-state);
+      box-shadow: none;
+      color: var(--apphead-button-color);
     }
 
     &:disabled {
-      color: var(-btn-tertiary-text-color-disabled);
+      background-color: palette.$brand-ul-white;
+      color: var(--apphead-button-color);
     }
 
     &:focus {
-      color: var(--btn-tertiary-text-color-focus);
+      background-color: palette.$brand-ul-white;
+      color: var(--apphead-button-color);
     }
   }
 }

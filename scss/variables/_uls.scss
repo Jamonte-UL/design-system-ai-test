@@ -21,7 +21,8 @@
   --apphead-appname-font-weight: 500;
   --apphead-appname-font-size: #{pxtorem(20)};
   --apphead-button-color: #{palette.$neutral-neutral-gray-20};
-  --apphead-tab-nav-active-border: #ca0123;
+  --apphead-tab-nav-active-border: #{palette.$brand-ul-red};
+  --apphead-button-active-state: #{palette.$brand-ul-white};
 
   /* primary button */
   --btn-primary-background: #{palette.$master-primary-primary-blue};
