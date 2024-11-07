@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.1.0...design-system-v3.2.0) (2024-11-07)
+
+
+### Features
+
+* **alerts:** added inline alert ([#13](https://github.com/Underwriters-Labs/design-system/issues/13)) ([e1a8e2f](https://github.com/Underwriters-Labs/design-system/commit/e1a8e2f7ab59dd5ce8e4f748d2887b72a9a5978c))
+
 ## [3.1.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.0.0...design-system-v3.1.0) (2024-11-07)
 
 
