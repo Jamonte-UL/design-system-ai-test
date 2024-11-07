@@ -1,6 +1,6 @@
 {
   "name": "design-system",
-  "version": "3.2.1",
+  "version": "3.2.2",
   "description": "UL design system",
   "main": "index.css",
   "scripts": {

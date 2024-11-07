@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.2](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.2.1...design-system-v3.2.2) (2024-11-07)
+
+
+### Bug Fixes
+
+* **config:** package json fix ([#19](https://github.com/Underwriters-Labs/design-system/issues/19)) ([f3a8461](https://github.com/Underwriters-Labs/design-system/commit/f3a84619080610c7398b2d5062cf94675ca75b35))
+
 ## [3.2.1](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.2.0...design-system-v3.2.1) (2024-11-07)
 
 
