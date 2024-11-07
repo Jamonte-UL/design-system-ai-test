@@ -21,7 +21,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/underwriters-labs/design-system.git"
+    "url": "git+https://github.com/underwriters-labs/design-system.git"
   },
   "author": "UL Solutions",
   "license": "ISC",
