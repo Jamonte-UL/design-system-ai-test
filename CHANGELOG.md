@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.1](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.2.0...design-system-v3.2.1) (2024-11-07)
+
+
+### Bug Fixes
+
+* **config:** amended fix to release pipelinne ([#17](https://github.com/Underwriters-Labs/design-system/issues/17)) ([b4a73f9](https://github.com/Underwriters-Labs/design-system/commit/b4a73f9ed1305650b2cae06ad71a29b76b2c4c07))
+
 ## [3.2.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.1.0...design-system-v3.2.0) (2024-11-07)
 
 
