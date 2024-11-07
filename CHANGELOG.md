@@ -1,0 +1,16 @@
+# Changelog
+
+## [3.1.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.0.0...design-system-v3.1.0) (2024-11-07)
+
+
+### Features
+
+* **avatar:** avatar component added to library ([#5](https://github.com/Underwriters-Labs/design-system/issues/5)) ([68253f0](https://github.com/Underwriters-Labs/design-system/commit/68253f07a4ddbb8de11adc1752d46869d037b796))
+* **card:** added empy card component ([#7](https://github.com/Underwriters-Labs/design-system/issues/7)) ([0637cbe](https://github.com/Underwriters-Labs/design-system/commit/0637cbed186c46b0986fbf846d870b8911d19dfb))
+* **header:** header component added ([#8](https://github.com/Underwriters-Labs/design-system/issues/8)) ([110d856](https://github.com/Underwriters-Labs/design-system/commit/110d856269f6f3136338fea7c801b491c4d39529))
+* **tabs:** added tabs ([#4](https://github.com/Underwriters-Labs/design-system/issues/4)) ([d27127f](https://github.com/Underwriters-Labs/design-system/commit/d27127fae695031a970643f29a659bdea7d9130a))
+
+
+### Bug Fixes
+
+* **header:** amended adjustments to design changes ([#10](https://github.com/Underwriters-Labs/design-system/issues/10)) ([3a7c42f](https://github.com/Underwriters-Labs/design-system/commit/3a7c42f4d0ae2922783bf942854dc23835085eb6))
