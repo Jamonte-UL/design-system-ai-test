@@ -1,0 +1,64 @@
+@use 'sass:map';
+@use '../variables/palette';
+@use '../variables/variables';
+
+$alert-colors: (
+  'info': (
+    'backgroundColor': palette.$master-info-info-teal-light,
+    'iconColor': palette.$master-info-info-teal
+  ),
+  'warning': (
+    'backgroundColor': palette.$master-warning-warning-orange-light-2,
+    'iconColor': palette.$master-warning-warning-orange
+  ),
+  'critical': (
+    'backgroundColor': palette.$master-danger-danger-red-light,
+    'iconColor': palette.$master-danger-danger-red
+  ),
+  'success': (
+    'backgroundColor': palette.$master-success-success-green-light-2,
+    'iconColor': palette.$master-success-success-green
+  ),
+  'default': (
+    'backgroundColor': palette.$master-transparent-white,
+    'iconColor': palette.$master-transparent-black
+  )
+);
+
+.#{variables.$prefix}inline-alert {
+  box-shadow: 0 pxtorem(4) pxtorem(2) 0 palette.$inline-alert-drop-shadow-color;
+  display: flex;
+  font-family: 'Open Sans', sans-serif;
+  font-size: var(--btn-font-size-small);
+  font-weight: 400;
+  padding: pxtorem(8) pxtorem(8) pxtorem(8) pxtorem(16);
+  text-align: left;
+  width: pxtorem(298);
+
+  @each $key, $color in $alert-colors {
+    &.-#{$key} {
+      background-color: map.get($color, 'backgroundColor');
+      border-left: pxtorem(4) solid map.get($color, 'iconColor');
+
+      svg:first-child, i:first-child, ul-icon:first-child {
+        color: map.get($color, 'iconColor');
+        fill: map.get($color, 'iconColor');
+      }
+    }
+  }
+
+  &__text {
+    padding-left: pxtorem(16);
+    width: pxtorem(206);
+  }
+
+  &__action {
+    color: variables.$blue-1;
+    padding: 0 pxtorem(16);
+    text-decoration: underline;
+  }
+
+  svg:nth-child(2), i:nth-child(2), ul-icon:nth-child(2) {
+    color: palette.$master-transparent-black;
+  }
+}
