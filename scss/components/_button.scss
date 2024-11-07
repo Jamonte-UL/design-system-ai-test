@@ -2,7 +2,7 @@
 @use '../variables/variables';
 
 $button-colors: (
-  'btn-primary': (
+  'primary': (
     'background': var(--btn-primary-background),
     'background-hover': var(--btn-primary-background-hover),
     'background-active': var(--btn-primary-background-active),
@@ -25,7 +25,7 @@ $button-colors: (
     'opacity': var(--btn-primary-disabled-opacity),
     'icon-padding': var(--btn-primary-icon-padding)
   ),
-  'btn-secondary': (
+  'secondary': (
     'background': var(--btn-secondary-background),
     'background-hover': var(--btn-secondary-background-hover),
     'background-active': var(--btn-secondary-background-active),
@@ -48,7 +48,7 @@ $button-colors: (
     'opacity': var(--btn-secondary-disabled-opacity),
     'icon-padding': var(--btn-secondary-icon-padding)
   ),
-  'btn-tertiary': (
+  'tertiary': (
     'background': var(--btn-tertiary-background),
     'background-hover': var(--btn-tertiary-background-hover),
     'background-active': var(--btn-tertiary-background-active),
@@ -72,7 +72,7 @@ $button-colors: (
     'opacity': var(--btn-tertiary-disabled-opacity),
     'icon-padding': var(--btn-tertiary-icon-padding)
   ),
-  'btn-alternative': (
+  'alternative': (
     'background': var(--btn-alternative-background),
     'background-hover': var(--btn-alternative-background-hover),
     'background-active': var(--btn-alternative-background-active),
@@ -95,7 +95,7 @@ $button-colors: (
     'opacity': var(--btn-alternative-disabled-opacity),
     'icon-padding': var(--btn-alternative-icon-padding)
   ),
-  'btn-save': (
+  'save': (
     'background': var(--btn-save-background),
     'background-hover': var(--btn-save-background-hover),
     'background-active': var(--btn-save-background-active),
@@ -118,7 +118,7 @@ $button-colors: (
     'opacity': var(--btn-save-disabled-opacity),
     'icon-padding': var(--btn-save-icon-padding)
   ),
-  'btn-delete': (
+  'delete': (
     'background': var(--btn-delete-background),
     'background-hover': var(--btn-delete-background-hover),
     'background-active': var(--btn-delete-background-active),
@@ -143,7 +143,7 @@ $button-colors: (
   )
 );
 
-button {
+.#{variables.$prefix}button {
   align-items: center;
   border: none;
   border-radius: var(--btn-border-radius);
@@ -161,7 +161,7 @@ button {
   white-space: nowrap;
 
   @each $key, $color in $button-colors {
-    &.#{$key} {
+    &.-#{$key} {
       background-color: map.get($color, 'background');
       color: map.get($color, 'color');
       outline: map.get($color, 'border-color');
@@ -176,7 +176,7 @@ button {
         pointer-events: none;
       }
 
-      &.btn-small {
+      &.-small {
         font-size: var(--btn-font-size-small);
         line-height: var(--btn-line-height-small);
         min-height: var(--btn-min-height-small);
@@ -184,13 +184,13 @@ button {
       }
       
       // Add padding to the button when it has an icon on right
-      &:has(:nth-child(2):is(svg, i, ul-icon)) {
+      &:has(:nth-child(2):is(svg, i)) {
         padding-right: map.get($color, 'icon-padding');
       }
 
       // Add padding to the button when it has an icon on left
       &:has(:nth-child(2)) {
-        &:has(:first-child:is(svg, i, ul-icon)) {
+        &:has(:first-child:is(svg, i)) {
           padding-left: map.get($color, 'icon-padding');
         }
       }
@@ -202,7 +202,7 @@ button {
       }
 
       // Add styles when there is no text and icons are visible
-      &:has(:is(svg, i, ul-icon):only-child) {
+      &:has(:is(svg, i):only-child) {
         padding: var(--btn-padding-vertical);
       }
 

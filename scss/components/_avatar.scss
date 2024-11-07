@@ -23,7 +23,7 @@ $avatar-sizes: (
   )
 );
 
-#{variables.$prefix}avatar {
+.#{variables.$prefix}avatar {
   align-items: center;
   background-color: var(--avatar-brand);
   border-radius: pxtorem(160);
@@ -39,7 +39,7 @@ $avatar-sizes: (
   width: pxtorem(40);
 
   @each $name, $avt in $avatar-sizes {
-    &.#{variables.$prefix}avt-#{$name} {
+    &.-#{$name} {
       font-size: map.get($avt, 'fontSize');
       height: map.get($avt, 'size');
       width: map.get($avt, 'size');

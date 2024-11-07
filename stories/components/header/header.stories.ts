@@ -3,8 +3,8 @@ import type { Meta, StoryObj } from '@storybook/html';
 
 function getToolIcon(args, iconName, tooltip) {
   if (args.icons && args.icons.includes(tooltip)) {
-    return `<button type="button" class="btn-tertiary btn-medium" id="${iconName}">
-              <ul-icon class="medium">${iconName}</ul-icon> 
+    return `<button type="button" class="ul-button -tertiary" id="${iconName}">
+              <i class="ul-icon -medium">${iconName}</i> 
             </button>`;
   }
   return '';
@@ -18,19 +18,19 @@ function handleResize() {
   if (!header) return;
 
   if (window.innerWidth < 768) {
-    header.querySelector('.ul-avt-medium')?.classList.replace('ul-avt-medium', 'ul-avt-small');
+    header.querySelector('.ul-avatar')?.classList.replace('-medium', '-small');
     button?.remove();
     button2?.remove();
-    const rightSection = header.querySelector('.ul-application-header__right');
+    const rightSection = header.querySelector('.ul-app-header__right');
     if (rightSection) {
       if (!rightSection.contains(button3)) {
       rightSection.insertAdjacentHTML('afterbegin', getToolIcon({ icons: ['Menu'] }, 'menu', 'Menu'));
       }
     }
   } else {
-    header.querySelector('.ul-avt-small')?.classList.replace('ul-avt-small', 'ul-avt-medium');
+    header.querySelector('.ul-avatar')?.classList.replace('-small', '-medium');
     button3?.remove();
-    const rightSection = header.querySelector('.ul-application-header__right');
+    const rightSection = header.querySelector('.ul-app-header__right');
     if (rightSection) {
       if (!rightSection.contains(button)) {
         rightSection.insertAdjacentHTML('afterbegin', getToolIcon({ icons: ['Notifications'] }, 'notifications', 'Notifications'));
@@ -54,21 +54,21 @@ const meta = {
   },
   render: (args) => {
     return `<div class="${args.theme}">
-    <header class="ul-application-header" id='topbar' role='navigation' aria-label='Global navigation'>
+    <header class="ul-app-header" id='topbar' role='navigation' aria-label='Global navigation'>
       ${startContainer(args)}     
-        <div class="ul-application-header__left">
-          <div class='ul-application-header__logo'></div>
-          <span class="ul-application-header__separator"></span>
-          <button type="button"  class="btn-tertiary btn-medium">
-            <ul-icon class="medium">apps</ul-icon> 
+        <div class="ul-app-header__left">
+          <div class='ul-app-header__logo'></div>
+          <span class="ul-app-header__separator"></span>
+          <button type="button" class="ul-button -tertiary" id="Apps">
+            <i class="ul-icon -medium">apps</i> 
           </button>
-          <h1 class="ul-application-header__appname"><a href="#">OneUL - Design System</a></h1>
+          <h1 class="ul-app-header__appname"><a href="#">OneUL - Design System</a></h1>
         </div>
-        <div class="ul-application-header__center"></div>
-        <div class="ul-application-header__right">
+        <div class="ul-app-header__center"></div>
+        <div class="ul-app-header__right">
           ${getToolIcon(args, 'shopping_cart', 'Shopping Cart')}
           ${getToolIcon(args, 'notifications', 'Notifications')}
-          <ul-avatar class="ul-avt-medium">UL</ul-avatar>
+          <div class="ul-avatar -medium">UL</divv>
         </div>
       ${endContainer(args)}
     </header>

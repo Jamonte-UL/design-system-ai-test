@@ -28,14 +28,14 @@ $tabs-sizes: (
     cursor: pointer;
     display: flex;
     height: pxtorem(40);
+
+    &.-active {
+      border-bottom: pxtorem(3) solid var(--apphead-tab-nav-active-border);
+    }
   }
 
   &__item:focus {
     border: pxtorem(1) solid variables.$text-hover-focus;
-  }
-
-  &__item-active {
-    border-bottom: pxtorem(3) solid var(--apphead-tab-nav-active-border);
   }
 
   &__group {

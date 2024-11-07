@@ -6,7 +6,7 @@
 $header-gap-8: pxtorem(8);
 $header-gap-12: pxtorem(12);
 
-.#{variables.$prefix}application-header {
+.#{variables.$prefix}app-header {
   align-items: center;
   background-color: var(--apphead-header-background);
   border-bottom: var(--apphead-header-border-bottom);
@@ -128,7 +128,7 @@ $header-gap-12: pxtorem(12);
     }
   }
 
-  button.btn-tertiary {
+  button.ul-button.-tertiary {
     color: var(--apphead-button-color);
     justify-content: center;
     min-width: 2.5rem;

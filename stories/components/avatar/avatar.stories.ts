@@ -7,9 +7,9 @@ const meta = {
   render: (args) => {
     return `
       <div class="${args.ultheme}">
-        <ul-avatar class="ul-avt-${args.size} ${args.team}">
+        <div class="ul-avatar -${args.size} ${args.team}">
           ${args.label}
-        </ul-avatar>
+        </div>
       </div>`;
   },
   argTypes: {

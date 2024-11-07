@@ -6,7 +6,7 @@ const meta = {
   title: 'Components/Button',
   tags: ['autodocs'],
   render: (args) => {
-    const iconSize = args.isLabelVisible !== true && args.size === 'default' ? 'medium' : 'small';
+    const iconSize = args.isLabelVisible !== true && args.size === 'default' ? 'ul-icon -medium' : 'ul-icon -small';
 
     if (
       args.isLabelVisible === false &&
@@ -18,10 +18,10 @@ const meta = {
     }
 
     return `<div class="${args.ultheme}">
-      <button type="button" ${args.isDisabled ? 'disabled' : ''} class="btn-${args.buttonType}${args.size === 'small' ? ' btn-small' : ''}${args.isRounded ? ' btn-round' : ''}">
-        ${args.leftIcon ? `<ul-icon class="` + `${iconSize}` + `">${args.leftIcons ? args.leftIcons : ''}</ul-icon>` : ``}
+      <button type="button" ${args.isDisabled ? 'disabled' : ''} class="ul-button -${args.buttonType}${args.size === 'small' ? ' -small' : ''}${args.isRounded ? ' -round' : ''}">
+        ${args.leftIcon ? `<i class="` + `${iconSize}` + `">${args.leftIcons ? args.leftIcons : ''}</i>` : ``}
         ${args.isLabelVisible ? `<span>${args.label}</span>` : ''}
-        ${args.rightIcon ? `<ul-icon class="` + `${iconSize}` + `">${args.rightIcons ? args.rightIcons : ''}</ul-icon>` : ``}
+        ${args.rightIcon ? `<i class="` + `${iconSize}` + `">${args.rightIcons ? args.rightIcons : ''}</i>` : ``}
       </button>
     </div>`;
   },

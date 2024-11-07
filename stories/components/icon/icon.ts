@@ -25,10 +25,11 @@ export const createIcon = ({
   colour = '',
   searchIcon = ''
 }: IconProps) => {
-  const icon = document.createElement('ul-icon');
+  const icon = document.createElement('i');
+  const colours = colour ? `-${colour}` : '';
   icon.textContent = searchIcon !== '' ? searchIcon : commonIcon;
 
-  icon.className = [`${size}`, `${colour}`].join(' ');
+  icon.className = [`ul-icon -${size}`, `${colours}`].join(' ');
 
   return icon;
 };

@@ -5,24 +5,15 @@ const meta = {
   title: 'Components/Tabs',
   tags: ['autodocs'],
   render: (args) => {
-    let sizeClass = args.size === 'Large' ? 'ul-tabs -large' : 'ul-tabs -medium';
-
-    let active1 = args.selected === 'One' ?'ul-tabs__item-active' : '';
-    let active2 = args.selected === 'Two' ?'ul-tabs__item-active' : '';
-    let active3 = args.selected === 'Three' ?'ul-tabs__item-active' : '';
-    let active4 = args.selected === 'Four' ?'ul-tabs__item-active' : '';
-
-    active1 += (active1.length) ? (args.size === 'Large' ? ' ul-tabs__item-active--large' : ' ul-tabs__item-active--medium') : '';
-    active2 += (active2.length) ? (args.size === 'Large' ? ' ul-tabs__item-active--large' : ' ul-tabs__item-active--medium') : '';
-    active3 += (active3.length) ? (args.size === 'Large' ? ' ul-tabs__item-active--large' : ' ul-tabs__item-active--medium') : '';
-    active4 += (active4.length) ? (args.size === 'Large' ? ' ul-tabs__item-active--large' : ' ul-tabs__item-active--medium') : '';
+    let active1 = args.selected === 'One' ?'-active' : '';
+    let active2 = args.selected === 'Two' ?'-active' : '';
+    let active3 = args.selected === 'Three' ?'-active' : '';
+    let active4 = args.selected === 'Four' ?'-active' : '';
     
-    let tabsSizeClass = args.size === 'Large' ? 'ul-tabs__item--large' : 'ul-tabs__item--medium'
+    let tabsSizeClass = args.size === 'Large' ? '-large' : '-medium'
 
-    let dividers = args.isDividersVisible ? '-dividers' : '';
-
-    return `<div class="${args.ultheme} ul-tabs ${sizeClass}">
-            <div class="${dividers} ul-tabs__group">
+    return `<div class="${args.ultheme} ul-tabs">
+            <div class="ul-tabs__group">
                 <div class="ul-tabs__item ${tabsSizeClass} ${active1}">Tab item 1</div>
                 <div class="ul-tabs__item ${tabsSizeClass} ${active2}">Tab item 2</div>
                 <div class="ul-tabs__item ${tabsSizeClass} ${active3}">Tab item 3</div>

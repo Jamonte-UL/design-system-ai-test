@@ -7,12 +7,12 @@ const meta = {
   render: (args) => {
     let sizeClass = args.size === 'Large' ? '-large' : '-medium';
 
-    let active1 = args.selected === 'One' ? 'ul-nav__item-active' : '';
-    let active2 = args.selected === 'Two' ? 'ul-nav__item-active' : '';
-    let active3 = args.selected === 'Three' ? 'ul-nav__item-active' : '';
-    let active4 = args.selected === 'Four' ? 'ul-nav__item-active' : '';
+    let active1 = args.selected === 'One' ? '-active' : '';
+    let active2 = args.selected === 'Two' ? '-active' : '';
+    let active3 = args.selected === 'Three' ? '-active' : '';
+    let active4 = args.selected === 'Four' ? '-active' : '';
 
-    return `<nav class="${args.ultheme} ul-nav ${sizeClass}">
+    return `<nav class="${args.ultheme} ul-nav">
               <div role="tablist" class="ul-nav__group">
                   <div role="tab" class="ul-nav__item ${active1}">Item 1</div>
                   <div role="tab" class="ul-nav__item ${active2}">Item 2</div>
