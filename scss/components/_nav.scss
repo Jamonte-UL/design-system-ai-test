@@ -18,12 +18,12 @@ $tabs-sizes: (
 );
 
 .#{variables.$prefix}nav {
-  font-family: var(--apphead-font-family);
+  font-family: var(--tabs-font-family);
   font-size: pxtorem(16);
 
   &__item {
     align-items: center;
-    border-bottom: pxtorem(3) solid variables.$gray-8;
+    border-bottom: pxtorem(3) solid palette.$neutral-neutral-gray-80;
     box-sizing: border-box;
     cursor: pointer;
     display: flex;
@@ -35,12 +35,12 @@ $tabs-sizes: (
   }
 
   &__item:focus {
-    border: pxtorem(1) solid variables.$text-hover-focus;
+    border: pxtorem(1) solid palette.$master-primary-primary-blue-focus;
   }
 
   &__group {
     align-items: center;
-    background: variables.$gray-8;
+    background: palette.$neutral-neutral-gray-80;
     column-gap: pxtorem(16);
     display: flex;
     padding: 0 pxtorem(24);

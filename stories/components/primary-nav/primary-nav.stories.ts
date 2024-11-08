@@ -5,8 +5,6 @@ const meta = {
   title: 'Components/PrimaryNavigation',
   tags: ['autodocs'],
   render: (args) => {
-    let sizeClass = args.size === 'Large' ? '-large' : '-medium';
-
     let active1 = args.selected === 'One' ? '-active' : '';
     let active2 = args.selected === 'Two' ? '-active' : '';
     let active3 = args.selected === 'Three' ? '-active' : '';

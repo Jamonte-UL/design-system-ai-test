@@ -143,7 +143,7 @@
   --btn-save-padding-small: #{variables.$btn-padding-vertical
     variables.$btn-padding-horizontal};
   --btn-save-icon-padding: #{variables.$btn-padding-with-icon};
-  
+
   /* delete button */
   --btn-delete-background: #{palette.$master-danger-danger-red};
   --btn-delete-background-hover: #{palette.$master-danger-danger-red-hover};
@@ -167,7 +167,7 @@
   --btn-delete-padding-small: #{variables.$btn-padding-vertical
     variables.$btn-padding-horizontal};
   --btn-delete-icon-padding: #{variables.$btn-padding-with-icon};
-  
+
   /* other button variables */
   --btn-border-radius: #{variables.$border-radius};
   --font-weight: #{variables.$font-weight};
@@ -184,8 +184,8 @@
   --btn-min-height-small: #{variables.$btn-min-height-small};
   --btn-padding-small: #{variables.$btn-padding-vertical
     variables.$btn-padding-horizontal};
-  
-    /* avatar */
+
+  /* avatar */
   --avatar-team: #{palette.$neutral-neutral-gray-70};
   --avatar-team-text: #{palette.$neutral-neutral-gray-20};
   --avatar-brand: #{palette.$brand-ul-red};
