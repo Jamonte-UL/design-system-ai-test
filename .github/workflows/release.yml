@@ -17,6 +17,9 @@ on:
 jobs:
   release-please:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      packages: write
     steps:
       - name: Checkout main branch
         uses: actions/checkout@v4
@@ -43,7 +46,7 @@ jobs:
         uses: googleapis/release-please-action@v4
         id: release
         with:
-          token: ${{secrets.REPO_TOKEN}}
+          token: ${{ secrets.REPO_TOKEN }}
 
       - name: Report ref
         if: ${{ steps.release.outputs.release_created  == 'true' }}

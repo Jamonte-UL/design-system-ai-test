@@ -1,5 +1,5 @@
 {
-  "name": "design-system",
+  "name": "@underwriters-labs/design-system",
   "version": "3.2.2",
   "description": "UL design system",
   "main": "index.css",
@@ -19,12 +19,15 @@
     "prepublishOnly": "yarn gulp-compile && yarn copy-assets",
     "chromatic": "npx chromatic --exit-zero-on-changes"
   },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/underwriters-labs/design-system.git"
   },
   "author": "UL Solutions",
-  "license": "ISC",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/underwriters-labs/design-system/issues"
   },
