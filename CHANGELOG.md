@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.4](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.2.3...design-system-v3.2.4) (2024-11-08)
+
+
+### Bug Fixes
+
+* **setup:** fixed an issue on imports for individual components ([#24](https://github.com/Underwriters-Labs/design-system/issues/24)) ([8c2defe](https://github.com/Underwriters-Labs/design-system/commit/8c2defec4c385b48ef7ff33a346aa7628f6ae18b))
+
 ## [3.2.3](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.2.2...design-system-v3.2.3) (2024-11-08)
 
 
