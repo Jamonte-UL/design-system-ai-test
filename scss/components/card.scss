@@ -1,6 +1,3 @@
-@import '../functions/px-to-rem';
-@import '../variables/uls';
-@import '../variables/ultrus-variables';
-@import '../variables/ultrus';
-@import '../variables/palette';
-@import '_card';
+@use '../variables/uls' as *;
+@use '../variables/ultrus' as *;
+@forward '_card';

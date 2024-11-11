@@ -1,4 +1,5 @@
 @use 'sass:map';
+@use '../functions/px-to-rem' as *;
 @use '../variables/palette';
 @use '../variables/variables';
 @use '../mixins/breakpoint';
@@ -28,7 +29,7 @@ $header-gap-12: pxtorem(12);
     flex: 1;
   }
 
-  @media (max-width: map.get($breakpoints, 'md')) {
+  @media (max-width: map.get(variables.$breakpoints, 'md')) {
     padding: var(--apphead-header-padding-mobile);
   }
 
@@ -42,7 +43,7 @@ $header-gap-12: pxtorem(12);
     justify-content: flex-end;
     width: var(--apphead-logo-width);
 
-    @media (max-width: map.get($breakpoints, 'md')) {
+    @media (max-width: map.get(variables.$breakpoints, 'md')) {
       height: var(--apphead-logo-height-mobile);
       width: var(--apphead-logo-width-mobile);
     }
@@ -53,7 +54,7 @@ $header-gap-12: pxtorem(12);
     height: auto;
     min-height: pxtorem(24);
 
-    @media (max-width: map.get($breakpoints, 'md')) {
+    @media (max-width: map.get(variables.$breakpoints, 'md')) {
       display: none;
     }
   }
@@ -69,7 +70,7 @@ $header-gap-12: pxtorem(12);
       gap: $header-gap-8;
     }
 
-    @media (max-width: map.get($breakpoints, 'md')) {
+    @media (max-width: map.get(variables.$breakpoints, 'md')) {
       display: none;
     }
   }
@@ -83,7 +84,7 @@ $header-gap-12: pxtorem(12);
       gap: $header-gap-8;
     }
 
-    @media (max-width: map.get($breakpoints, 'md')) {
+    @media (max-width: map.get(variables.$breakpoints, 'md')) {
       &:has(:nth-child(2)) {
         gap: $header-gap-12;
       }
@@ -103,7 +104,7 @@ $header-gap-12: pxtorem(12);
       color: inherit;
     }
 
-    @media (max-width: map.get($breakpoints, 'md')) {
+    @media (max-width: map.get(variables.$breakpoints, 'md')) {
       display: none;
     }
   }
@@ -119,7 +120,7 @@ $header-gap-12: pxtorem(12);
       gap: $header-gap-8;
     }
 
-    @media (max-width: map.get($breakpoints, 'md')) {
+    @media (max-width: map.get(variables.$breakpoints, 'md')) {
       flex-grow: 1;
 
       &:has(:nth-child(2)) {

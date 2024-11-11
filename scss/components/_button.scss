@@ -1,6 +1,8 @@
 @use 'sass:map';
+@use '../functions/px-to-rem' as *;
 @use '../variables/variables';
 
+// Map containing button styles for different button types
 $button-colors: (
   'primary': (
     'background': var(--btn-primary-background),

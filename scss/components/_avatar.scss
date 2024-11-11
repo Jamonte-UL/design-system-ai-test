@@ -1,7 +1,7 @@
 @use 'sass:map';
 @use '../variables/variables';
 @use '../variables/palette';
-@use '../functions/px-to-rem';
+@use '../functions/px-to-rem' as *;
 
 $avatar-sizes: (
   'tiny': (

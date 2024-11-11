@@ -1,44 +1,26 @@
 // fonts
-@import "fonts/opensans";
-@import "fonts/poppins"; 
+@use "fonts/opensans";
+@use "fonts/poppins"; 
 
 // variables & functions
-@import "functions/px-to-rem";
-@import "variables/variables";
-@import "variables/palette";
-@import "variables/ultrus-variables";
-@import "variables/uls";
-@import "variables/ultrus";
+@use "functions/px-to-rem";
+@use "variables/variables";
+@use "variables/palette";
+@use "variables/uls";
+@use "variables/ultrus";
 
 // mixins
-
-@import "mixins/defaults";
-@import "mixins/list";
-@import "mixins/breakpoint";
-@import "mixins/tooltip";
-@import "mixins/sidebar";
-@import "mixins/grid";
-@import "mixins/triangle";
-
-// layout
-
-@import "layouts/grid";
-@import "layouts/triangle";
-@import "layouts/visibility";
-
-
-// colors
+@use "mixins/defaults";
+@use "mixins/list";
+@use "mixins/breakpoint";
+@use "mixins/tooltip";
 
 // components
-
-@import "components/_inline-alerts";
-@import "components/_icon";
-@import "components/_button";
-@import "components/_avatar";
-@import "components/_header";
-@import "components/_card";
-@import "components/_tabs";
-@import "components/_nav";
-
-
-// utilities
+@use "components/_inline-alerts";
+@use "components/_icon";
+@use "components/_button";
+@use "components/_avatar";
+@use "components/_header";
+@use "components/_card";
+@use "components/_tabs";
+@use "components/_nav";

@@ -1,6 +1,6 @@
 @use './variables';
 @use './palette';
-@use '../functions/px-to-rem';
+@use '../functions/px-to-rem' as *;
 
 :root,
 .uls {

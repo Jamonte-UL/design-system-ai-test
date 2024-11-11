@@ -1,6 +1,6 @@
 @use './palette';
-@use './ultrus-variables';
-@use '../functions/px-to-rem';
+@use './variables';
+@use '../functions/px-to-rem' as *;
 
 .ultrus {
   --apphead-font-family: 'Poppins', 'Arial', sans-serif;
@@ -41,11 +41,11 @@
   --btn-primary-text-color-focus: #{palette.$brand-ul-white};
   --btn-primary-text-color-disabled: #{palette.$ultrus-disabled-text};
   --btn-primary-disabled-opacity: 1;
-  --btn-primary-padding-with-icons: #{ultrus-variables.$btn-padding-vertical-small
-    ultrus-variables.$btn-padding-horizontal-with-icons};
-  --btn-primary-padding-small: #{ultrus-variables.$btn-padding-vertical-small
-    ultrus-variables.$btn-padding-horizontal-small};
-  --btn-primary-icon-padding: #{ultrus-variables.$btn-padding-horizontal-small};
+  --btn-primary-padding-with-icons: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-with-icons-ultrus};
+  --btn-primary-padding-small: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-small-ultrus};
+  --btn-primary-icon-padding: #{variables.$btn-padding-horizontal-small-ultrus};
 
   /* secondary button */
   --btn-secondary-background: #{palette.$master-transparent-white};
@@ -65,11 +65,11 @@
   --btn-secondary-text-color-focus: #{palette.$brand-ul-dark-red};
   --btn-secondary-text-color-disabled: #{palette.$ultrus-disabled-text};
   --btn-secondary-disabled-opacity: 1;
-  --btn-secondary-padding-with-icons: #{ultrus-variables.$btn-padding-vertical-small
-    ultrus-variables.$btn-padding-horizontal-with-icons};
-  --btn-secondary-padding-small: #{ultrus-variables.$btn-padding-vertical-small
-    ultrus-variables.$btn-padding-horizontal-small};
-  --btn-secondary-icon-padding: #{ultrus-variables.$btn-padding-horizontal-small};
+  --btn-secondary-padding-with-icons: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-with-icons-ultrus};
+  --btn-secondary-padding-small: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-small-ultrus};
+  --btn-secondary-icon-padding: #{variables.$btn-padding-horizontal-small-ultrus};
 
   /* tertiary button */
   --btn-tertiary-background: #{palette.$master-transparent-white};
@@ -89,11 +89,11 @@
   --btn-tertiary-text-color-focus: #{palette.$brand-ul-dark-red};
   --btn-tertiary-text-color-disabled: #{palette.$ultrus-disabled-text};
   --btn-tertiary-disabled-opacity: 1;
-  --btn-tertiary-padding-with-icons: #{ultrus-variables.$btn-padding-vertical-small
-    ultrus-variables.$btn-padding-horizontal-small};
-  --btn-tertiary-padding-small: #{ultrus-variables.$btn-padding-vertical-small
-    ultrus-variables.$btn-padding-horizontal-small};
-  --btn-tertiary-icon-padding: #{ultrus-variables.$btn-padding-horizontal-small};
+  --btn-tertiary-padding-with-icons: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-small-ultrus};
+  --btn-tertiary-padding-small: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-small-ultrus};
+  --btn-tertiary-icon-padding: #{variables.$btn-padding-horizontal-small-ultrus};
 
   /* alternative button */
   --btn-alternative-background: #{palette.$ultrus-alternative};
@@ -113,11 +113,11 @@
   --btn-alternative-text-color-focus: #{palette.$brand-ul-black};
   --btn-alternative-text-color-disabled: #{palette.$ultrus-disabled-text};
   --btn-alternative-disabled-opacity: 1;
-  --btn-alternative-padding-with-icons: #{ultrus-variables.$btn-padding-vertical-small
-    ultrus-variables.$btn-padding-horizontal-with-icons};
-  --btn-alternative-padding-small: #{ultrus-variables.$btn-padding-vertical-small
-    ultrus-variables.$btn-padding-horizontal-small};
-  --btn-variables-icon-padding: #{ultrus-variables.$btn-padding-horizontal-small};
+  --btn-alternative-padding-with-icons: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-with-icons-ultrus};
+  --btn-alternative-padding-small: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-small-ultrus};
+  --btn-variables-icon-padding: #{variables.$btn-padding-horizontal-small-ultrus};
 
   /* save button */
   --btn-save-background: #{palette.$ultrus-positive};
@@ -137,11 +137,11 @@
   --btn-save-text-color-focus: #{palette.$brand-ul-black};
   --btn-save-text-color-disabled: #{palette.$ultrus-disabled-text};
   --btn-save-disabled-opacity: 1;
-  --btn-save-padding-with-icons: #{ultrus-variables.$btn-padding-vertical-small
-    ultrus-variables.$btn-padding-horizontal-with-icons};
-  --btn-save-padding-small: #{ultrus-variables.$btn-padding-vertical-small
-    ultrus-variables.$btn-padding-horizontal-small};
-  --btn-save-icon-padding: #{ultrus-variables.$btn-padding-horizontal-small};
+  --btn-save-padding-with-icons: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-with-icons-ultrus};
+  --btn-save-padding-small: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-small-ultrus};
+  --btn-save-icon-padding: #{variables.$btn-padding-horizontal-small-ultrus};
 
   /* delete button */
   --btn-delete-background: #{palette.$ultrus-destructive};
@@ -161,28 +161,28 @@
   --btn-delete-text-color-focus: #{palette.$brand-ul-black};
   --btn-delete-text-color-disabled: #{palette.$ultrus-disabled-text};
   --btn-delete-disabled-opacity: 1;
-  --btn-delete-padding-with-icons: #{ultrus-variables.$btn-padding-vertical-small
-    ultrus-variables.$btn-padding-horizontal-with-icons};
-  --btn-delete-padding-small: #{ultrus-variables.$btn-padding-vertical-small
-    ultrus-variables.$btn-padding-horizontal-small};
-  --btn-delete-icon-padding: #{ultrus-variables.$btn-padding-horizontal-small};
+  --btn-delete-padding-with-icons: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-with-icons-ultrus};
+  --btn-delete-padding-small: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-small-ultrus};
+  --btn-delete-icon-padding: #{variables.$btn-padding-horizontal-small-ultrus};
 
   /* other button variables */
-  --btn-border-radius: #{ultrus-variables.$border-radius};
-  --font-weight: #{ultrus-variables.$font-weight};
-  --btn-padding-vertical: #{ultrus-variables.$btn-padding-vertical};
-  --btn-padding-horizontal: #{ultrus-variables.$btn-padding-horizontal};
-  --btn-padding-vertical-small: #{ultrus-variables.$btn-padding-vertical-small};
-  --btn-padding-horizontal-small: #{ultrus-variables.$btn-padding-horizontal-small};
-  --btn-padding-no-label: #{ultrus-variables.$btn-padding-no-label};
-  --btn-font-size-small: #{ultrus-variables.$font-size-small};
-  --btn-font-size-medium: #{ultrus-variables.$font-size-medium};
-  --btn-line-height-small: #{ultrus-variables.$line-height-small};
-  --btn-line-height-medium: #{ultrus-variables.$line-height-medium};
-  --btn-min-height: #{ultrus-variables.$btn-min-height};
-  --btn-min-height-small: #{ultrus-variables.$btn-min-height-small};
-  --btn-padding-small: #{ultrus-variables.$btn-padding-vertical-small
-    ultrus-variables.$btn-padding-horizontal};
+  --btn-border-radius: #{variables.$border-radius-ultrus};
+  --font-weight: #{variables.$font-weight-ultrus};
+  --btn-padding-vertical: #{variables.$btn-padding-vertical-ultrus};
+  --btn-padding-horizontal: #{variables.$btn-padding-horizontal-ultrus};
+  --btn-padding-vertical-small: #{variables.$btn-padding-vertical-small-ultrus};
+  --btn-padding-horizontal-small: #{variables.$btn-padding-horizontal-small-ultrus};
+  --btn-padding-no-label: #{variables.$btn-padding-no-label-ultrus};
+  --btn-font-size-small: #{variables.$font-size-small-ultrus};
+  --btn-font-size-medium: #{variables.$font-size-medium-ultrus};
+  --btn-line-height-small: #{variables.$line-height-small-ultrus};
+  --btn-line-height-medium: #{variables.$line-height-medium-ultrus};
+  --btn-min-height: #{variables.$btn-min-height-ultrus};
+  --btn-min-height-small: #{variables.$btn-min-height-small-ultrus};
+  --btn-padding-small: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-ultrus};
     
   /* avatar */
   --avatar-team: #{palette.$neutral-neutral-gray-70};
@@ -207,7 +207,7 @@
 
   /* card */
   --card-border: #{pxtorem(1)} solid #{palette.$neutral-neutral-gray-50};
-  --card-border-radius: #{ultrus-variables.$card-border-radius};
+  --card-border-radius: #{variables.$card-border-radius-ultrus};
   --card-drop-shadow: #{palette.$ultrus-drop-shadow-card};
 
     /* tabs */
