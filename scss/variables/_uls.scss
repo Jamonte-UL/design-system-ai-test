@@ -230,4 +230,8 @@
   --alerts-default-background-color: #{palette.$master-transparent-white};
   --alerts-default-highlight-color: #{palette.$master-transparent-black};
   --alerts-banner-default-background-color: #{palette.$neutral-neutral-gray-70};
+  
+  /* radio button */
+  --radio-btn-border-checked: #{pxtorem(2)} solid #{palette.$master-primary-primary-blue};
+  --radio-btn-outline-focus: #{pxtorem(2)} solid #{palette.$master-primary-primary-blue-focus};
 }
