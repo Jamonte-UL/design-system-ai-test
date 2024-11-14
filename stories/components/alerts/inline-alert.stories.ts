@@ -5,7 +5,7 @@ const meta = {
   title: 'Components/Alerts/InlineAlert',
   tags: ['autodocs'],
   render: (args) => {
-    return `<div class="uls ul-inline-alert -${args.style}">
+    return `<div class="${args.ultheme} uls ul-inline-alert -${args.style}">
         <i class="ul-icon -medium">${args.icon}</i> 
         <div class="ul-inline-alert__text">UL LLC is a global safety certification company.</div>
         ${ args.showAction ? '<div class="ul-inline-alert__action">Action</div>' : '' }

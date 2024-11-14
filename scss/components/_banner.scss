@@ -1,0 +1,74 @@
+@use 'sass:map';
+@use '../functions/px-to-rem' as *;
+@use '../variables/palette';
+@use '../variables/variables';
+
+$banner-colors: (
+  'info': (
+    'backgroundColor': var(--alerts-info-highlight-color),
+    'iconColor': var(--alerts-default-background-color),
+  ),
+  'warning': (
+    'backgroundColor': var(--alerts-warning-highlight-color),
+    'iconColor': var(--alerts-default-highlight-color),
+  ),
+  'critical': (
+    'backgroundColor': var(--alerts-critical-highlight-color),
+    'iconColor': var(--alerts-default-background-color),
+  ),
+  'success': (
+    'backgroundColor': var(--alerts-success-highlight-color),
+    'iconColor': var(--alerts-default-background-color),
+  ),
+  'default': (
+    'backgroundColor': var(--alerts-banner-default-background-color),
+    'iconColor': var(--alerts-default-highlight-color),
+  ),
+  'default-alternative': (
+    'backgroundColor': var(--alerts-default-highlight-color),
+    'iconColor': var(--alerts-default-background-color),
+  )
+);
+
+.#{variables.$prefix}banner {
+  align-items: center;
+  display: flex;  
+  font-family: var(--app-font-family);
+  font-size: pxtorem(14);
+  font-weight: 400;
+  justify-content: space-between;
+  padding: pxtorem(8) pxtorem(8) pxtorem(8) pxtorem(16);
+  text-align: left;
+
+  @each $key, $color in $banner-colors {
+    &.-#{$key} {
+      background-color: map.get($color, 'backgroundColor');
+      color: map.get($color, 'iconColor');
+
+      svg,
+      i {
+        color: map.get($color, 'iconColor');
+      }
+    }
+  }
+
+  &__text {
+    padding-left: pxtorem(16);
+  }
+
+  &__action {
+    padding: 0 pxtorem(16);
+    text-decoration: underline;
+  }
+
+  &__action-group {
+    align-items: center;
+    display: flex;
+  }
+}
+
+.ul-banner.-default {
+  .ul-banner__action {
+    color: palette.$master-primary-primary-blue-disbaled;
+  }
+}

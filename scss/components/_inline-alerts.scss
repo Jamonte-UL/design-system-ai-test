@@ -5,24 +5,24 @@
 
 $alert-colors: (
   'info': (
-    'backgroundColor': palette.$master-info-info-teal-light,
-    'iconColor': palette.$master-info-info-teal
+    'backgroundColor': var(--alerts-info-background-color),
+    'iconColor': var(--alerts-info-highlight-color)
   ),
   'warning': (
-    'backgroundColor': palette.$master-warning-warning-orange-light-2,
-    'iconColor': palette.$master-warning-warning-orange
+    'backgroundColor': var(--alerts-warning-background-color),
+    'iconColor': var(--alerts-warning-highlight-color)
   ),
   'critical': (
-    'backgroundColor': palette.$master-danger-danger-red-light,
-    'iconColor': palette.$master-danger-danger-red
+    'backgroundColor': var(--alerts-critical-background-color),
+    'iconColor': var(--alerts-critical-highlight-color)
   ),
   'success': (
-    'backgroundColor': palette.$master-success-success-green-light-2,
-    'iconColor': palette.$master-success-success-green
+    'backgroundColor': var(--alerts-success-background-color),
+    'iconColor': var(--alerts-success-highlight-color)
   ),
   'default': (
-    'backgroundColor': palette.$master-transparent-white,
-    'iconColor': palette.$master-transparent-black
+    'backgroundColor': var(--alerts-default-background-color),
+    'iconColor': var(--alerts-default-highlight-color)
   )
 );
 
@@ -30,7 +30,7 @@ $alert-colors: (
   box-shadow: 0 pxtorem(4) pxtorem(2) 0 palette.$inline-alert-drop-shadow-color;
   display: flex;
   font-family: 'Open Sans', sans-serif;
-  font-size: var(--btn-font-size-small);
+  font-size: pxtorem(14);
   font-weight: 400;
   padding: pxtorem(8) pxtorem(8) pxtorem(8) pxtorem(16);
   text-align: left;

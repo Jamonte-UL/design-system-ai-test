@@ -1483,6 +1483,54 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@underwriters-labs/design-system@workspace:.":
+  version: 0.0.0-use.local
+  resolution: "@underwriters-labs/design-system@workspace:."
+  dependencies:
+    "@chromatic-com/storybook": ^3.2.0
+    "@commitlint/cli": ^19.5.0
+    "@commitlint/config-conventional": ^19.5.0
+    "@storybook/addon-docs": ^8.3.5
+    "@storybook/addon-essentials": ^8.3.5
+    "@storybook/addon-interactions": ^8.3.5
+    "@storybook/addon-links": ^8.3.5
+    "@storybook/addon-viewport": ^8.3.5
+    "@storybook/blocks": ^8.3.5
+    "@storybook/html": ^8.3.5
+    "@storybook/html-vite": ^8.3.5
+    "@storybook/test": ^8.3.5
+    cz-conventional-changelog: ^3.3.0
+    cz-customizable: ^7.2.1
+    gulp: ^5.0.0
+    gulp-clean-css: ^4.3.0
+    gulp-filter: ^9.0.1
+    gulp-json-transform: ^0.5.0
+    gulp-minify-css: ^1.2.4
+    gulp-rename: ^2.0.0
+    gulp-replace: ^1.1.4
+    gulp-sass: ^5.1.0
+    gulp-sourcemaps: ^3.0.0
+    gulp-uglifycss: ^1.1.0
+    init: ^0.1.2
+    prettier: ^3.3.3
+    rimraf: ^6.0.1
+    sandbox: ^0.8.6
+    sass: ^1.79.5
+    sass-loader: ^16.0.2
+    shx: ^0.3.4
+    storybook: ^8.3.5
+    storybook-addon-pseudo-states: ^4.0.2
+    stylelint: ^16.9.0
+    stylelint-config-standard: ^36.0.1
+    stylelint-config-standard-scss: ^13.1.0
+    stylelint-order: ^6.0.4
+    stylelint-prettier: ^5.0.2
+    stylelint-selector-bem-pattern: ^4.0.1
+    typescript: ^5.6.3
+    vite: ^5.4.8
+  languageName: unknown
+  linkType: soft
+
 "@vitest/expect@npm:2.0.5":
   version: 2.0.5
   resolution: "@vitest/expect@npm:2.0.5"
@@ -2789,54 +2837,6 @@ __metadata:
   checksum: 8679b850e1a3d0ebbc46ee780d5df7b478c23f335887464023a631d1b9af051ad4a6595a44220f9ff8ff95a8ddccf019b5ad778a976fd7bbf77383d36f412f90
   languageName: node
   linkType: hard
-
-"design-system@workspace:.":
-  version: 0.0.0-use.local
-  resolution: "design-system@workspace:."
-  dependencies:
-    "@chromatic-com/storybook": ^3.2.0
-    "@commitlint/cli": ^19.5.0
-    "@commitlint/config-conventional": ^19.5.0
-    "@storybook/addon-docs": ^8.3.5
-    "@storybook/addon-essentials": ^8.3.5
-    "@storybook/addon-interactions": ^8.3.5
-    "@storybook/addon-links": ^8.3.5
-    "@storybook/addon-viewport": ^8.3.5
-    "@storybook/blocks": ^8.3.5
-    "@storybook/html": ^8.3.5
-    "@storybook/html-vite": ^8.3.5
-    "@storybook/test": ^8.3.5
-    cz-conventional-changelog: ^3.3.0
-    cz-customizable: ^7.2.1
-    gulp: ^5.0.0
-    gulp-clean-css: ^4.3.0
-    gulp-filter: ^9.0.1
-    gulp-json-transform: ^0.5.0
-    gulp-minify-css: ^1.2.4
-    gulp-rename: ^2.0.0
-    gulp-replace: ^1.1.4
-    gulp-sass: ^5.1.0
-    gulp-sourcemaps: ^3.0.0
-    gulp-uglifycss: ^1.1.0
-    init: ^0.1.2
-    prettier: ^3.3.3
-    rimraf: ^6.0.1
-    sandbox: ^0.8.6
-    sass: ^1.79.5
-    sass-loader: ^16.0.2
-    shx: ^0.3.4
-    storybook: ^8.3.5
-    storybook-addon-pseudo-states: ^4.0.2
-    stylelint: ^16.9.0
-    stylelint-config-standard: ^36.0.1
-    stylelint-config-standard-scss: ^13.1.0
-    stylelint-order: ^6.0.4
-    stylelint-prettier: ^5.0.2
-    stylelint-selector-bem-pattern: ^4.0.1
-    typescript: ^5.6.3
-    vite: ^5.4.8
-  languageName: unknown
-  linkType: soft
 
 "detect-file@npm:^1.0.0":
   version: 1.0.0

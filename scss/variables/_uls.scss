@@ -3,7 +3,11 @@
 @use '../functions/px-to-rem' as *;
 
 :root,
-.uls {
+.uls {  
+  /* app */
+  --app-font-family: 'Open Sans', sans-serif;
+
+  /* header */
   --apphead-font-family: 'Poppins', 'Arial', sans-serif;
   --apphead-header-background: #fff;
   --apphead-header-border-bottom: 0.0625rem solid #ccc;
@@ -213,4 +217,17 @@
 
   /* tabs */
   --tabs-font-family: 'Open Sans', sans-serif;
+
+  /* Alerts */
+  --alerts-info-background-color: #{palette.$master-info-info-teal-light};
+  --alerts-info-highlight-color: #{palette.$master-info-info-teal};
+  --alerts-warning-background-color: #{palette.$master-warning-warning-orange-light-2};
+  --alerts-warning-highlight-color: #{palette.$master-warning-warning-orange};
+  --alerts-critical-background-color: #{palette.$master-danger-danger-red-light};
+  --alerts-critical-highlight-color: #{palette.$master-danger-danger-red};
+  --alerts-success-background-color: #{palette.$master-success-success-green-light-2};
+  --alerts-success-highlight-color: #{palette.$master-success-success-green};
+  --alerts-default-background-color: #{palette.$master-transparent-white};
+  --alerts-default-highlight-color: #{palette.$master-transparent-black};
+  --alerts-banner-default-background-color: #{palette.$neutral-neutral-gray-70};
 }

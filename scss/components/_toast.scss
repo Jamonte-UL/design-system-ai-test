@@ -1,0 +1,74 @@
+@use 'sass:map';
+@use '../functions/px-to-rem' as *;
+@use '../variables/palette';
+@use '../variables/variables';
+
+$alert-colors: (
+  'info': (
+    'backgroundColor': var(--alerts-info-background-color),
+    'iconColor': var(--alerts-info-highlight-color)
+  ),
+  'warning': (
+    'backgroundColor': var(--alerts-warning-background-color),
+    'iconColor': var(--alerts-warning-highlight-color)
+  ),
+  'critical': (
+    'backgroundColor': var(--alerts-critical-background-color),
+    'iconColor': var(--alerts-critical-highlight-color)
+  ),
+  'success': (
+    'backgroundColor': var(--alerts-success-background-color),
+    'iconColor': var(--alerts-success-highlight-color)
+  ),
+  'default': (
+    'backgroundColor': var(--alerts-default-background-color),
+    'iconColor': var(--alerts-default-highlight-color)
+  )
+);
+
+.#{variables.$prefix}toast {
+  align-items: center;
+  box-shadow: pxtorem(0) pxtorem(0) pxtorem(8) pxtorem(0)
+    palette.$toast-drop-shadow-color;
+  display: flex;  
+  font-family: var(--app-font-family);
+  font-size: pxtorem(14);
+  font-weight: 400;
+  justify-content: space-between;
+  padding: pxtorem(8) pxtorem(8) pxtorem(8) pxtorem(16);
+  text-align: left;
+
+  @each $key, $color in $alert-colors {
+    &.-#{$key} {
+      background-color: map.get($color, 'backgroundColor');
+      border: pxtorem(1) solid map.get($color, 'iconColor');
+      border-radius: pxtorem(8);
+
+      svg:first-child,
+      i:first-child {
+        color: map.get($color, 'iconColor');
+        fill: map.get($color, 'iconColor');
+      }
+    }
+  }
+
+  &__text {
+    padding-left: pxtorem(16);
+  }
+
+  &__action {
+    color: variables.$blue-1;
+    padding: 0 pxtorem(16);
+    text-decoration: underline;
+  }
+
+  &__action-group {
+    align-items: center;
+    display: flex;
+  }
+
+  svg:nth-child(2),
+  i:nth-child(2) {
+    color: palette.$master-transparent-black;
+  }
+}
