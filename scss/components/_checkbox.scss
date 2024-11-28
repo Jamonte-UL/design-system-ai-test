@@ -1,0 +1,116 @@
+@use '../variables/variables';
+@use '../variables/palette';
+@use '../functions/px-to-rem' as *;
+
+.#{variables.$prefix}checkbox {
+  align-items: center;
+  display: inline-block;
+  font-family: var(--app-font-family);
+  font-size: pxtorem(16);
+  font-weight: 400;
+  gap: pxtorem(8);
+  line-height: pxtorem(22);
+  position: relative;
+  z-index: 0;
+
+  label {
+    cursor: pointer;
+    display: inline-block;
+    width: 100%;
+
+    &::before {
+      border: solid pxtorem(2) palette.$neutral-neutral-gray-20;
+      border-radius: pxtorem(3);
+      box-sizing: border-box;
+      content: '';
+      display: inline-block;
+      height: pxtorem(20);
+      margin: pxtorem(3) pxtorem(11) pxtorem(3) pxtorem(1);
+      transition:
+        border-color 0.2s,
+        background-color 0.2s;
+      vertical-align: pxtorem(-6);
+      width: pxtorem(20);
+    }
+
+    &::after {
+      border: solid pxtorem(2) transparent;
+      border-right: none;
+      border-top: none;
+      content: '';
+      display: block;
+      height: pxtorem(5);
+      left: pxtorem(2);
+      position: absolute;
+      top: pxtorem(3);
+      transform: translate(pxtorem(3), pxtorem(4)) rotate(-45deg);
+      width: pxtorem(10);
+    }
+  }
+
+  input[type='checkbox'] {
+    appearance: none;
+    border-radius: pxtorem(3);
+    box-shadow: none;
+    display: block;
+    height: pxtorem(40);
+    left: pxtorem(-10);
+    margin: 0;
+    opacity: 0;
+    outline: none;
+    pointer-events: none;
+    position: absolute;
+    top: pxtorem(-8);
+    transform: scale(1);
+    transition:
+      opacity 0.3s,
+      transform 0.2s;
+    width: pxtorem(40);
+    z-index: -1;
+
+    &:checked + label::before,
+    &:indeterminate + label::before {
+      background-color: palette.$master-primary-primary-blue;
+      border-color: palette.$master-primary-primary-blue;
+    }
+
+    &:hover + label::before {
+      outline: max(0, pxtorem(3)) solid palette.$neutral-neutral-gray-50;
+      outline-offset: max(0, 0);
+    }
+
+    &:focus + label::before {
+      outline: var(--radio-btn-outline-focus);
+      outline-offset: max(pxtorem(2), pxtorem(2));
+    }
+
+    &:checked + label::after,
+    &:indeterminate + label::after {
+      border-color: palette.$master-transparent-white;
+    }
+
+    &:indeterminate + label::after {
+      border-left: none;
+      transform: translate(pxtorem(4), pxtorem(3));
+    }
+
+    &:disabled + label::before {
+      cursor: not-allowed;
+      opacity: 0.5;
+      pointer-events: none;
+    }
+
+    &:hover + label::before {
+      outline: max(0, pxtorem(3)) solid palette.$neutral-neutral-gray-50;
+      outline-offset: max(0, 0);
+    }
+
+    &:disabled {
+      + label::before {
+        cursor: not-allowed;
+        opacity: 0.5;
+        pointer-events: none;
+      }
+    }
+  }
+}
