@@ -3,6 +3,7 @@
 @use '../functions/px-to-rem' as *;
 
 :root,
+:host,
 .uls {  
   /* app */
   --app-font-family: 'Open Sans', sans-serif;
@@ -234,4 +235,12 @@
   /* radio button */
   --radio-btn-border-checked: #{pxtorem(2)} solid #{palette.$master-primary-primary-blue};
   --radio-btn-outline-focus: #{pxtorem(2)} solid #{palette.$master-primary-primary-blue-focus};
+
+  /* group buttons */
+  --group-buttons-gap-primary: #{pxtorem(1)};
+  --group-buttons-gap-secondary: #{pxtorem(1)};
+  --group-buttons-gap-alternative: #{pxtorem(-1)};
+  --group-buttons-margin-left-primary: #{pxtorem(0)};
+  --group-buttons-margin-left-secondary: #{pxtorem(0)};
+  --group-buttons-margin-left-alternative: #{pxtorem(-1)};
 }

@@ -233,4 +233,12 @@
   /* radio button */
   --radio-btn-border-checked: #{pxtorem(2)} solid #{palette.$ultrus-steel-blue};
   --radio-btn-outline-focus: #{max(0, pxtorem(3))} solid #{palette.$brand-ul-dark-red};
+
+  /* group buttons */
+  --group-buttons-gap-primary: #{pxtorem(1)};
+  --group-buttons-gap-secondary: #{pxtorem(-1)};
+  --group-buttons-gap-alternative: #{pxtorem(1)};
+  --group-buttons-margin-left-primary: #{pxtorem(0)};
+  --group-buttons-margin-left-secondary: #{pxtorem(-1)};
+  --group-buttons-margin-left-alternative: #{pxtorem(-1)};
 }

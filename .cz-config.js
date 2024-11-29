@@ -21,6 +21,7 @@ module.exports = {
     { name: 'button' },
     { name: 'card' },
     { name: 'icon' },
+    { name: 'group-buttons' },
     { name: 'header' },
     { name: 'tabs' },
     { name: 'config' },

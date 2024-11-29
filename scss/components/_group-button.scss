@@ -1,0 +1,51 @@
+@use 'sass:map';
+@use '../variables/variables';
+@use '../functions/px-to-rem' as *;
+
+$group-buttons: (
+  'primary': (
+    'gap': var(--group-buttons-gap-primary),
+    'margin-left': var(--group-buttons-margin-left-primary)
+  ),
+  'secondary': (
+    'gap': var(--group-buttons-gap-secondary),
+    'margin-left': var(--group-buttons-margin-left-secondary)
+  ),
+  'alternative': (
+    'gap': var(--group-buttons-gap-alternative),
+    'margin-left': var(--group-buttons-margin-left-alternative)
+  )
+);
+
+.#{variables.$prefix}group-buttons {
+  align-items: center;
+  display: flex;
+
+  @each $name, $prop in $group-buttons {
+    &.-#{$name} {
+      gap: map.get($prop, 'gap');
+
+      .#{variables.$prefix}button:last-child {
+        margin-left: map.get($prop, 'margin-left');
+      }
+  
+      .#{variables.$prefix}button:not(:first-child):not(:last-child) {
+        margin-left: map.get($prop, 'margin-left');
+      }
+    }
+  }
+
+  .#{variables.$prefix}button:first-child {
+    border-bottom-right-radius: 0;
+    border-top-right-radius: 0;
+  }
+
+  .#{variables.$prefix}button:last-child {
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 0;
+  }
+
+  .#{variables.$prefix}button:not(:first-child):not(:last-child) {
+    border-radius: 0;
+  }
+}

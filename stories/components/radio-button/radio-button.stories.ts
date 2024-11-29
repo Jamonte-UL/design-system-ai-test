@@ -2,7 +2,7 @@ import { Meta, StoryObj } from '@storybook/html';
 import { RadioButtonProps } from './radio-button';
 
 const meta = {
-  title: 'Components/RadioButton',
+  title: 'Components/Buttons/RadioButton',
   tags: ['autodocs'],
   render: (args) => {
     return `<form action="">

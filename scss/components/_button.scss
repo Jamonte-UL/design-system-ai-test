@@ -22,7 +22,7 @@ $button-colors: (
     'color-focus': var(--btn-primary-text-color-focus),
     'color-disabled': var(--btn-primary-text-color-disabled),
     'padding': var(--btn-padding-vertical) var(--btn-padding-horizontal),
-    'padding-small': var(--btn-primary-padding-small),  
+    'padding-small': var(--btn-primary-padding-small),
     'padding-icons': var(--btn-primary-padding-with-icons),
     'opacity': var(--btn-primary-disabled-opacity),
     'icon-padding': var(--btn-primary-icon-padding)
@@ -45,7 +45,7 @@ $button-colors: (
     'color-focus': var(--btn-secondary-text-color-focus),
     'color-disabled': var(--btn-secondary-text-color-disabled),
     'padding': var(--btn-padding-vertical) var(--btn-padding-horizontal),
-    'padding-small': var(--btn-secondary-padding-small),  
+    'padding-small': var(--btn-secondary-padding-small),
     'padding-icons': var(--btn-secondary-padding-with-icons),
     'opacity': var(--btn-secondary-disabled-opacity),
     'icon-padding': var(--btn-secondary-icon-padding)
@@ -69,7 +69,7 @@ $button-colors: (
     'color-disabled': var(--btn-tertiary-text-color-disabled),
     'padding': var(--btn-padding-vertical-small)
       var(--btn-padding-horizontal-small),
-    'padding-small': var(--btn-tertiary-padding-small),  
+    'padding-small': var(--btn-tertiary-padding-small),
     'padding-icons': var(--btn-tertiary-padding-with-icons),
     'opacity': var(--btn-tertiary-disabled-opacity),
     'icon-padding': var(--btn-tertiary-icon-padding)
@@ -92,7 +92,7 @@ $button-colors: (
     'color-focus': var(--btn-alternative-text-color-focus),
     'color-disabled': var(--btn-alternative-text-color-disabled),
     'padding': var(--btn-padding-vertical) var(--btn-padding-horizontal),
-    'padding-small': var(--btn-alternative-padding-small),  
+    'padding-small': var(--btn-alternative-padding-small),
     'padding-icons': var(--btn-alternative-padding-with-icons),
     'opacity': var(--btn-alternative-disabled-opacity),
     'icon-padding': var(--btn-alternative-icon-padding)
@@ -115,7 +115,7 @@ $button-colors: (
     'color-focus': var(--btn-save-text-color-focus),
     'color-disabled': var(--btn-save-text-color-disabled),
     'padding': var(--btn-padding-vertical) var(--btn-padding-horizontal),
-    'padding-small': var(--btn-save-padding-small),  
+    'padding-small': var(--btn-save-padding-small),
     'padding-icons': var(--btn-save-padding-with-icons),
     'opacity': var(--btn-save-disabled-opacity),
     'icon-padding': var(--btn-save-icon-padding)
@@ -138,7 +138,7 @@ $button-colors: (
     'color-focus': var(--btn-delete-text-color-focus),
     'color-disabled': var(--btn-delete-text-color-disabled),
     'padding': var(--btn-padding-vertical) var(--btn-padding-horizontal),
-    'padding-small': var(--btn-delete-padding-small),  
+    'padding-small': var(--btn-delete-padding-small),
     'padding-icons': var(--btn-delete-padding-with-icons),
     'opacity': var(--btn-delete-disabled-opacity),
     'icon-padding': var(--btn-delete-icon-padding)
@@ -184,7 +184,7 @@ $button-colors: (
         min-height: var(--btn-min-height-small);
         padding: map.get($color, 'padding-small');
       }
-      
+
       // Add padding to the button when it has an icon on right
       &:has(:nth-child(2):is(svg, i)) {
         padding-right: map.get($color, 'icon-padding');
@@ -207,7 +207,7 @@ $button-colors: (
       &:has(:is(svg, i):only-child) {
         padding: var(--btn-padding-vertical);
       }
-
+      
       &:focus {
         background-color: map.get($color, 'background-focus');
         color: map.get($color, 'color-focus');
