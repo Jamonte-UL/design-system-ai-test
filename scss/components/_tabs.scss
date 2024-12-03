@@ -17,7 +17,7 @@ $tabs-sizes: (
 );
 
 .#{variables.$prefix}tabs {
-  font-family: var(--tabs-font-family);
+  font-family: var(--app-font-family);
   font-weight: 400;
 
   &__group {

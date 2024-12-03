@@ -8,9 +8,9 @@
 
   /* header */
   --apphead-font-family: 'Poppins', 'Arial', sans-serif;
-  --apphead-header-background: #fff;
+  --apphead-header-background: #{palette.$brand-ul-white};
   --apphead-header-border-bottom: none;
-  --apphead-header-shadow: 0px 4px 4px 0px #90909040;
+  --apphead-header-shadow: #{0 pxtorem(4) pxtorem(4) 0 palette.$ultrus-header-shadow};
   --apphead-header-padding: 0 #{pxtorem(24)};
   --apphead-header-padding-mobile: 0 #{pxtorem(8)};
   --apphead-header-height: #{pxtorem(56)};
@@ -213,9 +213,6 @@
   --card-border: #{pxtorem(1)} solid #{palette.$neutral-neutral-gray-50};
   --card-border-radius: #{variables.$card-border-radius-ultrus};
   --card-drop-shadow: #{palette.$ultrus-drop-shadow-card};
-
-  /* tabs */
-  --tabs-font-family: 'Poppins', sans-serif;
 
   /* Alerts */
   --alerts-info-background-color: #{palette.$ultrus-steel-blue-light};

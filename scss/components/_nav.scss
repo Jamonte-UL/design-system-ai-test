@@ -19,7 +19,7 @@ $tabs-sizes: (
 );
 
 .#{variables.$prefix}nav {
-  font-family: var(--tabs-font-family);
+  font-family: var(--app-font-family);
   font-size: pxtorem(16);
 
   &__item {

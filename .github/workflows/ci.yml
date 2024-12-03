@@ -44,4 +44,4 @@ jobs:
           exitZeroOnChanges: true
           exitOnceUploaded: true
           onlyChanged: true
-          skip: "@(renovate/**|dependabot/**|release-please-**)"
+          skip: "@(renovate/**|dependabot/**|release-please-**|doc/**|docs/**)"

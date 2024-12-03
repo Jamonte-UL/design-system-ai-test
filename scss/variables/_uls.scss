@@ -8,10 +8,66 @@
   /* app */
   --app-font-family: 'Open Sans', sans-serif;
 
+  /* master colours */
+  --master-danger-red-disabled: #{palette.$master-danger-danger-red-disabled};
+  --master-danger-red-hover: #{palette.$master-danger-danger-red-hover};
+  --master-danger-red-light: #{palette.$master-danger-danger-red-light};
+  --master-danger-red-pressed: #{palette.$master-danger-danger-red-pressed};
+  --master-danger-red: #{palette.$master-danger-danger-red};
+  --master-info-teal-disabled: #{palette.$master-info-info-teal-disbaled};
+  --master-info-teal-hover: #{palette.$master-info-info-teal-hover};
+  --master-info-teal-light: #{palette.$master-info-info-teal-light};
+  --master-info-teal-pressed: #{palette.$master-info-info-teal-pressed};
+  --master-info-teal: #{palette.$master-info-info-teal};
+  --master-primary-blue-disabled: #{palette.$master-primary-primary-blue-disbaled};
+  --master-primary-blue-focus: #{palette.$master-primary-primary-blue-focus};
+  --master-primary-blue-hover: #{palette.$master-primary-primary-blue-hover};
+  --master-primary-blue-light: #{palette.$master-primary-primary-blue-light};
+  --master-primary-blue-pressed: #{palette.$master-primary-primary-blue-pressed};
+  --master-primary-blue: #{palette.$master-primary-primary-blue};
+  --master-primary-magenta-focus: #{palette.$master-primary-primary-magenta-focus};
+  --master-success-green-disabled: #{palette.$master-success-success-green-disabled};
+  --master-success-green-hover: #{palette.$master-success-success-green-hover};
+  --master-success-green-light: #{palette.$master-success-success-green-light};
+  --master-success-green-light-2: #{palette.$master-success-success-green-light-2};
+  --master-success-green-pressed: #{palette.$master-success-success-green-pressed};
+  --master-success-green: #{palette.$master-success-success-green};
+  --master-transparent-black: #{palette.$master-transparent-black};
+  --master-transparent-white: #{palette.$master-transparent-white};
+  --master-warning-orange-disabled: #{palette.$master-warning-warning-orange-diabled};
+  --master-warning-orange-hover: #{palette.$master-warning-warning-orange-hover};
+  --master-warning-orange-light-1: #{palette.$master-warning-warning-orange-light-1};
+  --master-warning-orange-light-2: #{palette.$master-warning-warning-orange-light-2};
+  --master-warning-orange-pressed: #{palette.$master-warning-warning-orange-pressed};
+  --master-warning-orange: #{palette.$master-warning-warning-orange};
+  --master-btn-drop-shadow: #{palette.$master-btn-drop-shadow};
+  --master-color-brown-1: #{palette.$master-color-brown-1};
+  --master-color-brown-2: #{palette.$master-color-brown-2};
+  --master-color-brown-3: #{palette.$master-color-brown-3};
+  --master-color-brown-4: #{palette.$master-color-brown-4};
+  --master-color-green-1: #{palette.$master-color-green-1};
+  --master-color-green-2: #{palette.$master-color-green-2};
+  --master-color-green-3: #{palette.$master-color-green-3};
+  --master-color-blue-1: #{palette.$master-color-blue-1};
+  --neutral-black-disabled: #{palette.$neutral-neutral-black-disabled};
+  --neutral-gray-20: #{palette.$neutral-neutral-gray-20};
+  --neutral-gray-30: #{palette.$neutral-neutral-gray-30};
+  --neutral-gray-40: #{palette.$neutral-neutral-gray-40};
+  --neutral-gray-50: #{palette.$neutral-neutral-gray-50};
+  --neutral-gray-60: #{palette.$neutral-neutral-gray-60};
+  --neutral-gray-70: #{palette.$neutral-neutral-gray-70};
+  --neutral-gray-80: #{palette.$neutral-neutral-gray-80};
+  --neutral-gray-90: #{palette.$neutral-neutral-gray-90};
+  --neutral-white-disabled: #{palette.$neutral-neutral-white-disabled};
+  --brand-ul-black: #{palette.$brand-ul-black};
+  --brand-ul-dark-red: #{palette.$brand-ul-dark-red};
+  --brand-ul-red: #{palette.$brand-ul-red};
+  --brand-ul-white: #{palette.$brand-ul-white};
+
   /* header */
   --apphead-font-family: 'Poppins', 'Arial', sans-serif;
-  --apphead-header-background: #fff;
-  --apphead-header-border-bottom: 0.0625rem solid #ccc;
+  --apphead-header-background: #{palette.$brand-ul-white};
+  --apphead-header-border-bottom: 0.0625rem solid #{palette.$neutral-neutral-gray-40};
   --apphead-header-shadow: transparent;
   --apphead-header-padding: 0 #{pxtorem(24)};
   --apphead-header-padding-mobile: 0 #{pxtorem(8)};
@@ -215,9 +271,6 @@
   --card-border: #{pxtorem(1)} solid #{palette.$neutral-neutral-gray-50};
   --card-border-radius: none;
   --card-drop-shadow: none;
-
-  /* tabs */
-  --tabs-font-family: 'Open Sans', sans-serif;
 
   /* Alerts */
   --alerts-info-background-color: #{palette.$master-info-info-teal-light};

@@ -1,0 +1,74 @@
+import { Meta, Title } from '@storybook/blocks';
+
+<Meta title="Development/Contributing" />
+
+# Contribute to the Design System
+
+### Prerequisites:
+1. Access to the [Underwriters Labs GitHub repository](https://github.com/Underwriters-Labs/design-system)
+2. Node.js ~20.x || latest
+3. Yarn 1.22.x || latest
+
+
+### How to Contribute
+
+1. **Fork the Repository**: 
+    - Navigate to the [repository](https://github.com/Underwriters-Labs/design-system) on GitHub.
+    - Click the "Fork" button in the top right corner to create a copy of the repository in your GitHub account.
+
+2. **Clone the Repository**:
+    - Open your terminal and run the following command to clone the forked repository to your local machine:
+      ```bash
+      git clone https://github.com/YOUR-USERNAME/design-system.git
+      ```
+    - Replace `YOUR-USERNAME` with your GitHub username.
+
+3. **Install Dependencies**:
+    - Navigate to the project directory:
+      ```bash
+      cd design-system
+      ```
+    - Install the required dependencies using Yarn:
+      ```bash
+      yarn install
+      ```
+
+4. **Create a Branch**:
+    - Create a new branch for your feature or bug fix:
+      ```bash
+      git checkout -b your-branch-name
+      ```
+    - Replace `your-branch-name` with a descriptive name for your branch.
+
+5. **Make Changes**:
+    - Make your changes to the codebase using your preferred code editor.
+
+6. **Commit Changes**:
+    - Stage your changes:
+      ```bash
+      git add .
+      ```
+    - Commit your changes with a descriptive commit message:
+      ```bash
+      yarn commit
+      ```
+
+7. **Push Changes**:
+    - Push your changes to your forked repository:
+      ```bash
+      git push origin your-branch-name
+      ```
+    We use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for commit messages. You can use `yarn commit` to create a commit message that follows the Conventional Commits format.
+
+8. **Create a Pull Request**:
+    - Navigate to the original repository on GitHub.
+    - Click the "Compare & pull request" button.
+    - Provide a descriptive title and detailed description of your changes.
+    - Submit the pull request.
+
+9. **Review Process**:
+    - Your pull request will be reviewed by the maintainers.
+    - You may be asked to make additional changes based on feedback.
+    - Once approved, your changes will be merged into the main branch.
+
+Thank you for contributing to the Design System!

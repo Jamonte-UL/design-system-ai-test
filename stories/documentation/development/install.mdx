@@ -1,0 +1,63 @@
+import { Meta, Title } from '@storybook/blocks';
+
+<Meta title="Development/Install package" />
+
+## Installing package
+
+Before installing, ensure you have a Personal Access Token from GitHub with
+`read:packages` permissions, and with SSO enabled. Here are the steps to create
+one:
+
+1. Navigate to [Personal Access Tokens on
+   GitHub](https://github.com/settings/tokens).
+2. Press "Generate a new token". (Use the classic tokens, not fine grained).
+3. Give you token a note/name so you'll recognise it in future.
+4. Check the `read:packages` scope.
+5. Press "Generate the token".
+6. You'll be redirected to your list of tokens. Save the highlighted token
+   somewhere safe. **You won't be able to see it again**.
+7. Press "Enable SSO".
+
+Next, you'll need to configure your package manager (`NPM`, `Yarn1` or `Yarn2`). Either create or add the following to the appropriate config file for the package manager you're using, and replace `YOUR_TOKEN` with the token from step 6 above.
+
+for NPM `.npmrc`
+```conf
+registry=https://registry.npmjs.org
+//npm.pkg.github.com/:_authToken=YOUR_TOKEN
+@underwriters-labs:registry = https://npm.pkg.github.com
+always-auth = true
+```
+
+for Yarn1 `.npmrc`
+```conf
+registry=https://registry.yarnpkg.com/
+//npm.pkg.github.com/:_authToken=YOUR_TOKEN
+@underwriters-labs:registry = https://npm.pkg.github.com
+always-auth = true
+```
+
+for Yarn2 `.yarnrc.yml`
+```yml
+npmScopes:
+  underwriters-labs:
+    npmAlwaysAuth: true
+    npmAuthToken: YOUR_TOKEN
+    npmRegistryServer: https://npm.pkg.github.com
+```
+
+Then, add the component library package using `npm`
+
+```bash
+npm install @underwriters-labs/design-system
+```
+
+or `yarn`
+```bash
+yarn add @underwriters-labs/design-system
+```
+----
+## Versions available
+
+[Changelog](?path=/docs/changelog--docs) view the latest changes to the design system.
+
+[Design System](https://github.com/Underwriters-Labs/design-system/pkgs/npm/design-system) is available as a package on GitHub Packages. 

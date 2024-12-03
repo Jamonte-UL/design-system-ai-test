@@ -1,0 +1,90 @@
+import { ColorItem, ColorPalette, Meta } from '@storybook/blocks';
+import '../../../dist/index.css';
+ 
+<Meta title="Tokens/Colors" />
+# Colors
+
+Those are all colours used in the design system. They are used to create a consistent look and feel across the application. The colours are divided into several categories, such as background colours, border colours, semantics colours, and so on. The colours are defined in the design system as CSS variables, which makes it easy to use them in the application.
+
+## Master Palette colours
+
+<ColorPalette>
+  <ColorItem
+    title="Master Danger"
+    subtitle="Red"
+      colors={{  
+        'red-light': 'var(--master-danger-red-light)',
+        'red': 'var(--master-danger-red)',
+        'red-hover': 'var(--master-danger-red-hover)',  
+        'red-pressed': 'var(--master-danger-red-pressed)'}}
+  />
+  <ColorItem 
+    title="Master Info Teal" 
+    subtitle="Teal" 
+    colors={{ 
+        'info-teal-light': 'var(--master-info-teal-light)',
+        'info-teal': 'var(--master-info-teal)',
+        'info-teal-hover': 'var(--master-info-teal-hover)',
+        'info-teal-pressed': 'var(--master-info-teal-pressed)' }}
+  />
+  <ColorItem 
+    title="Primary Blue" 
+    subtitle="Ocean" 
+    colors={{
+        'primary-blue-light': 'var(--master-primary-blue-light)',
+        'primary-blue-focus': 'var(--master-primary-blue-focus)',
+        'primary-blue': 'var(--master-primary-blue)',
+        'primary-blue-hover': 'var(--master-primary-blue-hover)',
+        'primary-blue-pressed': 'var(--master-primary-blue-pressed)' }}
+  />
+  <ColorItem 
+    title="Primary Green" 
+    subtitle="Green" 
+    colors={{ 
+        'green-light': 'var(--master-success-green-light)',
+        'green-light-2': 'var(--master-success-green-light-2)',
+        'green': 'var(--master-success-green)',
+        'green-hover': 'var(--master-success-green-hover)',
+        'green-pressed': 'var(--master-success-green-pressed)' }}
+  />
+  <ColorItem 
+    title="Secondary Green" 
+    subtitle="Green" 
+    colors={{ 
+        'color-green-1': 'var(--master-color-green-1)',
+        'color-green-2': 'var(--master-color-green-2)',
+        'color-green-3': 'var(--master-color-green-3)' }}
+  />
+  <ColorItem 
+    title="Primary Orange" 
+    subtitle="Orange" 
+    colors={{ 
+        'orange-light-2': 'var(--master-warning-orange-light-2)',
+        'orange-light-1': 'var(--master-warning-orange-light-1)',
+        'orange': 'var(--master-warning-orange)',
+        'orange-hover': 'var(--master-warning-orange-hover)',
+        'orange-pressed': 'var(--master-warning-orange-pressed)' }}
+  />
+  <ColorItem 
+    title="Primary Brown" 
+    subtitle="Brown" 
+    colors={{ 
+        'brown-1': 'var(--master-color-brown-1)',
+        'brown-2': 'var(--master-color-brown-2)',
+        'brown-3': 'var(--master-color-brown-3)',
+        'brown-4': 'var(--master-color-brown-4)' }}
+  />
+  <ColorItem 
+    title="Primary Gray" 
+    subtitle="Gray" 
+    colors={{ 
+        'gray-20': 'var(--neutral-gray-20)',
+        'gray-30': 'var(--neutral-gray-30)',
+        'gray-40': 'var(--neutral-gray-40)',
+        'gray-50': 'var(--neutral-gray-50)',
+        'gray-60': 'var(--neutral-gray-60)',
+        'gray-70': 'var(--neutral-gray-70)',
+        'gray-80': 'var(--neutral-gray-80)',
+        'gray-90': 'var(--neutral-gray-90)' }}
+  />
+</ColorPalette>

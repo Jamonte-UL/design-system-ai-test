@@ -1,35 +1,6 @@
 # Changelog
 
-## [3.2.4](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.2.3...design-system-v3.2.4) (2024-11-08)
-
-
-### Bug Fixes
-
-* **setup:** fixed an issue on imports for individual components ([#24](https://github.com/Underwriters-Labs/design-system/issues/24)) ([8c2defe](https://github.com/Underwriters-Labs/design-system/commit/8c2defec4c385b48ef7ff33a346aa7628f6ae18b))
-
-## [3.2.3](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.2.2...design-system-v3.2.3) (2024-11-08)
-
-
-### Bug Fixes
-
-* **config:** amended package file ([#21](https://github.com/Underwriters-Labs/design-system/issues/21)) ([37abe3a](https://github.com/Underwriters-Labs/design-system/commit/37abe3a699c1d2061be273dc47391a992cdce7f0))
-
-## [3.2.2](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.2.1...design-system-v3.2.2) (2024-11-07)
-
-
-### Bug Fixes
-
-* **config:** package json fix ([#19](https://github.com/Underwriters-Labs/design-system/issues/19)) ([f3a8461](https://github.com/Underwriters-Labs/design-system/commit/f3a84619080610c7398b2d5062cf94675ca75b35))
-
-## [3.2.1](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.2.0...design-system-v3.2.1) (2024-11-07)
-
-
-### Bug Fixes
-
-* **config:** amended fix to release pipelinne ([#17](https://github.com/Underwriters-Labs/design-system/issues/17)) ([b4a73f9](https://github.com/Underwriters-Labs/design-system/commit/b4a73f9ed1305650b2cae06ad71a29b76b2c4c07))
-
-## [3.2.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.1.0...design-system-v3.2.0) (2024-11-07)
-
+## [3.2.4](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.1.0...design-system-v3.2.4) (2024-11-08)
 
 ### Features
 

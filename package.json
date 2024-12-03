@@ -3,6 +3,7 @@
   "version": "3.2.4",
   "description": "UL design system",
   "main": "index.css",
+  "type": "module",
   "scripts": {
     "gulp": "gulp",
     "gulp-compile": "gulp compileSass",
@@ -78,6 +79,11 @@
   "config": {
     "commitizen": {
       "path": "./node_modules/cz-customizable"
+    }
+  },
+  "husky": {
+    "hooks": {
+      "prepare-commit-msg": "exec < /dev/tty && npx cz --hook || true"
     }
   }
 }
