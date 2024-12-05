@@ -238,4 +238,7 @@
   --group-buttons-margin-left-primary: #{pxtorem(0)};
   --group-buttons-margin-left-secondary: #{pxtorem(-1)};
   --group-buttons-margin-left-alternative: #{pxtorem(-1)};
+
+  /* spinner */
+  --spinner-color: #{palette.$brand-ul-dark-red};
 }

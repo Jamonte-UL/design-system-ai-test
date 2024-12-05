@@ -1,0 +1,97 @@
+@use 'sass:map';
+@use '../variables/variables';
+@use '../variables/palette';
+@use '../functions/px-to-rem' as *;
+
+$spinner-sizes: (
+  'small': (
+    border-thickness: pxtorem(2),
+    radius: pxtorem(16),
+    edge: pxtorem(0),
+    top: pxtorem(1)
+  ),
+  'medium': (
+    border-thickness: pxtorem(2),
+    radius: pxtorem(24),
+    edge: pxtorem(2),
+    top: pxtorem(2)
+  ),
+  'large': (
+    border-thickness: pxtorem(3),
+    radius: pxtorem(32),
+    edge: pxtorem(2),
+    top: pxtorem(2)
+  ),
+  'xtra-large': (
+    border-thickness: pxtorem(4),
+    radius: pxtorem(40),
+    edge: pxtorem(3),
+    top: pxtorem(2)
+  )
+);
+
+.#{variables.$prefix}spinner,
+progress.#{variables.$prefix}spinner {
+  animation: spin 1s linear(0 0%, 0.38 25%, 1 100%) infinite;
+  appearance: none;
+  background: none;
+  border-radius: 50%;
+  box-sizing: content-box;
+  position: relative;
+
+  @each $size, $settings in $spinner-sizes {
+    &.-#{$size} {
+      border: map.get($settings, 'border-thickness')
+        solid
+        palette.$neutral-neutral-gray-80;
+      border-top: map.get($settings, 'border-thickness')
+        solid
+        var(--spinner-color);
+      height: map.get($settings, 'radius');
+      width: map.get($settings, 'radius');
+
+      &::before,
+      &::after {
+        background: var(--spinner-color);
+        border-radius: 50%;
+        content: '';
+        display: block;
+        height: map.get($settings, 'border-thickness');
+        position: absolute;
+        width: map.get($settings, 'border-thickness');
+      }
+
+      &::before {
+        right: map.get($settings, 'edge');
+        top: map.get($settings, 'top');
+      }
+
+      &::after {
+        left: map.get($settings, 'edge');
+        top: map.get($settings, 'top');
+      }
+    }
+  }
+
+  &::-moz-progress-bar {
+    background: none;
+  }
+
+  &::-webkit-progress-bar {
+    display: none;
+  }
+
+  &::-ms-fill {
+    animation-name: none;
+  }
+
+  @keyframes spin {
+    0% {
+      transform: rotate(0deg);
+    }
+
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+}
