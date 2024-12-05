@@ -29,7 +29,7 @@ $alert-colors: (
 .#{variables.$prefix}inline-alert {
   box-shadow: 0 pxtorem(4) pxtorem(2) 0 palette.$inline-alert-drop-shadow-color;
   display: flex;
-  font-family: 'Open Sans', sans-serif;
+  font-family: var(--app-font-family);
   font-size: pxtorem(14);
   font-weight: 400;
   padding: pxtorem(8) pxtorem(8) pxtorem(8) pxtorem(16);

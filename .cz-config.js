@@ -28,7 +28,8 @@ module.exports = {
     { name: 'core' },
     { name: 'docs' },
     { name: 'setup' },
-    { name: 'radio-button' }
+    { name: 'radio-button' },
+    { name: 'progress' }
   ],
 
   appendBranchNameToCommitMessage: false,
