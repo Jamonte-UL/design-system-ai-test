@@ -7,7 +7,6 @@ const meta = {
   render: (args) => {
     return `<div style="display: flex; flex-direction: column; align-items: center">
         <progress class="${args.ultheme} ul-spinner -${args.spinnerSize}"></progress>
-        <div class="${args.ultheme} ul-spinner -${args.spinnerSize}"></div>
       </div>`;
   },
   argTypes: {

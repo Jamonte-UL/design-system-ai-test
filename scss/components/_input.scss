@@ -1,0 +1,54 @@
+@use 'sass:map';
+@use '../functions/px-to-rem' as *;
+@use '../variables/palette';
+@use '../variables/variables';
+
+$input-sizes: (
+  'small': (
+    height: pxtorem(32)
+  ),
+  'large': (
+    height: pxtorem(40)
+  )
+);
+
+.#{variables.$prefix}input {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Open Sans', sans-serif;
+  font-size: pxtorem(16);
+  font-weight: 400;
+
+  &__label {
+    margin-bottom: pxtorem(8);
+  }
+
+  @each $size, $settings in $input-sizes {
+    &.-#{$size} > &__input,
+    &.-#{$size} > input[type='text'] {
+      height: map.get($settings, 'height');
+    }
+  }
+
+  &__input,
+  input[type='text'] {
+    border: pxtorem(1) solid variables.$border-contrast;
+    border-radius: pxtorem(3);
+    font-size: pxtorem(14);
+    height: pxtorem(40);
+    padding: 0 pxtorem(16);
+
+    &::placeholder {
+      color: variables.$border-contrast;
+    }
+
+    &:focus-visible {
+      outline: none;
+    }
+  }
+
+  &__input:focus,
+  input[type='text']:focus {
+    border: pxtorem(1) solid var(--input-focus-color);
+  }
+}

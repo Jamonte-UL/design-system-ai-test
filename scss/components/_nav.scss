@@ -3,21 +3,6 @@
 @use '../variables/palette';
 @use '../variables/variables';
 
-$tabs-sizes: (
-  'medium': (
-    font-size: pxtorem(14),
-    font-weight: 400,
-    height: pxtorem(32),
-    padding: pxtorem(8) pxtorem(16)
-  ),
-  'large': (
-    font-size: pxtorem(16),
-    font-weight: 400,
-    height: pxtorem(40),
-    padding: pxtorem(8) pxtorem(16)
-  )
-);
-
 .#{variables.$prefix}nav {
   font-family: var(--app-font-family);
   font-size: pxtorem(16);

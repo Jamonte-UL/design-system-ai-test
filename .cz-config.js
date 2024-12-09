@@ -29,7 +29,8 @@ module.exports = {
     { name: 'docs' },
     { name: 'setup' },
     { name: 'radio-button' },
-    { name: 'progress' }
+    { name: 'progress' },
+    { name: 'input' }
   ],
 
   appendBranchNameToCommitMessage: false,
