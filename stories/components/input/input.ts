@@ -29,4 +29,8 @@ export interface InputProps {
    * input state
    **/
   inputState: EInputState;
+  /**
+   * show spinner
+   **/
+  showSpinner: boolean;
 }

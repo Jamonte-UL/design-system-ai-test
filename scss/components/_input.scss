@@ -5,10 +5,12 @@
 
 $input-sizes: (
   'small': (
-    height: pxtorem(32)
+    height: pxtorem(32),
+    spinnertop: pxtorem(-27)
   ),
   'large': (
-    height: pxtorem(40)
+    height: pxtorem(40),
+    spinnertop: pxtorem(-35)
   )
 );
 
@@ -18,6 +20,7 @@ $input-sizes: (
   font-family: 'Open Sans', sans-serif;
   font-size: pxtorem(16);
   font-weight: 400;
+  position: absolute;
 
   &__label {
     margin-bottom: pxtorem(8);
@@ -27,6 +30,10 @@ $input-sizes: (
     &.-#{$size} > &__input,
     &.-#{$size} > input[type='text'] {
       height: map.get($settings, 'height');
+    }
+
+    &.-#{$size}> &__spinner {
+      top: map.get($settings, 'spinnertop');
     }
   }
 
@@ -83,5 +90,10 @@ $input-sizes: (
 
   &__state-icon {
     margin-right: pxtorem(4);
+  }
+
+  &__spinner {
+    left: 90%;
+    position: relative;
   }
 }

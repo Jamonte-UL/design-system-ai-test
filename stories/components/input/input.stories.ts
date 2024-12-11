@@ -14,6 +14,7 @@ const meta = {
   <div class="${args.ultheme} ul-input -${args.inputSize}" style="width: 343px" >
     <label class="ul-input__label" for="first-name">${args.labelText}</label>
     <input class="ul-input__input ${inputStateClass}" type="text" name="group" id="first-name" placeholder="${args.placeholderText}">
+    ${ args.showSpinner ? `<div class="${args.ultheme} ul-spinner ${args.inputSize === 'large' ? '-medium' : '-small'} ul-input__spinner"></div>` : '' }
     ${helperText}
   </div>
 </form>`;
@@ -45,6 +46,11 @@ const meta = {
       name: 'Input State',
       control: { type: 'select' },
       options: [EInputState.Pristine, EInputState.Error, EInputState.Success]
+    },
+    showSpinner: {
+      name: 'Show spinner',
+      control: 'boolean',
+      default: false
     }
   }
 } satisfies Meta<InputProps>;
@@ -59,7 +65,8 @@ export const Default: Story = {
     placeholderText: 'Long placeholder',
     inputSize: 'large',
     showHelperText: false,
-    inputState: EInputState.Pristine
+    inputState: EInputState.Pristine,
+    showSpinner: false
   }
 };
 
@@ -70,7 +77,8 @@ export const largeInputWithLabel: Story = {
     placeholderText: '',
     inputSize: 'large',
     showHelperText: false,
-    inputState: EInputState.Pristine
+    inputState: EInputState.Pristine,
+    showSpinner: false
   }
 };
 
@@ -81,7 +89,8 @@ export const largeInputWithFocusState: Story = {
     placeholderText: '',
     inputSize: 'large',
     showHelperText: false,
-    inputState: EInputState.Pristine
+    inputState: EInputState.Pristine,
+    showSpinner: false
   },
   play: () => {
     const input = document.getElementById('first-name') as HTMLInputElement;
@@ -96,7 +105,8 @@ export const largeInputWithPlaceholder: Story = {
     placeholderText: 'Placeholder text',
     inputSize: 'large',
     showHelperText: false,
-    inputState: EInputState.Pristine
+    inputState: EInputState.Pristine,
+    showSpinner: false
   }
 };
 
@@ -107,7 +117,8 @@ export const largeInputWithHelperText: Story = {
     placeholderText: 'Placeholder text',
     inputSize: 'large',
     showHelperText: true,
-    inputState: EInputState.Pristine
+    inputState: EInputState.Pristine,
+    showSpinner: false
   }
 };
 
@@ -118,7 +129,8 @@ export const largeInputSuccess: Story = {
     placeholderText: 'Placeholder text',
     inputSize: 'large',
     showHelperText: true,
-    inputState: EInputState.Success
+    inputState: EInputState.Success,
+    showSpinner: false
   }
 };
 
@@ -129,7 +141,20 @@ export const largeInputError: Story = {
     placeholderText: 'Placeholder text',
     inputSize: 'large',
     showHelperText: true,
-    inputState: EInputState.Error
+    inputState: EInputState.Error,
+    showSpinner: false
+  }
+};
+
+export const largeInputWithSpinner: Story = {
+  args: {
+    ultheme: 'uls',
+    labelText: 'Single line input - With placeholder text',
+    placeholderText: 'Placeholder text',
+    inputSize: 'large',
+    showHelperText: false,
+    inputState: EInputState.Pristine,
+    showSpinner: true
   }
 };
 
@@ -140,7 +165,8 @@ export const smallInputWithLabel: Story = {
     placeholderText: '',
     inputSize: 'small',
     showHelperText: false,
-    inputState: EInputState.Pristine
+    inputState: EInputState.Pristine,
+    showSpinner: false
   }
 };
 
@@ -151,7 +177,8 @@ export const smallInputWithFocusState: Story = {
     placeholderText: '',
     inputSize: 'small',
     showHelperText: false,
-    inputState: EInputState.Pristine
+    inputState: EInputState.Pristine,
+    showSpinner: false
   },
   play: () => {
     const input = document.getElementById('first-name') as HTMLInputElement;
@@ -166,7 +193,8 @@ export const smallInputWithPlaceholder: Story = {
     placeholderText: 'Placeholder text',
     inputSize: 'small',
     showHelperText: false,
-    inputState: EInputState.Pristine
+    inputState: EInputState.Pristine,
+    showSpinner: false
   }
 };
 
@@ -177,7 +205,8 @@ export const smallInputWithHelperText: Story = {
     placeholderText: 'Placeholder text',
     inputSize: 'small',
     showHelperText: true,
-    inputState: EInputState.Pristine
+    inputState: EInputState.Pristine,
+    showSpinner: false
   }
 };
 
@@ -188,7 +217,8 @@ export const smallInputSuccess: Story = {
     placeholderText: 'Placeholder text',
     inputSize: 'small',
     showHelperText: true,
-    inputState: EInputState.Success
+    inputState: EInputState.Success,
+    showSpinner: false
   }
 };
 
@@ -199,6 +229,19 @@ export const smallInputError: Story = {
     placeholderText: 'Placeholder text',
     inputSize: 'small',
     showHelperText: true,
-    inputState: EInputState.Error
+    inputState: EInputState.Error,
+    showSpinner: false
+  }
+};
+
+export const smallInputWithSpinner: Story = {
+  args: {
+    ultheme: 'uls',
+    labelText: 'Single line input - With placeholder text',
+    placeholderText: 'Placeholder text',
+    inputSize: 'small',
+    showHelperText: false,
+    inputState: EInputState.Pristine,
+    showSpinner: true
   }
 };
