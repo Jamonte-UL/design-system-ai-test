@@ -305,4 +305,6 @@
 
   /* input */
   --input-focus-color: #{palette.$master-primary-primary-blue-focus};
+  --input-success-color: #{palette.$master-success-success-green};
+  --input-error-color: #{palette.$master-danger-danger-red};
 }

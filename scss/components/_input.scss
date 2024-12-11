@@ -32,7 +32,6 @@ $input-sizes: (
 
   &__input,
   input[type='text'] {
-    border: pxtorem(1) solid variables.$border-contrast;
     border-radius: pxtorem(3);
     font-size: pxtorem(14);
     height: pxtorem(40);
@@ -47,8 +46,42 @@ $input-sizes: (
     }
   }
 
+  &__input,
+  input {
+    &--pristine {
+      border: pxtorem(1) solid variables.$border-contrast;
+    }
+
+    &--success {
+      border: pxtorem(1) solid var(--input-success-color);
+    }
+
+    &--error {
+      border: pxtorem(1) solid var(--input-error-color);
+    }
+  }
+
   &__input:focus,
   input[type='text']:focus {
     border: pxtorem(1) solid var(--input-focus-color);
+  }
+
+  &__helper-text {
+    align-items: center;
+    display: flex;
+    font-size: pxtorem(12);
+    margin-top: pxtorem(8);
+
+    &--error {
+      color: var(--input-error-color);
+    }
+
+    &--success {
+      color: var(--input-success-color);
+    }
+  }
+
+  &__state-icon {
+    margin-right: pxtorem(4);
   }
 }
