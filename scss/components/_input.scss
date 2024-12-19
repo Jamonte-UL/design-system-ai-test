@@ -5,12 +5,10 @@
 
 $input-sizes: (
   'small': (
-    height: pxtorem(32),
-    spinnertop: pxtorem(-27)
+    height: pxtorem(32)
   ),
   'large': (
-    height: pxtorem(40),
-    spinnertop: pxtorem(-35)
+    height: pxtorem(40)
   )
 );
 
@@ -20,41 +18,25 @@ $input-sizes: (
   font-family: 'Open Sans', sans-serif;
   font-size: pxtorem(16);
   font-weight: 400;
-  position: absolute;
 
   &__label {
     margin-bottom: pxtorem(8);
   }
 
   @each $size, $settings in $input-sizes {
-    &.-#{$size} > &__input,
-    &.-#{$size} > input[type='text'] {
+    &.-#{$size} &__input,
+    &.-#{$size} input[type='text'] {
       height: map.get($settings, 'height');
     }
-
-    &.-#{$size}> &__spinner {
-      top: map.get($settings, 'spinnertop');
-    }
   }
 
-  &__input,
-  input[type='text'] {
+  &__wrapper {
+    align-items: center;
+    border: pxtorem(1) solid variables.$border-contrast;
     border-radius: pxtorem(3);
-    font-size: pxtorem(14);
-    height: pxtorem(40);
-    padding: 0 pxtorem(16);
+    display: flex;
+    justify-content: space-between;
 
-    &::placeholder {
-      color: variables.$border-contrast;
-    }
-
-    &:focus-visible {
-      outline: none;
-    }
-  }
-
-  &__input,
-  input {
     &--pristine {
       border: pxtorem(1) solid variables.$border-contrast;
     }
@@ -68,9 +50,47 @@ $input-sizes: (
     }
   }
 
-  &__input:focus,
+  &__input,
+  input[type='text'] {
+    background: none;
+    border: none;
+    flex-grow: 1;
+    font-size: pxtorem(14);
+    height: pxtorem(40);
+    padding: 0 pxtorem(16);
+
+    &::placeholder {
+      color: variables.$border-contrast;
+    }
+
+    &:focus-visible {
+      outline: none;
+    }
+  }
+
   input[type='text']:focus {
+    border: none;
+    outline: none;
+  }
+
+  &__wrapper:focus-within {
     border: pxtorem(1) solid var(--input-focus-color);
+  }
+
+  &:disabled &__input,
+  &__input:disabled,
+  input[type='text']:disabled {
+    background-color: inherit;
+    color: palette.$disabled-text-grey !important;
+
+    &::placeholder {
+      color: palette.$disabled-text-grey !important;
+    }
+  }
+
+  .-disabled > &__label,
+  &:disabled > &__label {
+    color: palette.$disabled-text-grey !important;
   }
 
   &__helper-text {
@@ -93,7 +113,33 @@ $input-sizes: (
   }
 
   &__spinner {
-    left: 90%;
-    position: relative;
+    margin-right: pxtorem(8);
+  }
+
+  &__button {
+    outline: 0 !important;
+  }
+
+  &__uls-button {
+    border-left: pxtorem(1) solid palette.$brand-ul-black;
+  }
+
+  &__uls-button.-primary {
+    border-left: none;
+  }
+
+  &__ultrus-button {
+    border-bottom-right-radius: 0;
+    border-top-right-radius: 0;
+    font-size: pxtorem(18);
+    padding-right: pxtorem(8) !important;
+  }
+
+  &__ultrus-button.-secondary {
+    border-left: var(--btn-secondary-border-color);
+  }
+
+  &__reset-button {
+    margin-right: pxtorem(8);
   }
 }

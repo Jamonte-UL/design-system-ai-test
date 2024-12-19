@@ -16,11 +16,13 @@ $icon-themes: (
   inactive: variables.$secondary-hover,
 );
 $icon-sizes: (
+  extra-small: pxtorem(8),
   small: pxtorem(16),
   medium: pxtorem(24),
   large: pxtorem(32),
 );
 $padded-icon-sizes: (
+  extra-small: pxtorem(6),
   small: pxtorem(8),
   medium: pxtorem(16),
   large: pxtorem(24),

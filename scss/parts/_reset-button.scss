@@ -1,0 +1,44 @@
+@use '../functions/px-to-rem' as *;
+@use '../variables/palette';
+@use '../variables/variables';
+
+.#{variables.$prefix}reset-button {
+  align-items: center;
+  background: none;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+
+  &.-input {
+    background: palette.$neutral-neutral-gray-60;
+  }
+
+  &:hover {
+    background: palette.$neutral-neutral-gray-60;
+  }
+
+  &:active {
+    background: palette.$neutral-neutral-gray-50;
+  }
+
+  &:focus {
+    background: palette.$neutral-neutral-gray-50;
+    border: pxtorem(1) solid palette.$master-primary-primary-blue-focus;
+  }
+
+  &.-small {
+    height: pxtorem(8);
+    width: pxtorem(8);
+  }
+
+  &.-medium {
+    height: pxtorem(16);
+    width: pxtorem(16);
+  }
+
+  &.-large {
+    height: pxtorem(24);
+    width: pxtorem(24);
+  }
+}

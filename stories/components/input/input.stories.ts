@@ -1,23 +1,31 @@
 import { Meta, StoryObj } from '@storybook/html';
-import { EInputState, InputProps } from './input';
+import IconsLists from '../icon/icon.list';
+import { EInputState, InputPropsWithVariations } from './input';
+import { inputRenderer } from './input-factory';
+import { inputStoriesList } from './input-list';
 
 const meta = {
-  title: 'Components/Input',
-  tags: ['autodocs'],
+  title: 'Components/Forms/Input',
+  tags: [],
   render: (args) => {
-    let helperTextIcon = `${args.inputState !== EInputState.Pristine ? (args.inputState === EInputState.Success ? `<i class="ul-icon -small ul-input__state-icon">check</i>` : `<span class="ul-input__state-icon">X</span>`) : ''}`;
-    let helperTextClass = `${args.inputState !== EInputState.Pristine ? (args.inputState === EInputState.Success ? 'ul-input__helper-text--success' : 'ul-input__helper-text--error') : ''}`;
-    let helperText = `${args.showHelperText || args.inputState !== EInputState.Pristine ? `<span class="ul-input__helper-text ${helperTextClass}">${helperTextIcon} Helper text goes here when needed</span>` : ''}`;
-    let inputStateClass = `ul-input__input--${args.inputState}`;
+    // render single component with arg properties for storybook preview
+    if (!args.variations) {
+      let content = inputRenderer(args);
+      return `<form action="">${content}</form>`;
+    }
 
-    return `<form action="" style="height: 400px">
-  <div class="${args.ultheme} ul-input -${args.inputSize}" style="width: 343px" >
-    <label class="ul-input__label" for="first-name">${args.labelText}</label>
-    <input class="ul-input__input ${inputStateClass}" type="text" name="group" id="first-name" placeholder="${args.placeholderText}">
-    ${ args.showSpinner ? `<div class="${args.ultheme} ul-spinner ${args.inputSize === 'large' ? '-medium' : '-small'} ul-input__spinner"></div>` : '' }
-    ${helperText}
-  </div>
-</form>`;
+    let htmlContents = '';
+    args.variations?.map((variation) => {
+      let tempVariation = Object.assign({}, variation);
+      args.overrides?.forEach((override) => {
+        tempVariation[override.property] = override.value;
+      });
+      htmlContents += inputRenderer(tempVariation);
+    });
+
+    return `<form action="" style="height: 100%; margin-bottom: 32px;">
+      ${htmlContents}
+    </form>`;
   },
   argTypes: {
     ultheme: {
@@ -51,12 +59,78 @@ const meta = {
       name: 'Show spinner',
       control: 'boolean',
       default: false
+    },
+    showButton: {
+      name: 'Show button',
+      control: 'boolean',
+      default: false
+    },
+    buttonType: {
+      name: 'Button Type',
+      control: { type: 'select' },
+      options: [
+        'primary',
+        'secondary',
+        'tertiary',
+        'save',
+        'delete',
+        'alternative'
+      ],
+      if: { arg: 'showButton' }
+    },
+    isButtonLabelVisible: {
+      name: 'Toggle label',
+      control: 'boolean',
+      if: { arg: 'showButton' }
+    },
+    buttonLabel: {
+      name: 'Button Label',
+      control: 'text',
+      if: { arg: 'isButtonLabelVisible', eq: true }
+    },
+    leftIcon: {
+      name: 'Toggle left icon',
+      control: 'boolean',
+      if: { arg: 'showButton', eq: true }
+    },
+    leftIcons: {
+      name: 'Select Icon',
+      control: {
+        type: 'select'
+      },
+      options: IconsLists.materialSymbols,
+      if: { arg: 'leftIcon', eq: true }
+    },
+    rightIcon: {
+      name: 'Toggle right icon',
+      control: 'boolean',
+      if: { arg: 'showButton', eq: true }
+    },
+    rightIcons: {
+      name: 'Select Icon',
+      control: {
+        type: 'select'
+      },
+      options: IconsLists.materialSymbols,
+      if: { arg: 'rightIcon', eq: true }
+    },
+    isDisabled: {
+      name: 'Disabled',
+      control: 'boolean'
+    },
+    isResetButton: {
+      name: 'Reset button',
+      control: 'boolean'
+    },
+    parentWidth: {
+      name: 'Parent Width',
+      control: 'number'
     }
   }
-} satisfies Meta<InputProps>;
+} satisfies Meta<InputPropsWithVariations>;
 
 export default meta;
-type Story = StoryObj<InputProps>;
+type Story = StoryObj<InputPropsWithVariations>;
 
 export const Default: Story = {
   args: {
@@ -66,31 +140,25 @@ export const Default: Story = {
     inputSize: 'large',
     showHelperText: false,
     inputState: EInputState.Pristine,
-    showSpinner: false
+    showSpinner: false,
+    showButton: false,
+    buttonType: 'primary',
+    isButtonLabelVisible: true,
+    buttonLabel: 'Button',
+    leftIcon: false,
+    leftIcons: 'arrow_back',
+    rightIcon: false,
+    rightIcons: 'arrow_forward',
+    isDisabled: false,
+    parentWidth: 343,
+    isResetButton: false
   }
 };
 
-export const largeInputWithLabel: Story = {
+export const largeInputs: Story = {
   args: {
-    ultheme: 'uls',
-    labelText: 'Single line input - With label',
-    placeholderText: '',
-    inputSize: 'large',
-    showHelperText: false,
-    inputState: EInputState.Pristine,
-    showSpinner: false
-  }
-};
-
-export const largeInputWithFocusState: Story = {
-  args: {
-    ultheme: 'uls',
-    labelText: 'Single line input - Focus state',
-    placeholderText: '',
-    inputSize: 'large',
-    showHelperText: false,
-    inputState: EInputState.Pristine,
-    showSpinner: false
+    variations: inputStoriesList,
+    overrides: []
   },
   play: () => {
     const input = document.getElementById('first-name') as HTMLInputElement;
@@ -98,87 +166,15 @@ export const largeInputWithFocusState: Story = {
   }
 };
 
-export const largeInputWithPlaceholder: Story = {
+export const smallInputs: Story = {
   args: {
-    ultheme: 'uls',
-    labelText: 'Single line input - With placeholder text',
-    placeholderText: 'Placeholder text',
-    inputSize: 'large',
-    showHelperText: false,
-    inputState: EInputState.Pristine,
-    showSpinner: false
-  }
-};
-
-export const largeInputWithHelperText: Story = {
-  args: {
-    ultheme: 'uls',
-    labelText: 'Single line input - With placeholder text',
-    placeholderText: 'Placeholder text',
-    inputSize: 'large',
-    showHelperText: true,
-    inputState: EInputState.Pristine,
-    showSpinner: false
-  }
-};
-
-export const largeInputSuccess: Story = {
-  args: {
-    ultheme: 'uls',
-    labelText: 'Single line input - With placeholder text',
-    placeholderText: 'Placeholder text',
-    inputSize: 'large',
-    showHelperText: true,
-    inputState: EInputState.Success,
-    showSpinner: false
-  }
-};
-
-export const largeInputError: Story = {
-  args: {
-    ultheme: 'uls',
-    labelText: 'Single line input - With placeholder text',
-    placeholderText: 'Placeholder text',
-    inputSize: 'large',
-    showHelperText: true,
-    inputState: EInputState.Error,
-    showSpinner: false
-  }
-};
-
-export const largeInputWithSpinner: Story = {
-  args: {
-    ultheme: 'uls',
-    labelText: 'Single line input - With placeholder text',
-    placeholderText: 'Placeholder text',
-    inputSize: 'large',
-    showHelperText: false,
-    inputState: EInputState.Pristine,
-    showSpinner: true
-  }
-};
-
-export const smallInputWithLabel: Story = {
-  args: {
-    ultheme: 'uls',
-    labelText: 'Single line input - With label',
-    placeholderText: '',
-    inputSize: 'small',
-    showHelperText: false,
-    inputState: EInputState.Pristine,
-    showSpinner: false
-  }
-};
-
-export const smallInputWithFocusState: Story = {
-  args: {
-    ultheme: 'uls',
-    labelText: 'Single line input - Focus state',
-    placeholderText: '',
-    inputSize: 'small',
-    showHelperText: false,
-    inputState: EInputState.Pristine,
-    showSpinner: false
+    variations: inputStoriesList,
+    overrides: [
+      {
+        property: 'inputSize',
+        value: 'small'
+      }
+    ]
   },
   play: () => {
     const input = document.getElementById('first-name') as HTMLInputElement;
@@ -186,62 +182,38 @@ export const smallInputWithFocusState: Story = {
   }
 };
 
-export const smallInputWithPlaceholder: Story = {
+export const ultrusInputs: Story = {
   args: {
-    ultheme: 'uls',
-    labelText: 'Single line input - With placeholder text',
-    placeholderText: 'Placeholder text',
-    inputSize: 'small',
-    showHelperText: false,
-    inputState: EInputState.Pristine,
-    showSpinner: false
+    variations: inputStoriesList,
+    overrides: [
+      {
+        property: 'ultheme',
+        value: 'ultrus'
+      }
+    ]
+  },
+  play: () => {
+    const input = document.getElementById('first-name') as HTMLInputElement;
+    input.focus();
   }
 };
 
-export const smallInputWithHelperText: Story = {
+export const ultrusSmallInputs: Story = {
   args: {
-    ultheme: 'uls',
-    labelText: 'Single line input - With placeholder text',
-    placeholderText: 'Placeholder text',
-    inputSize: 'small',
-    showHelperText: true,
-    inputState: EInputState.Pristine,
-    showSpinner: false
-  }
-};
-
-export const smallInputSuccess: Story = {
-  args: {
-    ultheme: 'uls',
-    labelText: 'Single line input - With placeholder text',
-    placeholderText: 'Placeholder text',
-    inputSize: 'small',
-    showHelperText: true,
-    inputState: EInputState.Success,
-    showSpinner: false
-  }
-};
-
-export const smallInputError: Story = {
-  args: {
-    ultheme: 'uls',
-    labelText: 'Single line input - With placeholder text',
-    placeholderText: 'Placeholder text',
-    inputSize: 'small',
-    showHelperText: true,
-    inputState: EInputState.Error,
-    showSpinner: false
-  }
-};
-
-export const smallInputWithSpinner: Story = {
-  args: {
-    ultheme: 'uls',
-    labelText: 'Single line input - With placeholder text',
-    placeholderText: 'Placeholder text',
-    inputSize: 'small',
-    showHelperText: false,
-    inputState: EInputState.Pristine,
-    showSpinner: true
+    variations: inputStoriesList,
+    overrides: [
+      {
+        property: 'ultheme',
+        value: 'ultrus'
+      },
+      {
+        property: 'inputSize',
+        value: 'small'
+      }
+    ]
+  },
+  play: () => {
+    const input = document.getElementById('first-name') as HTMLInputElement;
+    input.focus();
   }
 };

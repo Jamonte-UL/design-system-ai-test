@@ -31,4 +31,7 @@
 @use "components/_group-button";
 @use "components/_spinner";
 @use "components/_progress";
-@use "components/_input"
+@use "components/_input";
+
+// parts
+@use "parts/_reset-button";
