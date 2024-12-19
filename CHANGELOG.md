@@ -1,5 +1,20 @@
 # Changelog
 
+## [3.3.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.2.4...design-system-v3.3.0) (2024-12-19)
+
+
+### Features
+
+* **alerts:** added banner and toast ([#23](https://github.com/Underwriters-Labs/design-system/issues/23)) ([8de21ad](https://github.com/Underwriters-Labs/design-system/commit/8de21adfbad44e5976c8bd161295defd83d825a8))
+* **checkbox:** added checkbox component ([#30](https://github.com/Underwriters-Labs/design-system/issues/30)) ([ee7cc93](https://github.com/Underwriters-Labs/design-system/commit/ee7cc939be497a4b4e13cfd01ae9e4a83328902e))
+* **group-buttons:** added group buttons ([#33](https://github.com/Underwriters-Labs/design-system/issues/33)) ([d451565](https://github.com/Underwriters-Labs/design-system/commit/d4515656a896cd0fbe140486c535b9950686b485))
+* **input:** added button inputs and disabled states ([#64](https://github.com/Underwriters-Labs/design-system/issues/64)) ([3bab558](https://github.com/Underwriters-Labs/design-system/commit/3bab55803080ac95d9a4e8432d0d8c6f78473f3d))
+* **input:** added input label, placeholder & focus ([#41](https://github.com/Underwriters-Labs/design-system/issues/41)) ([ea42589](https://github.com/Underwriters-Labs/design-system/commit/ea425896c21df89bd739ed7b67d88b79e0af136a))
+* **input:** input with spinner ([#43](https://github.com/Underwriters-Labs/design-system/issues/43)) ([2d2be89](https://github.com/Underwriters-Labs/design-system/commit/2d2be895c62bf3037ae0967296a8ed6ce4c5f668))
+* **progress:** determinate and indeterminate progress bar ([#37](https://github.com/Underwriters-Labs/design-system/issues/37)) ([02017cb](https://github.com/Underwriters-Labs/design-system/commit/02017cbe66e3204e7597e6b08b515b592641106a))
+* **radio-button:** added radio-button component ([#27](https://github.com/Underwriters-Labs/design-system/issues/27)) ([3cb1922](https://github.com/Underwriters-Labs/design-system/commit/3cb192279bc4080ea4ebeb8df12e6dbe0562f9bd))
+* **spinner:** spinner component ([#35](https://github.com/Underwriters-Labs/design-system/issues/35)) ([283802c](https://github.com/Underwriters-Labs/design-system/commit/283802cd3ab01e3e357697743124d281a7e77c83))
+
 ## [3.2.4](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.1.0...design-system-v3.2.4) (2024-11-08)
 
 ### Features
