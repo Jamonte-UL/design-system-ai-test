@@ -1,0 +1,29 @@
+@use '../variables/variables';
+@use '../functions/px-to-rem' as *;
+
+.#{variables.$prefix}empty-state {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Open Sans', sans-serif;
+  gap: pxtorem(16);
+  justify-content: center;
+  min-height: 100%;
+  text-align: center;
+  width: pxtorem(290);
+
+  &__heading {
+    font-size: pxtorem(20);
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+  }
+
+  &__description {
+    font-size: pxtorem(14);
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+  }
+}

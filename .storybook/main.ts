@@ -20,6 +20,7 @@ const config: StorybookConfig = {
     name: '@storybook/html-vite',
     options: {}
   },
+  staticDirs: [{ from: '../dist/assets/images/', to: '/assets' }],
   viteFinal: (config) => {
     config.assetsInclude = config.assetsInclude || [];
     if (typeof config.assetsInclude === 'string' || config.assetsInclude instanceof RegExp) {
