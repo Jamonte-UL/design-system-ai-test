@@ -1,0 +1,110 @@
+@use 'sass:map';
+@use '../functions/px-to-rem' as *;
+@use '../variables/palette';
+@use '../variables/variables';
+
+$lozenge-colors: (
+  'secondary': (
+    'background': var(--lozenge-secondary),
+    'border': var(--lozenge-secondary-border),
+    'color': palette.$neutral-neutral-gray-20,
+    'isLightMode': false,
+    'haveDefaultBorder': true
+  ),
+  'warning': (
+    'background': var(--lozenge-warning),
+    'color': palette.$neutral-neutral-gray-20,
+    'isLightMode': true,
+    'background-light': var(--lozenge-warning-light),
+    'border-light': var(--lozenge-warning-light-border),
+    'color-light': palette.$neutral-neutral-gray-20,
+    'haveDefaultBorder': false
+  ),
+  'danger': (
+    'background': var(--lozenge-danger),
+    'color': palette.$brand-ul-white,
+    'isLightMode': true,
+    'background-light': var(--lozenge-danger-light),
+    'border-light': var(--lozenge-danger-light-border),
+    'color-light': var(--lozenge-danger-light-color),
+    'haveDefaultBorder': false
+  ),
+  'success': (
+    'background': var(--lozenge-success),
+    'color': palette.$brand-ul-white,
+    'isLightMode': true,
+    'background-light': var(--lozenge-success-light),
+    'border-light': var(--lozenge-success-light-border),
+    'color-light': var(--lozenge-success-light-color),
+    'haveDefaultBorder': false
+  ),
+  'info': (
+    'background': var(--lozenge-info),
+    'color': palette.$brand-ul-white,
+    'isLightMode': true,
+    'background-light': var(--lozenge-info-light),
+    'border-light': var(--lozenge-info-light-border),
+    'color-light': var(--lozenge-info-light-color),
+    'haveDefaultBorder': false
+  ),
+  'black': (
+    'background': var(--lozenge-black),
+    'color': palette.$brand-ul-white,
+    'isLightMode': false,
+    'haveDefaultBorder': false
+  ),
+  'white': (
+    'background': var(--lozenge-white),
+    'border': var(--lozenge-white-border),
+    'isLightMode': false,
+    'haveDefaultBorder': true
+  )
+);
+
+.#{variables.$prefix}lozenge {
+  align-items: center;
+  border-radius: pxtorem(3);
+  display: inline-flex;
+  font-family: var(--app-font-family);
+  font-size: pxtorem(14);
+  font-style: normal;
+  font-weight: 700;
+  gap: pxtorem(8);
+  height: pxtorem(24);
+  justify-content: center;
+  line-height: pxtorem(24);
+  padding: 0 pxtorem(8);
+  text-transform: uppercase;
+
+  &.-small {
+    font-size: pxtorem(12);
+    height: pxtorem(17);
+    line-height: pxtorem(17);
+    padding: 0 pxtorem(6);
+  }
+
+  .#{variables.$prefix}icon:last-child,
+  .#{variables.$prefix}icon:first-child {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  @each $color, $values in $lozenge-colors {
+    &.-#{$color} {
+      background-color: map.get($values, 'background');
+      color: map.get($values, 'color');
+
+      @if map.get($values, 'haveDefaultBorder') {
+        outline: map.get($values, 'border');
+      }
+      
+      @if map.get($values, 'isLightMode') {
+        &--light {
+          background-color: map.get($values, 'background-light');
+          color: map.get($values, 'color-light');
+          outline: map.get($values, 'border-light');
+        }
+      }
+    }
+  }
+}

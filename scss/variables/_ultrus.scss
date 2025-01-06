@@ -249,4 +249,26 @@
   --input-focus-color: #{palette.$ultrus-sky-blue};
   --input-success-color: #{palette.$ultrus-moss};
   --input-error-color: #{palette.$brand-ul-red};
+
+  /* lozenge */
+  --lozenge-secondary: #{palette.$neutral-neutral-gray-70};
+  --lozenge-secondary-border: #{pxtorem(1) solid palette.$neutral-neutral-gray-50};
+  --lozenge-warning: #{palette.$ultrus-orange};
+  --lozenge-warning-light: #{palette.$ultrus-orange-light};
+  --lozenge-warning-light-border: #{pxtorem(1) solid #{palette.$ultrus-orange}};
+  --lozenge-danger: #{palette.$brand-ul-red};
+  --lozenge-danger-light: #{palette.$master-danger-danger-red-light};
+  --lozenge-danger-light-color: #{palette.$ultrus-secondary-hover};
+  --lozenge-danger-light-border: #{pxtorem(1) solid #{palette.$ultrus-critical-ul-bright-red}};
+  --lozenge-success: #{palette.$ultrus-moss};
+  --lozenge-success-light: #{palette.$ultrus-moss-light};
+  --lozenge-success-light-color: #{palette.$ultrus-moss-dark};
+  --lozenge-success-light-border: #{pxtorem(1) solid #{palette.$ultrus-moss-dark}};
+  --lozenge-info: #{palette.$ultrus-steel-blue};
+  --lozenge-info-light: #{palette.$ultrus-steel-blue-light};
+  --lozenge-info-light-color: #{palette.$ultrus-moss-dark};
+  --lozenge-info-light-border: #{pxtorem(1) solid #{palette.$ultrus-moss-dark}};
+  --lozenge-black: #{palette.$brand-ul-black};
+  --lozenge-white: #{palette.$brand-ul-white};
+  --lozenge-white-border: #{pxtorem(1) solid palette.$brand-ul-black};
 }

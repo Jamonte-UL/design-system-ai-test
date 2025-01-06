@@ -3,7 +3,6 @@
   "version": "3.3.0",
   "description": "UL design system",
   "main": "index.css",
-  "type": "module",
   "scripts": {
     "gulp": "gulp",
     "gulp-compile": "gulp compileSass",
@@ -18,7 +17,7 @@
     "clean": "rimraf dist dist-storybook",
     "stylelint": "stylelint scss/**/*.scss",
     "prepublishOnly": "yarn gulp-compile && yarn copy-assets",
-    "chromatic": "npx chromatic --exit-zero-on-changes"
+    "chromatic": "npx chromatic --exit-zero-on-changes --only-changed --trace-changed"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"

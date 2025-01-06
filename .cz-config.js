@@ -30,7 +30,8 @@ module.exports = {
     { name: 'setup' },
     { name: 'radio-button' },
     { name: 'progress' },
-    { name: 'input' }
+    { name: 'input' },
+    { name: 'lozenge' },
   ],
 
   appendBranchNameToCommitMessage: false,
