@@ -1,0 +1,126 @@
+@use 'sass:map';
+@use '../functions/px-to-rem' as *;
+@use '../variables/palette';
+@use '../variables/variables';
+
+$badge-colors: (
+  'warning': (
+    'background': var(--badge-warning-background-color),
+    'color': var(--badge-warning-color),
+    'hasLightMode': true,
+    'hasBorder': false,
+    'backgroundLight': var(--badge-warning-background-color-light),
+    'colorLight': var(--badge-warning-color-light)
+  ),
+  'danger': (
+    'background': var(--badge-danger-background-color),
+    'color': var(--badge-danger-color),
+    'hasLightMode': true,
+    'hasBorder': false,
+    'backgroundLight': var(--badge-danger-background-color-light),
+    'colorLight': var(--badge-danger-color-light)
+  ),
+  'success': (
+    'background': var(--badge-success-background-color),
+    'color': var(--badge-success-color),
+    'hasLightMode': true,
+    'hasBorder': false,
+    'backgroundLight': var(--badge-success-background-color-light),
+    'colorLight': var(--badge-success-color-light)
+  ),
+  'info': (
+    'background': var(--badge-info-background-color),
+    'color': var(--badge-info-color),
+    'hasLightMode': true,
+    'hasBorder': false,
+    'backgroundLight': var(--badge-info-background-color-light),
+    'colorLight': var(--badge-info-color-light)
+  ),
+  'black': (
+    'background': palette.$brand-ul-black,
+    'color': palette.$brand-ul-white,
+    'hasLightMode': false,
+    'hasBorder': false
+  ),
+  'white': (
+    'background': palette.$brand-ul-white,
+    'color': palette.$brand-ul-black,
+    'hasLightMode': false,
+    'hasBorder': true,
+    'border': pxtorem(1) solid palette.$brand-ul-black
+  )
+);
+
+.#{variables.$prefix}badge {
+  align-items: center;
+  background-color: palette.$neutral-neutral-gray-50;
+  border-radius: pxtorem(100);
+  color: palette.$neutral-neutral-gray-20;
+  display: flex;
+  font-family: 'Open Sans', sans-serif;
+  font-size: pxtorem(14);
+  font-weight: 600;
+  height: pxtorem(16);
+  justify-content: center;
+  line-height: pxtorem(16);
+  padding: pxtorem(4) pxtorem(7.5);
+  text-align: center;
+  width: pxtorem(9);
+
+  @each $color, $values in $badge-colors {
+    &.-#{$color} {
+      background-color: map.get($values, 'background');
+      color: map.get($values, 'color');
+
+      @if map.get($values, 'hasBorder') {
+        outline: map.get($values, 'border');
+      }
+
+      @if map.get($values, 'hasLightMode') {
+        &--light {
+          background-color: map.get($values, 'backgroundLight');
+          color: map.get($values, 'colorLight');
+        }
+      }
+    }
+  }
+
+  &.-small {
+    font-size: pxtorem(12);
+    height: pxtorem(7);
+    line-height: pxtorem(7);
+    padding: pxtorem(4.5);
+    width: pxtorem(7);
+  }
+
+  &.-extra-small {
+    height: pxtorem(8);
+    padding: unset;
+    width: pxtorem(8);
+  }
+}
+
+.#{variables.$prefix}badge-with-icon {
+  display: flex;
+  flex-direction: column;
+
+  .#{variables.$prefix}badge {
+    margin: pxtorem(-16) 0 0 pxtorem(16);
+    position: absolute;
+  }
+
+  .#{variables.$prefix}badge.-small {
+    margin: pxtorem(-9) 0 0 pxtorem(15);
+  }
+}
+
+.#{variables.$prefix}badge-with-text {
+  align-items: center;
+  display: flex;
+  font-family: 'Open Sans', sans-serif;
+  font-size: pxtorem(12);
+  font-style: normal;
+  font-weight: 400;
+  gap: pxtorem(8);
+  line-height: normal;
+}

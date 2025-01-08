@@ -10,14 +10,14 @@
     "gulp-copy-package": "gulp copyPackageJson",
     "cz": "cz",
     "commit": "yarn stylelint && cz",
-    "storybook": "yarn build-storybook && storybook dev -p 6006",
+    "storybook": "yarn build-storybook --webpack-stats-json && storybook dev -p 6006",
     "build": "yarn clean && yarn gulp-compile && yarn copy-assets && yarn gulp-changeUrl && yarn gulp-copy-package",
     "build-storybook": "storybook build -c .storybook -o dist-storybook/sb",
     "copy-assets": "shx cp -r scss/assets dist/assets",
     "clean": "rimraf dist dist-storybook",
     "stylelint": "stylelint scss/**/*.scss",
     "prepublishOnly": "yarn gulp-compile && yarn copy-assets",
-    "chromatic": "npx chromatic --exit-zero-on-changes --only-changed --trace-changed"
+    "chromatic": "npx chromatic --exit-zero-on-changes --only-changed --trace-changed trim-stats-file ./dist-storybook/sb/preview-stats.json"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"

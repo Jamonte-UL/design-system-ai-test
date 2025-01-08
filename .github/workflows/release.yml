@@ -34,7 +34,7 @@ jobs:
           always-auth: true
 
       - name: Install npm packages
-        run: yarn install
+        run: yarn install --immutable
 
       - name: Build package
         run: yarn build

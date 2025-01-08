@@ -10,7 +10,8 @@
   --apphead-font-family: 'Poppins', 'Arial', sans-serif;
   --apphead-header-background: #{palette.$brand-ul-white};
   --apphead-header-border-bottom: none;
-  --apphead-header-shadow: #{0 pxtorem(4) pxtorem(4) 0 palette.$ultrus-header-shadow};
+  --apphead-header-shadow: #{0 pxtorem(4) pxtorem(4) 0
+    palette.$ultrus-header-shadow};
   --apphead-header-padding: 0 #{pxtorem(24)};
   --apphead-header-padding-mobile: 0 #{pxtorem(8)};
   --apphead-header-height: #{pxtorem(56)};
@@ -37,7 +38,8 @@
   --btn-primary-border-color: none;
   --btn-primary-border-hover: none;
   --btn-primary-border-active: none;
-  --btn-primary-border-focus: #{pxtorem(1)} solid #{palette.$master-primary-primary-blue-focus};
+  --btn-primary-border-focus: #{pxtorem(1)} solid
+    #{palette.$master-primary-primary-blue-focus};
   --btn-primary-border-disabled: none;
   --btn-primary-text-color: #{palette.$brand-ul-white};
   --btn-primary-text-color-hover: #{palette.$brand-ul-white};
@@ -58,11 +60,16 @@
   --btn-secondary-background-focus: #{palette.$master-transparent-white};
   --btn-secondary-background-disabled: #{palette.$ultrus-disabled-gray};
   --btn-secondary-drop-shadow: #{palette.$ultrus-btn-drop-shadow};
-  --btn-secondary-border-color: #{pxtorem(1)} solid #{palette.$ultrus-secondary-hover};
-  --btn-secondary-border-hover: #{pxtorem(1)} solid #{palette.$ultrus-secondary-hover};
-  --btn-secondary-border-active: #{pxtorem(1)} solid #{palette.$ultrus-secondary-hover};
-  --btn-secondary-border-focus: #{pxtorem(1)} solid #{palette.$master-primary-primary-blue-focus};
-  --btn-secondary-border-disabled: #{pxtorem(1)} solid #{palette.$ultrus-disabled-gray};
+  --btn-secondary-border-color: #{pxtorem(1)} solid
+    #{palette.$ultrus-secondary-hover};
+  --btn-secondary-border-hover: #{pxtorem(1)} solid
+    #{palette.$ultrus-secondary-hover};
+  --btn-secondary-border-active: #{pxtorem(1)} solid
+    #{palette.$ultrus-secondary-hover};
+  --btn-secondary-border-focus: #{pxtorem(1)} solid
+    #{palette.$master-primary-primary-blue-focus};
+  --btn-secondary-border-disabled: #{pxtorem(1)} solid
+    #{palette.$ultrus-disabled-gray};
   --btn-secondary-text-color: #{palette.$brand-ul-dark-red};
   --btn-secondary-text-color-hover: #{palette.$brand-ul-dark-red};
   --btn-secondary-text-color-active: #{palette.$brand-ul-dark-red};
@@ -85,7 +92,8 @@
   --btn-tertiary-border-color: none;
   --btn-tertiary-border-hover: none;
   --btn-tertiary-border-active: none;
-  --btn-tertiary-border-focus: #{pxtorem(1)} solid #{palette.$master-primary-primary-blue-focus};
+  --btn-tertiary-border-focus: #{pxtorem(1)} solid
+    #{palette.$master-primary-primary-blue-focus};
   --btn-tertiary-border-disabled: none;
   --btn-tertiary-text-color: #{palette.$brand-ul-dark-red};
   --btn-tertiary-text-color-hover: #{palette.$brand-ul-dark-red};
@@ -109,7 +117,8 @@
   --btn-alternative-border-color: #{pxtorem(1)} solid #{palette.$brand-ul-white};
   --btn-alternative-border-hover: none;
   --btn-alternative-border-active: none;
-  --btn-alternative-border-focus: #{pxtorem(1)} solid #{palette.$master-primary-primary-blue-focus};
+  --btn-alternative-border-focus: #{pxtorem(1)} solid
+    #{palette.$master-primary-primary-blue-focus};
   --btn-alternative-border-disabled: none;
   --btn-alternative-text-color: #{palette.$brand-ul-black};
   --btn-alternative-text-color-hover: #{palette.$brand-ul-black};
@@ -133,7 +142,8 @@
   --btn-save-border-color: none;
   --btn-save-border-hover: none;
   --btn-save-border-active: none;
-  --btn-save-border-focus: #{pxtorem(1)} solid #{palette.$master-primary-primary-blue-focus};
+  --btn-save-border-focus: #{pxtorem(1)} solid
+    #{palette.$master-primary-primary-blue-focus};
   --btn-save-border-disabled: none;
   --btn-save-text-color: #{palette.$brand-ul-black};
   --btn-save-text-color-hover: #{palette.$brand-ul-black};
@@ -157,7 +167,8 @@
   --btn-delete-border-color: none;
   --btn-delete-border-hover: none;
   --btn-delete-border-active: none;
-  --btn-delete-border-focus: #{pxtorem(1)} solid #{palette.$master-primary-primary-blue-focus};
+  --btn-delete-border-focus: #{pxtorem(1)} solid
+    #{palette.$master-primary-primary-blue-focus};
   --btn-delete-border-disabled: none;
   --btn-delete-text-color: #{palette.$brand-ul-black};
   --btn-delete-text-color-hover: #{palette.$brand-ul-black};
@@ -226,10 +237,11 @@
   --alerts-default-background-color: #{palette.$master-transparent-white};
   --alerts-default-highlight-color: #{palette.$master-transparent-black};
   --alerts-banner-default-background-color: #{palette.$neutral-neutral-gray-70};
-  
+
   /* radio button */
   --radio-btn-border-checked: #{pxtorem(2)} solid #{palette.$ultrus-steel-blue};
-  --radio-btn-outline-focus: #{max(0, pxtorem(3))} solid #{palette.$brand-ul-dark-red};
+  --radio-btn-outline-focus: #{max(0, pxtorem(3))} solid
+    #{palette.$brand-ul-dark-red};
 
   /* group buttons */
   --group-buttons-gap-primary: #{pxtorem(1)};
@@ -252,18 +264,21 @@
 
   /* lozenge */
   --lozenge-secondary: #{palette.$neutral-neutral-gray-70};
-  --lozenge-secondary-border: #{pxtorem(1) solid palette.$neutral-neutral-gray-50};
+  --lozenge-secondary-border: #{pxtorem(1) solid
+    palette.$neutral-neutral-gray-50};
   --lozenge-warning: #{palette.$ultrus-orange};
   --lozenge-warning-light: #{palette.$ultrus-orange-light};
   --lozenge-warning-light-border: #{pxtorem(1) solid #{palette.$ultrus-orange}};
   --lozenge-danger: #{palette.$brand-ul-red};
   --lozenge-danger-light: #{palette.$master-danger-danger-red-light};
   --lozenge-danger-light-color: #{palette.$ultrus-secondary-hover};
-  --lozenge-danger-light-border: #{pxtorem(1) solid #{palette.$ultrus-critical-ul-bright-red}};
+  --lozenge-danger-light-border: #{pxtorem(1) solid
+    #{palette.$ultrus-critical-ul-bright-red}};
   --lozenge-success: #{palette.$ultrus-moss};
   --lozenge-success-light: #{palette.$ultrus-moss-light};
   --lozenge-success-light-color: #{palette.$ultrus-moss-dark};
-  --lozenge-success-light-border: #{pxtorem(1) solid #{palette.$ultrus-moss-dark}};
+  --lozenge-success-light-border: #{pxtorem(1) solid
+    #{palette.$ultrus-moss-dark}};
   --lozenge-info: #{palette.$ultrus-steel-blue};
   --lozenge-info-light: #{palette.$ultrus-steel-blue-light};
   --lozenge-info-light-color: #{palette.$ultrus-moss-dark};
@@ -271,4 +286,22 @@
   --lozenge-black: #{palette.$brand-ul-black};
   --lozenge-white: #{palette.$brand-ul-white};
   --lozenge-white-border: #{pxtorem(1) solid palette.$brand-ul-black};
+
+  /* badges */
+  --badge-warning-background-color: #{palette.$ultrus-orange};
+  --badge-warning-background-color-light: #{palette.$ultrus-orange-light};
+  --badge-warning-color: #{palette.$neutral-neutral-gray-20};
+  --badge-warning-color-light: #{palette.$neutral-neutral-gray-20};
+  --badge-danger-background-color: #{palette.$brand-ul-red};
+  --badge-danger-background-color-light: #{palette.$master-danger-danger-red-light};
+  --badge-danger-color: #{palette.$brand-ul-white};
+  --badge-danger-color-light: #{palette.$brand-ul-dark-red};
+  --badge-success-background-color: #{palette.$ultrus-moss};
+  --badge-success-background-color-light: #{palette.$ultrus-moss-light};
+  --badge-success-color: #{palette.$brand-ul-white};
+  --badge-success-color-light: #{palette.$ultrus-moss-dark};
+  --badge-info-background-color: #{palette.$ultrus-steel-blue};
+  --badge-info-background-color-light: #{palette.$ultrus-steel-blue-light};
+  --badge-info-color: #{palette.$brand-ul-white};
+  --badge-info-color-light: #{palette.$ultrus-steel-blue};
 }

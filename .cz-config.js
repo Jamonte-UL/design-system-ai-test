@@ -32,7 +32,8 @@ module.exports = {
     { name: 'progress' },
     { name: 'input' },
     { name: 'lozenge' },
-    { name: 'empty-state' }
+    { name: 'empty-state' },
+    { name: 'badges' }
   ],
 
   appendBranchNameToCommitMessage: false,
