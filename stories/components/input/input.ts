@@ -1,8 +1,4 @@
-export enum EInputState {
-  Pristine = 'pristine',
-  Error = 'error',
-  Success = 'success'
-}
+import { EInputState } from "../../common/enums";
 
 export interface InputProps {
   /**

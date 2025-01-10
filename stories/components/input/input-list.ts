@@ -1,4 +1,5 @@
-import { EInputState, InputProps } from './input';
+import { EInputState } from '../../common/enums';
+import { InputProps } from './input';
 
 export const inputStoriesList: InputProps[] = [
   {

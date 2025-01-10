@@ -1,7 +1,8 @@
-import { EInputState, InputProps } from "./input";
+import { EInputState } from "../../common/enums";
+import { InputProps } from "./input";
 
 export const inputRenderer = (args: InputProps) => {
-    let helperTextIcon = `${args.inputState !== EInputState.Pristine ? (args.inputState === EInputState.Success ? `<i class="ul-icon -small ul-input__state-icon">check</i>` : `<span class="ul-input__state-icon">X</span>`) : ''}`;
+    let helperTextIcon = `${args.inputState !== EInputState.Pristine ? (args.inputState === EInputState.Success ? `<i class="ul-icon -small ul-input__state-icon">check</i>` : `<i class="ul-icon -small ul-input__state-icon">close</i>`) : ''}`;
     let helperTextClass = `${args.inputState !== EInputState.Pristine ? (args.inputState === EInputState.Success ? 'ul-input__helper-text--success' : 'ul-input__helper-text--error') : ''}`;
     let helperText = `${args.showHelperText || args.inputState !== EInputState.Pristine ? `<span class="ul-input__helper-text ${helperTextClass}">${helperTextIcon} Helper text goes here when needed</span>` : ''}`;
     let inputStateClass = `ul-input__wrapper--${args.inputState}`;

@@ -1,8 +1,9 @@
 import { Meta, StoryObj } from '@storybook/html';
 import IconsLists from '../icon/icon.list';
-import { EInputState, InputPropsWithVariations } from './input';
+import { InputPropsWithVariations } from './input';
 import { inputRenderer } from './input-factory';
 import { inputStoriesList } from './input-list';
+import { EInputState } from '../../common/enums';
 
 const meta = {
   title: 'Components/Forms/Input',

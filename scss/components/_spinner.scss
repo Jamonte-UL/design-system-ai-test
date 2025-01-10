@@ -35,9 +35,34 @@ progress.#{variables.$prefix}spinner {
   animation: spin 1s linear(0 0%, 0.38 25%, 1 100%) infinite;
   appearance: none;
   background: none;
+  border: pxtorem(4) solid palette.$neutral-neutral-gray-80;
   border-radius: 50%;
+  border-top: pxtorem(4) solid var(--spinner-color);
   box-sizing: content-box;
+  height: pxtorem(40);
   position: relative;
+  width: pxtorem(40);
+
+  &::before,
+  &::after {
+    background: var(--spinner-color);
+    border-radius: 50%;
+    content: '';
+    display: block;
+    height: pxtorem(4);
+    position: absolute;
+    width: pxtorem(4);
+  }
+
+  &::before {
+    right: pxtorem(3);
+    top: pxtorem(2);
+  }
+
+  &::after {
+    left: pxtorem(3);
+    top: pxtorem(2);
+  }
 
   @each $size, $settings in $spinner-sizes {
     &.-#{$size} {
@@ -52,12 +77,7 @@ progress.#{variables.$prefix}spinner {
 
       &::before,
       &::after {
-        background: var(--spinner-color);
-        border-radius: 50%;
-        content: '';
-        display: block;
         height: map.get($settings, 'border-thickness');
-        position: absolute;
         width: map.get($settings, 'border-thickness');
       }
 
