@@ -280,7 +280,7 @@
   --card-border-radius: none;
   --card-drop-shadow: none;
 
-  /* Alerts */
+  /* alerts */
   --alerts-info-background-color: #{palette.$master-info-info-teal-light};
   --alerts-info-highlight-color: #{palette.$master-info-info-teal};
   --alerts-warning-background-color: #{palette.$master-warning-warning-orange-light-2};
@@ -362,4 +362,9 @@
   --badge-info-background-color-light: #{palette.$master-info-info-teal-light};
   --badge-info-color: #{palette.$brand-ul-white};
   --badge-info-color-light: #{palette.$master-info-info-teal-hover};
+
+  /* switch */
+  --switch-active-color: #{palette.$master-success-success-green};
+  --switch-active-hover-color: #{palette.$master-success-success-green-hover};
+  --switch-focus-outline-color: #{palette.$master-primary-primary-blue-focus};
 }

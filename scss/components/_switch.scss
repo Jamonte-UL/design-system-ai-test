@@ -1,0 +1,127 @@
+@use 'sass:map';
+@use '../variables/variables';
+@use '../variables/palette';
+@use '../functions/px-to-rem' as *;
+
+$spinner-sizes: (
+  'small': (
+    height: pxtorem(20),
+    label-font-size: pxtorem(14),
+    text-padding: pxtorem(4) pxtorem(5),
+    thumb-position: pxtorem(2),
+    thumb-size: pxtorem(16),
+    width: pxtorem(52)
+  ),
+  'large': (
+    height: pxtorem(28),
+    label-font-size: pxtorem(16),
+    text-padding: pxtorem(7) pxtorem(5),
+    thumb-position: pxtorem(3),
+    thumb-size: pxtorem(22),
+    width: pxtorem(60)
+  )
+);
+
+.#{variables.$prefix}switch {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Open Sans', sans-serif;
+    
+  @each $size, $settings in $spinner-sizes {
+    &.-#{$size} {
+      label {
+        font-size: map.get($settings, 'label-font-size');
+      }
+
+      input[type='checkbox'] {
+        height: map.get($settings, 'height');
+        width: map.get($settings, 'width');
+
+        &::before {
+          padding: map.get($settings, 'text-padding');
+        }
+
+        &::after {
+          height: map.get($settings, 'thumb-size');
+          left: map.get($settings, 'thumb-position');
+          top: map.get($settings, 'thumb-position');
+          width: map.get($settings, 'thumb-size');
+        }
+      }
+    }
+  }
+
+  label {
+    margin-bottom: pxtorem(6);
+  }
+  
+  input[type='checkbox'] {
+    appearance: none;
+    background: variables.$border-contrast;
+    border-radius: pxtorem(100);
+    cursor: pointer;
+    display: inline-block;
+    height: pxtorem(28);
+    outline: none;
+    position: relative;
+    width: pxtorem(60);
+
+    &:checked {
+      background: var(--switch-active-color);
+    }
+
+    &:hover {
+      &:not(:focus) {
+        background: var(--switch-active-hover-color);
+
+        &:not(:checked) {
+          background: palette.$master-transparent-black;
+        }
+      }
+    }
+
+    &:focus {
+      outline: pxtorem(2) solid var(--switch-focus-outline-color);     
+      outline-offset: pxtorem(2);
+    }
+
+    &::before {
+      color: variables.$ul-white;
+      content: 'OFF';
+      float: right;
+      font-size: pxtorem(12);
+      font-weight: 700;
+      padding: pxtorem(7) pxtorem(5);
+    }
+  
+    &::after {
+      background: variables.$ul-white;
+      border-radius: 50%;
+      content: '';
+      display: block;
+      height: pxtorem(22);
+      left: pxtorem(3);
+      position: absolute;
+      top: pxtorem(3);
+      transform: translateX(0);
+      transition:
+        transform 0.6s cubic-bezier(0.2, 0.85, 0.32, 1.2),
+        opacity 0.3s;
+      width: pxtorem(22);
+    }
+
+    &:checked::before {
+      content: 'ON';
+      float: left;
+    }
+
+    &:checked::after {
+      transform: translateX(32px);
+    }
+
+    &:disabled {
+      cursor: not-allowed;
+      opacity: 0.5;
+    }
+  }
+}

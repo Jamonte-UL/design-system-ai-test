@@ -225,7 +225,7 @@
   --card-border-radius: #{variables.$card-border-radius-ultrus};
   --card-drop-shadow: #{palette.$ultrus-drop-shadow-card};
 
-  /* Alerts */
+  /* alerts */
   --alerts-info-background-color: #{palette.$ultrus-steel-blue-light};
   --alerts-info-highlight-color: #{palette.$ultrus-steel-blue};
   --alerts-warning-background-color: #{palette.$ultrus-orange-light};
@@ -304,4 +304,9 @@
   --badge-info-background-color-light: #{palette.$ultrus-steel-blue-light};
   --badge-info-color: #{palette.$brand-ul-white};
   --badge-info-color-light: #{palette.$ultrus-steel-blue};
+
+  /* switch */
+  --switch-active-color: #{palette.$ultrus-moss};
+  --switch-active-hover-color: #{palette.$ultrus-switch-hover-color};
+  --switch-focus-outline-color: #{palette.$ultrus-sky-blue};
 }
