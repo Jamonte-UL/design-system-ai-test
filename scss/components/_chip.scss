@@ -1,0 +1,141 @@
+@use 'sass:map';
+@use '../variables/variables';
+@use '../variables/palette';
+@use '../functions/px-to-rem' as *;
+
+$chips: (
+  'secondary': (
+    'background': var(--chip-secondary-background),
+    'hover-background': var(--chip-secondary-background-color-hover),
+    'active-background': var(--chip-secondary-background-color-active),
+    'focus-background': var(--chip-secondary-background-color-focus),
+    'border-color': var(--chip-secondary-border-color),
+    'hover-border-color': var(--chip-secondary-border-color-hover),
+    'active-border-color': var(--chip-secondary-border-color-active),
+    'focus-border-color': var(--chip-secondary-border-color-focus),
+    'color': var(--chip-secondary-text-color),
+    'icon-color': var(--chip-secondary-icon-color)
+  ),
+  'success': (
+    'background': var(--chip-success-background),
+    'hover-background': var(--chip-success-background-color-hover),
+    'active-background': var(--chip-success-background-color-active),
+    'focus-background': var(--chip-success-background-color-focus),
+    'border-color': var(--chip-success-border-color),
+    'hover-border-color': var(--chip-success-border-color-hover),
+    'active-border-color': var(--chip-success-border-color-active),
+    'focus-border-color': var(--chip-success-border-color-focus),
+    'color': var(--chip-success-text-color),
+    'icon-color': var(--chip-success-icon-color)
+  ),
+  'warning': (
+    'background': var(--chip-warning-background),
+    'hover-background': var(--chip-warning-background-color-hover),
+    'active-background': var(--chip-warning-background-color-active),
+    'focus-background': var(--chip-warning-background-color-focus),
+    'border-color': var(--chip-warning-border-color),
+    'hover-border-color': var(--chip-warning-border-color-hover),
+    'active-border-color': var(--chip-warning-border-color-active),
+    'focus-border-color': var(--chip-warning-border-color-focus),
+    'color': var(--chip-warning-text-color),
+    'icon-color': var(--chip-warning-icon-color)
+  ),
+  'critical': (
+    'background': var(--chip-critical-background),
+    'hover-background': var(--chip-critical-background-color-hover),
+    'active-background': var(--chip-critical-background-color-active),
+    'focus-background': var(--chip-critical-background-color-focus),
+    'border-color': var(--chip-critical-border-color),
+    'hover-border-color': var(--chip-critical-border-color-hover),
+    'active-border-color': var(--chip-critical-border-color-active),
+    'focus-border-color': var(--chip-critical-border-color-focus),
+    'color': var(--chip-critical-text-color),
+    'icon-color': var(--chip-critical-icon-color)
+  )
+);
+
+.#{variables.$prefix}chip {
+  align-items: center;
+  background-color: palette.$brand-ul-white;
+  border: pxtorem(1) solid palette.$neutral-neutral-gray-50;
+  border-radius: var(--chip-border-radius);
+  display: inline-flex;
+  font-family: 'Open Sans', sans-serif;
+  font-size: pxtorem(16);
+  font-style: normal;
+  font-weight: 400;
+  gap: pxtorem(8);
+  line-height: pxtorem(32);
+  min-height: pxtorem(32);
+  min-width: pxtorem(90);
+  padding: var(--chip-padding);
+
+  svg:first-child,
+  i:first-child {
+    color: palette.$neutral-neutral-gray-20;
+  }
+
+  @each $chip, $settings in $chips {
+    &.-#{$chip} {
+      background-color: map.get($settings, 'background');
+      border-color: map.get($settings, 'border-color');
+      color: map.get($settings, 'color');
+
+      svg:first-child,
+      i:first-child {
+        color: map.get($settings, 'icon-color');
+      }
+
+      &:hover {
+        background-color: map.get($settings, 'hover-background');
+        border-color: map.get($settings, 'hover-border-color');
+      }
+
+      &:active {
+        background-color: map.get($settings, 'active-background');
+        border-color: map.get($settings, 'active-border-color');
+      }
+
+      &:focus {
+        background-color: map.get($settings, 'focus-background');
+        border-color: map.get($settings, 'focus-border-color');
+      }
+    }
+  }
+
+  &:has(:nth-child(2):is(svg, i)) {
+    padding-right: var(--chip-icon-right-padding);
+  }
+
+  &.avatar {
+    padding-left: var(--chip-avatar-left-padding);
+  }
+
+  &:has(:first-child:is(.ul-avatar)) {
+    padding-left: var(--chip-avatar-left-padding);
+  }
+
+  &.-small {
+    font-size: pxtorem(14);
+    line-height: pxtorem(24);
+    min-height: pxtorem(24);
+    min-width: pxtorem(82);
+
+    &:has(:nth-child(2):is(svg, i)) {
+      padding-right: var(--chip-icon-right-padding-small);
+    }
+  }
+
+  &:hover {
+    background-color: palette.$neutral-neutral-gray-90;
+  }
+
+  &:active {
+    background-color: palette.$neutral-neutral-gray-70;
+  }
+
+  &:focus {
+    background-color: var(--chip-secondary-background-color-focus);
+    border-color: var(--chip-secondary-border-color-focus);
+  }
+}

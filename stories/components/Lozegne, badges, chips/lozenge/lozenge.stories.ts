@@ -1,5 +1,5 @@
 import { Meta, StoryObj } from '@storybook/html';
-import IconsLists from '../icon/icon.list';
+import IconsLists from '../../icon/icon.list';
 import { LozengeVariations } from './lozenge';
 import { lozegneRenderer } from './lozenge-factory';
 import { lozengeStoriesList } from './lozenge-list';

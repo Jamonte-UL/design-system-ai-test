@@ -1,11 +1,11 @@
 import { Meta, StoryObj } from '@storybook/html';
-import { BadgesVariations } from './badge';
+import { BadgeVariations } from './badge';
 import { badgeRenderer } from './badge-factory';
 import { badgeList } from './badge-list';
 import { variationRenderer } from './badge.util';
 
 const meta = {
-  title: 'Components/Lozenge, Badges, Chips/Badges',
+  title: 'Components/Lozenge, Badges, Chips/Badge',
   tags: [],
   render: (args) => {
     if (!args.default) {
@@ -23,10 +23,10 @@ const meta = {
            <div style="display: flex; gap: 16px;">${htmlContentSmall}</div>
          </div>`;
   }
-} satisfies Meta<BadgesVariations>;
+} satisfies Meta<BadgeVariations>;
 
 export default meta;
-type Story = StoryObj<BadgesVariations>;
+type Story = StoryObj<BadgeVariations>;
 
 export const Default: Story = {
   args: {

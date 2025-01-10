@@ -56,7 +56,7 @@ $badge-colors: (
   background-color: palette.$neutral-neutral-gray-50;
   border-radius: pxtorem(100);
   color: palette.$neutral-neutral-gray-20;
-  display: flex;
+  display: inline-table;
   font-family: 'Open Sans', sans-serif;
   font-size: pxtorem(14);
   font-weight: 600;

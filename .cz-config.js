@@ -33,7 +33,8 @@ module.exports = {
     { name: 'input' },
     { name: 'lozenge' },
     { name: 'empty-state' },
-    { name: 'badges' }
+    { name: 'badges' },
+    { name: 'chips' }
   ],
 
   appendBranchNameToCommitMessage: false,

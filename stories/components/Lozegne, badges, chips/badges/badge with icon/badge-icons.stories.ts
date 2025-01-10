@@ -3,7 +3,7 @@ import { variationRenderer } from '../badge/badge.util';
 import { badgesIconsRenderer } from './badge-icon.factory';
 import { badgesIconsList } from './badge-icons.list';
 const meta = {
-  title: 'Components/Lozenge, Badges, Chips/Badges with Icons',
+  title: 'Components/Lozenge, Badges, Chips/Badge with Icon',
   tags: [],
   render: (args) => {
     if (!args.default) {

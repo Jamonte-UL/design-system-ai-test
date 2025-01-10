@@ -20,7 +20,7 @@ export interface BadgeVariationsOverrides {
   }[];
 }
 
-export interface BadgesVariations extends BadgeProps {
+export interface BadgeVariations extends BadgeProps {
   /**
    * Default variations
    */

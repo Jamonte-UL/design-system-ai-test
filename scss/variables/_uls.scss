@@ -367,4 +367,47 @@
   --switch-active-color: #{palette.$master-success-success-green};
   --switch-active-hover-color: #{palette.$master-success-success-green-hover};
   --switch-focus-outline-color: #{palette.$master-primary-primary-blue-focus};
+
+  /* chip */
+  --chip-border-radius: #{pxtorem(100)};
+  --chip-padding: #{pxtorem(4)} #{pxtorem(16)};
+  --chip-icon-right-padding: #{pxtorem(8)};
+  --chip-icon-right-padding-small: #{pxtorem(4)};
+  --chip-avatar-left-padding: #{pxtorem(4)};
+  --chip-secondary-background-color: #{palette.$neutral-neutral-gray-90};
+  --chip-secondary-background-color-hover: #{palette.$neutral-neutral-gray-80};
+  --chip-secondary-background-color-active: #{palette.$neutral-neutral-gray-60};
+  --chip-secondary-background-color-focus: #{palette.$master-primary-primary-blue-light};
+  --chip-secondary-border-color: #{palette.$neutral-neutral-gray-50};
+  --chip-secondary-border-color-hover: #{palette.$neutral-neutral-gray-50};
+  --chip-secondary-border-color-active: #{palette.$neutral-neutral-gray-50};
+  --chip-secondary-border-color-focus: #{palette.$master-primary-primary-blue-focus};
+  --chip-secondary-icon-color: #{palette.$neutral-neutral-gray-20};
+  --chip-success-background-color: #{palette.$brand-ul-white};
+  --chip-success-background-color-hover: #{palette.$neutral-neutral-gray-90};
+  --chip-success-background-color-active: #{palette.$neutral-neutral-gray-80};
+  --chip-success-background-color-focus: #{palette.$master-success-success-green-light-2};
+  --chip-success-border-color: #{palette.$master-success-success-green};
+  --chip-success-border-color-hover: #{palette.$master-success-success-green};
+  --chip-success-border-color-active: #{palette.$master-success-success-green};
+  --chip-success-border-color-focus: #{palette.$master-success-success-green};
+  --chip-success-icon-color: #{palette.$master-success-success-green};
+  --chip-warning-background-color: #{palette.$brand-ul-white};
+  --chip-warning-background-color-hover: #{palette.$neutral-neutral-gray-90};
+  --chip-warning-background-color-active: #{palette.$neutral-neutral-gray-80};
+  --chip-warning-background-color-focus: #{palette.$master-warning-warning-orange-light-2};
+  --chip-warning-border-color: #{palette.$master-warning-warning-orange};
+  --chip-warning-border-color-hover: #{palette.$master-warning-warning-orange};
+  --chip-warning-border-color-active: #{palette.$master-warning-warning-orange};
+  --chip-warning-border-color-focus: #{palette.$master-warning-warning-orange};
+  --chip-warning-icon-color: #{palette.$master-warning-warning-orange};
+  --chip-critical-background-color: #{palette.$brand-ul-white};
+  --chip-critical-background-color-hover: #{palette.$neutral-neutral-gray-90};
+  --chip-critical-background-color-active: #{palette.$neutral-neutral-gray-80};
+  --chip-critical-background-color-focus: #{palette.$master-danger-danger-red-light};
+  --chip-critical-border-color: #{palette.$master-danger-danger-red};
+  --chip-critical-border-color-hover: #{palette.$master-danger-danger-red};
+  --chip-critical-border-color-active: #{palette.$master-danger-danger-red};
+  --chip-critical-border-color-focus: #{palette.$master-danger-danger-red};
+  --chip-critical-icon-color: #{palette.$master-danger-danger-red};
 }
