@@ -1,5 +1,17 @@
 # Changelog
 
+## [3.4.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.3.0...design-system-v3.4.0) (2025-01-10)
+
+
+### Features
+
+* **badges:** added badges to library ([#68](https://github.com/Underwriters-Labs/design-system/issues/68)) ([098e8fc](https://github.com/Underwriters-Labs/design-system/commit/098e8fc396a3c9fb21e204564cd531d1c878d3ea))
+* **chips:** added chips component ([#76](https://github.com/Underwriters-Labs/design-system/issues/76)) ([b1c47b0](https://github.com/Underwriters-Labs/design-system/commit/b1c47b0f6bc28419fadab8423bd765839f6b6be6))
+* **empty-state:** added empty-state component ([#66](https://github.com/Underwriters-Labs/design-system/issues/66)) ([29ef53d](https://github.com/Underwriters-Labs/design-system/commit/29ef53d62f0e02eda8b06f3dde84b67c38985152))
+* **input:** added multi line input component ([#74](https://github.com/Underwriters-Labs/design-system/issues/74)) ([c80d88d](https://github.com/Underwriters-Labs/design-system/commit/c80d88d7f6ee2ca45a759270a2591298dcf9b89f))
+* **lozenge:** added lozenge to library ([#57](https://github.com/Underwriters-Labs/design-system/issues/57)) ([30adeb1](https://github.com/Underwriters-Labs/design-system/commit/30adeb1668da0afea47ac22b28045493886d2409))
+* **switch:** added switch component ([#72](https://github.com/Underwriters-Labs/design-system/issues/72)) ([6c987c6](https://github.com/Underwriters-Labs/design-system/commit/6c987c608e08a4a860112f73620ff1d28dd15d28))
+
 ## [3.3.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.2.4...design-system-v3.3.0) (2024-12-19)
 
 
