@@ -161,6 +161,7 @@ $button-colors: (
   text-align: center;
   text-decoration: none;
   white-space: nowrap;
+  width: fit-content;
 
   @each $key, $color in $button-colors {
     &.-#{$key} {
@@ -183,6 +184,11 @@ $button-colors: (
         line-height: var(--btn-line-height-small);
         min-height: var(--btn-min-height-small);
         padding: map.get($color, 'padding-small');
+
+        // Add styles when there is no text and icons are visible
+        &:has(:is(svg, i):only-child) {
+          max-width: pxtorem(32);
+        }
       }
 
       // Add padding to the button when it has an icon on right
@@ -205,9 +211,10 @@ $button-colors: (
 
       // Add styles when there is no text and icons are visible
       &:has(:is(svg, i):only-child) {
+        max-width: pxtorem(40);
         padding: var(--btn-padding-vertical);
       }
-      
+
       &:focus {
         background-color: map.get($color, 'background-focus');
         color: map.get($color, 'color-focus');

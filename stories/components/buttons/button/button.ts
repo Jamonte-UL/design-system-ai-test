@@ -43,4 +43,19 @@ export interface ButtonProps {
    * rounded button?
    */
   isRounded?: boolean; 
+  id: string;
 }
+
+  export interface ButtonVariationsOverrides {
+    /**
+     * State variations for display
+     */
+    variations: ButtonProps[];
+    /**
+     * override properties
+     */
+    overrides: {
+      property: string;
+      value: string | boolean;
+    }[];
+  }
