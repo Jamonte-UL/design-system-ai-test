@@ -55,11 +55,13 @@ $alert-colors: (
 
   &__action {
     color: variables.$blue-1;
+    cursor: pointer;
     padding: 0 pxtorem(16);
     text-decoration: underline;
   }
 
-  svg:nth-child(2), i:nth-child(2), ul-icon:nth-child(2) {
+  &__close {
     color: palette.$master-transparent-black;
+    cursor: pointer;
   }
 }

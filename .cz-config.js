@@ -34,7 +34,8 @@ module.exports = {
     { name: 'lozenge' },
     { name: 'empty-state' },
     { name: 'badges' },
-    { name: 'chips' }
+    { name: 'chips' },
+    { name: 'tooltip'}
   ],
 
   appendBranchNameToCommitMessage: false,

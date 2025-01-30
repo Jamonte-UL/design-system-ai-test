@@ -1,0 +1,259 @@
+@use 'sass:map';
+@use '../functions/px-to-rem' as *;
+@use '../variables/palette';
+@use '../variables/variables';
+
+$tooltip-offset-amount: 10; // controls how far from the element the tooltip appears
+$bottom-tooltips-content-offset: pxtorem($tooltip-offset-amount);
+$left-tooltips-content-offset: pxtorem(-$tooltip-offset-amount);
+$right-tooltips-content-offset: pxtorem($tooltip-offset-amount);
+$top-tooltips-content-offset: pxtorem(-$tooltip-offset-amount);
+$arrow-border-size: pxtorem(6); // size of the triangle arrow
+$standard-position: 50%; // Tooltip position for top, bottom, left & right
+$offset-position: 90%; // Tooltip positon for top-left, bottom-left, top-right & bottom-right
+
+/* Add this attribute to the element that needs a tooltip */
+[#{variables.$prefix}tooltip] {
+  cursor: pointer;
+  position: relative;
+}
+
+/* Hide the tooltip content by default */
+[#{variables.$prefix}tooltip]::before,
+[#{variables.$prefix}tooltip]::after {
+  display: none;
+  filter: opacity(0);
+  opacity: 0;
+  pointer-events: none;
+  position: absolute;
+}
+
+/* Position tooltip above the element */
+[#{variables.$prefix}tooltip]::before {
+  background-color: variables.$ul-black;
+  border-radius: pxtorem(3);
+  color: variables.$ul-white;
+  content: attr(ul-tooltip);
+  font-family: 'Open Sans', sans-serif;
+  font-size: pxtorem(14);
+  height: pxtorem(29);
+  min-width: pxtorem(48);
+  overflow: hidden;
+  padding: pxtorem(4) pxtorem(8) pxtorem(6);
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  z-index: 1000;
+}
+
+/* Triangle hack to make tooltip look like a speech bubble */
+[#{variables.$prefix}tooltip]::after {
+  border-left: $arrow-border-size solid transparent;
+  border-right: $arrow-border-size solid transparent;
+  border-top: $arrow-border-size solid variables.$ul-black;
+  content: ' ';
+  font-size: 0;
+  line-height: 0;
+  width: 0;
+}
+
+/* Show tooltip content on hover */
+[#{variables.$prefix}tooltip]:hover::before,
+[#{variables.$prefix}tooltip]:hover::after {
+  align-items: center;
+  display: flex;
+  filter: opacity(100);
+  justify-content: center;
+  opacity: 1;
+}
+
+/* don't show empty tooltips */
+[#{variables.$prefix}tooltip='']::before,
+[#{variables.$prefix}tooltip='']::after {
+  display: none !important;
+}
+
+/* FLOW: TOP - default */
+[#{variables.$prefix}tooltip]:not([flow])::before,
+[#{variables.$prefix}tooltip][flow^="top"]::before {
+  bottom: calc(100% - pxtorem(2));
+}
+
+[#{variables.$prefix}tooltip]:not([flow])::after,
+[#{variables.$prefix}tooltip][flow^="top"]::after,
+[#{variables.$prefix}tooltip][flow^="top-left"]::after,
+[#{variables.$prefix}tooltip][flow^="top-right"]::after {
+  top: pxtorem(2);
+}
+
+[#{variables.$prefix}tooltip]:not([flow])::before,
+[#{variables.$prefix}tooltip][flow^="top"]::before,
+[#{variables.$prefix}tooltip]:not([flow])::after,
+[#{variables.$prefix}tooltip][flow^="top"]::after {
+  left: $standard-position;
+  transform: translate(-$standard-position, $top-tooltips-content-offset);
+}
+
+/* FLOW: TOP-LEFT */
+[#{variables.$prefix}tooltip][flow^="top-left"]::before,
+[#{variables.$prefix}tooltip][flow^="top-left"]::after {
+  left: $standard-position;
+  transform: translate(-$offset-position, $top-tooltips-content-offset);
+}
+
+/* FLOW: TOP-RIGHT */
+[#{variables.$prefix}tooltip][flow^="top-right"]::before,
+[#{variables.$prefix}tooltip][flow^="top-right"]::after {
+  left: 50%;
+  transform: translate(-10%, $top-tooltips-content-offset);
+}
+
+/* FLOW: BOTTOM */
+[#{variables.$prefix}tooltip][flow^="bottom"]::before,
+[#{variables.$prefix}tooltip][flow^="bottom-left"]::before,
+[#{variables.$prefix}tooltip][flow^="bottom-right"]::before {
+  top: calc(100% - pxtorem(2));
+}
+
+[#{variables.$prefix}tooltip][flow^="bottom"]::after,
+[#{variables.$prefix}tooltip][flow^="bottom-left"]::after,
+[#{variables.$prefix}tooltip][flow^="bottom-right"]::after {
+  border-bottom: $arrow-border-size solid variables.$ul-black;
+  border-top: 0;
+  bottom: pxtorem(2);
+}
+
+[#{variables.$prefix}tooltip][flow^="bottom"]::before,
+[#{variables.$prefix}tooltip][flow^="bottom"]::after {
+  left: $standard-position;
+  transform: translate(-$standard-position, $bottom-tooltips-content-offset);
+}
+
+/* FLOW: BOTTOM-LEFT */
+[#{variables.$prefix}tooltip][flow^="bottom-left"]::before,
+[#{variables.$prefix}tooltip][flow^="bottom-left"]::after {
+  left: $standard-position;
+  transform: translate(-$offset-position, $bottom-tooltips-content-offset);
+}
+
+/* FLOW: BOTTOM-RIGHT */
+[#{variables.$prefix}tooltip][flow^="bottom-right"]::before,
+[#{variables.$prefix}tooltip][flow^="bottom-right"]::after {
+  left: $standard-position;
+  transform: translate(-10%, $bottom-tooltips-content-offset);
+}
+
+/* FLOW: LEFT */
+[#{variables.$prefix}tooltip][flow^="left"]::before {
+  right: calc(100% - pxtorem(2));
+  top: $standard-position;
+  transform: translate($left-tooltips-content-offset, -50%);
+}
+
+[#{variables.$prefix}tooltip][flow^="left"]::after {
+  border-bottom: $arrow-border-size solid transparent;
+  border-left: $arrow-border-size solid variables.$ul-black;
+  border-right: 0;
+  border-top: $arrow-border-size solid transparent;
+  left: pxtorem(2);
+  top: $standard-position;  
+  transform: translate($left-tooltips-content-offset, -50%);
+}
+
+/* FLOW: RIGHT */
+[#{variables.$prefix}tooltip][flow^="right"]::before {
+  left: calc(100% - pxtorem(2));
+  top: $standard-position;
+  transform: translate($right-tooltips-content-offset, -50%);
+}
+
+[#{variables.$prefix}tooltip][flow^="right"]::after {
+  border-bottom: $arrow-border-size solid transparent;
+  border-left: 0;
+  border-right: $arrow-border-size solid variables.$ul-black;
+  border-top: $arrow-border-size solid transparent;
+  right: pxtorem(2);
+  top: $standard-position;
+  transform: translate($right-tooltips-content-offset, -50%);
+}
+
+/* Standalone tooltip styles */
+.#{variables.$prefix}tooltip {
+  font-family: 'Open Sans', sans-serif;
+  position: relative;
+
+  &::before {
+    background-color: variables.$ul-black;
+    border-radius: pxtorem(3);
+    bottom: calc(100% + $arrow-border-size);
+    color: variables.$ul-white;
+    content: attr(tooltip-text);
+    font-size: pxtorem(14);
+    font-weight: 600;
+    height: pxtorem(29);
+    max-width: pxtorem(320);
+    min-width: pxtorem(48);
+    overflow: hidden;
+    padding: pxtorem(4) pxtorem(8) pxtorem(6);
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &::after {
+    border-left: $arrow-border-size solid transparent;
+    border-right: $arrow-border-size solid transparent;
+    border-top: $arrow-border-size solid variables.$ul-black;
+    content: ' ';
+    font-size: 0;
+    line-height: 0;
+    width: 0;
+  }
+
+  &::before,
+  &::after {
+    left: $standard-position;
+    position: absolute;
+    transform: translate(-$standard-position, pxtorem(4));
+  }
+
+  &.-bottom {
+    &::before {
+      bottom: calc(100% + pxtorem(8));
+    }
+
+    &::after {
+      border-bottom: $arrow-border-size solid variables.$ul-black;
+      border-top: 0;
+      top: pxtorem(-43);
+    }
+
+    &::before,
+    &::after {
+      left: $standard-position;
+      position: absolute;
+      transform: translateX(-$standard-position);
+    }
+  }
+
+  &.-left {
+    &::after {
+      border-bottom: $arrow-border-size solid transparent;
+      border-left: $arrow-border-size solid variables.$ul-black;
+      border-right: 0;
+      border-top: $arrow-border-size solid transparent;
+      bottom: pxtorem(10);
+      left: pxtorem(46);
+    }
+  }
+
+  &.-right {
+    &::after {
+      border-bottom: $arrow-border-size solid transparent;
+      border-right: $arrow-border-size solid variables.$ul-black;
+      border-top: $arrow-border-size solid transparent;
+      bottom: pxtorem(10);
+      left: pxtorem(-53);
+    }
+  }
+}

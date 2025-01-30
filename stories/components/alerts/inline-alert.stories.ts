@@ -9,7 +9,7 @@ const meta = {
         <i class="ul-icon -medium">${args.icon}</i> 
         <div class="ul-inline-alert__text">UL LLC is a global safety certification company.</div>
         ${ args.showAction ? '<div class="ul-inline-alert__action">Action</div>' : '' }
-        ${ args.showCloseIcon ? '<i class="ul-icon -small">close</i>' : '' }
+        ${ args.showCloseIcon ? '<i class="ul-icon -small ul-inline-alert__close">close</i>' : '' }
     </div>`;
   },
   argTypes: {

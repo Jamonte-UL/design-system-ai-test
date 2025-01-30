@@ -13,7 +13,7 @@
 @use 'mixins/defaults';
 @use 'mixins/list';
 @use 'mixins/breakpoint';
-@use 'mixins/tooltip';
+@use 'mixins/tooltip-mixin';
 
 // components
 @use 'components/_inline-alerts';
@@ -38,6 +38,7 @@
 @use 'components/_multi-line-input';
 @use 'components/_switch';
 @use 'components/_chip';
+@use 'components/_tooltip';
 
 // parts
 @use 'parts/_reset-button';
