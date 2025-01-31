@@ -6,7 +6,7 @@ import { variationRenderer } from './badge.util';
 
 const meta = {
   title: 'Components/Lozenge, Badges, Chips/Badge',
-  tags: [],
+  tags: ['autodocs'],
   render: (args) => {
     if (!args.default) {
       let content = badgeRenderer(args);
@@ -36,6 +36,7 @@ export const Default: Story = {
 };
 
 export const Primary: Story = {
+  tags: ['!autodocs'],
   args: {
     default: {
       variations: badgeList,
@@ -54,6 +55,7 @@ export const Primary: Story = {
 };
 
 export const Ultrus: Story = {
+  tags: ['!autodocs'],
   args: {
     default: {
       variations: badgeList,

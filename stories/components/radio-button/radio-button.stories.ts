@@ -38,6 +38,7 @@ export const Default: Story = {
 };
 
 export const Hover: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     label: 'Label',
@@ -52,6 +53,7 @@ export const Hover: Story = {
 };
 
 export const Focus: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     label: 'Label',
@@ -66,6 +68,7 @@ export const Focus: Story = {
 };
 
 export const Disabled: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     label: 'Label',
@@ -75,6 +78,7 @@ export const Disabled: Story = {
 };
 
 export const DisabledSelected: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     label: 'Label',

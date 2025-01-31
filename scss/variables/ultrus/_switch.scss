@@ -1,0 +1,7 @@
+@use '../palette';
+
+.ultrus {
+  --switch-active-color: #{palette.$ultrus-moss};
+  --switch-active-hover-color: #{palette.$ultrus-switch-hover-color};
+  --switch-focus-outline-color: #{palette.$ultrus-sky-blue};
+}

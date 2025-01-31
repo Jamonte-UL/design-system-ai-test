@@ -73,6 +73,7 @@ export const Medium: Story = {
 };
 
 export const Large: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     selected: 'One',
@@ -82,6 +83,7 @@ export const Large: Story = {
 };
 
 export const Ultrus_Medium: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'ultrus',
     selected: 'One',
@@ -91,6 +93,7 @@ export const Ultrus_Medium: Story = {
 };
 
 export const Ultrus_Large: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'ultrus',
     selected: 'One',

@@ -66,6 +66,7 @@ gulp.task("copyPackageJson", async function () {
         delete data.config;
         delete data.files;
         delete data.scripts;
+        delete data.husky;
         return data;
       }, 5)
     )

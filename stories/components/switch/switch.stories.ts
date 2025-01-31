@@ -5,7 +5,7 @@ import { switchStoriesList } from './switch-list';
 
 const meta = {
   title: 'Components/Forms/Switch',
-  tags: [],
+  tags: ['autodocs'],
   render: (args) => {
 
     if (!args.variations) {
@@ -69,6 +69,7 @@ export const Default: Story = {
 };
 
 export const switches: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: switchStoriesList,
     overrides: [
@@ -87,6 +88,7 @@ export const switches: Story = {
 };
 
 export const ultrusSwitches: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: switchStoriesList,
     overrides: [

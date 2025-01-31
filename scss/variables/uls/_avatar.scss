@@ -1,0 +1,25 @@
+@use '../palette';
+
+:root,
+:host,
+.uls {
+  --avatar-team: #{palette.$neutral-neutral-gray-70};
+  --avatar-team-text: #{palette.$neutral-neutral-gray-20};
+  --avatar-brand: #{palette.$brand-ul-red};
+  --avatar-team-1: #{palette.$master-color-brown-1};
+  --avatar-team-1-text: #{palette.$brand-ul-white};
+  --avatar-team-2: #{palette.$master-color-brown-2};
+  --avatar-team-2-text: #{palette.$brand-ul-white};
+  --avatar-team-3: #{palette.$master-color-brown-3};
+  --avatar-team-3-text: #{palette.$brand-ul-white};
+  --avatar-team-4: #{palette.$master-color-brown-4};
+  --avatar-team-4-text: #{palette.$brand-ul-black};
+  --avatar-team-5: #{palette.$master-color-green-2};
+  --avatar-team-5-text: #{palette.$brand-ul-black};
+  --avatar-team-6: #{palette.$master-color-green-1};
+  --avatar-team-6-text: #{palette.$brand-ul-white};
+  --avatar-team-7: #{palette.$master-color-green-3};
+  --avatar-team-7-text: #{palette.$brand-ul-black};
+  --avatar-team-8: #{palette.$master-color-blue-1};
+  --avatar-team-8-text: #{palette.$brand-ul-black};
+}

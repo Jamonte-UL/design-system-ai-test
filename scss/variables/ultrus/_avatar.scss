@@ -1,0 +1,23 @@
+@use '../palette';
+
+.ultrus {
+  --avatar-team: #{palette.$neutral-neutral-gray-70};
+  --avatar-team-text: #{palette.$neutral-neutral-gray-20};
+  --avatar-brand: #{palette.$brand-ul-dark-red};
+  --avatar-team-1: #{palette.$ultrus-aqua};
+  --avatar-team-1-text: #{palette.$brand-ul-white};
+  --avatar-team-2: #{palette.$ultrus-sky-blue};
+  --avatar-team-2-text: #{palette.$brand-ul-white};
+  --avatar-team-3: #{palette.$ultrus-atumn};
+  --avatar-team-3-text: #{palette.$brand-ul-white};
+  --avatar-team-4: #{palette.$ultrus-camel};
+  --avatar-team-4-text: #{palette.$brand-ul-white};
+  --avatar-team-5: #{palette.$ultrus-coral};
+  --avatar-team-5-text: #{palette.$brand-ul-white};
+  --avatar-team-6: #{palette.$ultrus-moss};
+  --avatar-team-6-text: #{palette.$brand-ul-white};
+  --avatar-team-7: #{palette.$ultrus-steel-blue};
+  --avatar-team-7-text: #{palette.$brand-ul-white};
+  --avatar-team-8: #{palette.$ultrus-orange};
+  --avatar-team-8-text: #{palette.$brand-ul-white};
+}

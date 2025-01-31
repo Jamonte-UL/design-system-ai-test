@@ -59,6 +59,7 @@ export const tiny: Story = {
 };
 
 export const small: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     size: 'small',
@@ -68,6 +69,7 @@ export const small: Story = {
 };
 
 export const medium: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     size: 'medium',
@@ -77,6 +79,7 @@ export const medium: Story = {
 };
 
 export const large: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     size: 'large',

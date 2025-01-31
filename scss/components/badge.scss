@@ -1,3 +1,3 @@
-@use '../variables/uls' as *;
-@use '../variables/ultrus' as *;
+@use '../variables/uls/badge' as *;
+@use '../variables/ultrus/badge' as *;
 @forward '_badge';

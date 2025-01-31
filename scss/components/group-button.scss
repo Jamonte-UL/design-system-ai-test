@@ -1,3 +1,4 @@
-@use '../variables/uls' as *;
-@use '../variables/ultrus' as *;
+@use '../variables/uls/buttons' as *;
+@use '../variables/ultrus/buttons' as *;
+@forward '_button';
 @forward '_group-button';

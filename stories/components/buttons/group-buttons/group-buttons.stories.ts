@@ -7,7 +7,7 @@ import { GroupButtpnsList } from './group-buttons-list';
 
 const meta = {
   title: 'Components/Buttons/GroupButtons',
-  tags: [],
+  tags: ['autodocs'],
   render: (args) => {
     if (!args.variations) {
       let content = GroupButtonListRenderer(args);
@@ -55,6 +55,7 @@ export const Primary: Story = {
 };
 
 export const PrimaryList: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: GroupButtpnsList,
     overrides: []
@@ -62,6 +63,7 @@ export const PrimaryList: Story = {
 };
 
 export const PrimaryListSmall: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: GroupButtpnsList,
     overrides: [{ property: 'size', value: 'small' }]
@@ -69,6 +71,7 @@ export const PrimaryListSmall: Story = {
 };
 
 export const UltrusList: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: GroupButtpnsList,
     overrides: [{ property: 'ultheme', value: 'ultrus' }]
@@ -76,6 +79,7 @@ export const UltrusList: Story = {
 };
 
 export const UltrusListSmall: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: GroupButtpnsList,
     overrides: [

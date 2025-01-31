@@ -52,6 +52,10 @@ jobs:
         if: ${{ steps.release.outputs.release_created  == 'true' }}
         run: echo ${{ steps.release.outputs.tag_name }}
 
+      - name: Copy package.json to dist
+        if: ${{ steps.release.outputs.release_created  == 'true' }}
+        run: yarn gulp-copy-package
+
       # Publish to Github's NPM registry
       - name: Publish to Github NPM registry
         if: ${{ steps.release.outputs.release_created  == 'true' }}

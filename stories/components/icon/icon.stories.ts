@@ -77,6 +77,7 @@ export const small: Story = {
 };
 
 export const medium: Story = {
+  tags: ['!autodocs'],
   args: {
     size: 'medium',
     commonIcon: 'account_circle'
@@ -84,6 +85,7 @@ export const medium: Story = {
 };
 
 export const large: Story = {
+  tags: ['!autodocs'],
   args: {
     size: 'large',
     commonIcon: 'account_circle'

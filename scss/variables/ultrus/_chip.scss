@@ -1,0 +1,46 @@
+@use '../palette';
+@use '../../functions/px-to-rem' as *;
+
+.ultrus {
+  --chip-border-radius: #{pxtorem(4)};
+  --chip-padding: #{pxtorem(6)} #{pxtorem(12)};
+  --chip-icon-right-padding: #{pxtorem(12)};
+  --chip-icon-right-padding-small: #{pxtorem(12)};
+  --chip-avatar-left-padding: #{pxtorem(12)};
+  --chip-secondary-background-color: #{palette.$neutral-neutral-gray-90};
+  --chip-secondary-background-color-hover: #{palette.$neutral-neutral-gray-80};
+  --chip-secondary-background-color-active: #{palette.$neutral-neutral-gray-60};
+  --chip-secondary-background-color-focus: #{palette.$ultrus-steel-blue-light};
+  --chip-secondary-border-color: #{palette.$neutral-neutral-gray-50};
+  --chip-secondary-border-color-hover: #{palette.$neutral-neutral-gray-50};
+  --chip-secondary-border-color-active: #{palette.$neutral-neutral-gray-50};
+  --chip-secondary-border-color-focus: #{palette.$ultrus-sky-blue};
+  --chip-secondary-icon-color: #{palette.$neutral-neutral-gray-20};
+  --chip-success-background-color: #{palette.$brand-ul-white};
+  --chip-success-background-color-hover: #{palette.$neutral-neutral-gray-90};
+  --chip-success-background-color-active: #{palette.$neutral-neutral-gray-80};
+  --chip-success-background-color-focus: #{palette.$ultrus-moss-light};
+  --chip-success-border-color: #{palette.$ultrus-moss};
+  --chip-success-border-color-hover: #{palette.$ultrus-moss};
+  --chip-success-border-color-active: #{palette.$ultrus-moss};
+  --chip-success-border-color-focus: #{palette.$ultrus-moss};
+  --chip-success-icon-color: #{palette.$ultrus-moss};
+  --chip-warning-background-color: #{palette.$brand-ul-white};
+  --chip-warning-background-color-hover: #{palette.$neutral-neutral-gray-90};
+  --chip-warning-background-color-active: #{palette.$neutral-neutral-gray-80};
+  --chip-warning-background-color-focus: #{palette.$ultrus-orange-light};
+  --chip-warning-border-color: #{palette.$ultrus-orange};
+  --chip-warning-border-color-hover: #{palette.$ultrus-orange};
+  --chip-warning-border-color-active: #{palette.$ultrus-orange};
+  --chip-warning-border-color-focus: #{palette.$ultrus-orange};
+  --chip-warning-icon-color: #{palette.$ultrus-orange};
+  --chip-critical-background-color: #{palette.$brand-ul-white};
+  --chip-critical-background-color-hover: #{palette.$neutral-neutral-gray-90};
+  --chip-critical-background-color-active: #{palette.$neutral-neutral-gray-80};
+  --chip-critical-background-color-focus: #{palette.$master-danger-danger-red-light};
+  --chip-critical-border-color: #{palette.$brand-ul-red};
+  --chip-critical-border-color-hover: #{palette.$brand-ul-red};
+  --chip-critical-border-color-active: #{palette.$brand-ul-red};
+  --chip-critical-border-color-focus: #{palette.$brand-ul-red};
+  --chip-critical-icon-color: #{palette.$brand-ul-red};
+}

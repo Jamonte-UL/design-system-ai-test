@@ -6,7 +6,7 @@ import { ButtonList } from './button-list';
 
 const meta = {
   title: 'Components/Buttons/Button',
-  tags: [],
+  tags: ['autodocs'],
   render: (args) => {
     if (!args.variations) {
       let content = buttonRenderer(args);
@@ -99,6 +99,7 @@ const pseudo = {
 };
 
 export const PrimaryList: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: ButtonList,
     overrides: []
@@ -109,6 +110,7 @@ export const PrimaryList: Story = {
 };
 
 export const PrimaryListSmall: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: ButtonList,
     overrides: [
@@ -124,6 +126,7 @@ export const PrimaryListSmall: Story = {
 };
 
 export const UltrusList: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: ButtonList,
     overrides: [
@@ -139,6 +142,7 @@ export const UltrusList: Story = {
 };
 
 export const UltrusListSmall: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: ButtonList,
     overrides: [

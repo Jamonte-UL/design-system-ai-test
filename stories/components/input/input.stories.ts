@@ -1,13 +1,13 @@
 import { Meta, StoryObj } from '@storybook/html';
+import { EInputState } from '../../common/enums';
 import IconsLists from '../icon/icon.list';
 import { InputPropsWithVariations } from './input';
 import { inputRenderer } from './input-factory';
 import { inputStoriesList } from './input-list';
-import { EInputState } from '../../common/enums';
 
 const meta = {
   title: 'Components/Forms/Input',
-  tags: [],
+  tags: ['autodocs'],
   render: (args) => {
     // render single component with arg properties for storybook preview
     if (!args.variations) {
@@ -157,6 +157,7 @@ export const Default: Story = {
 };
 
 export const largeInputs: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: inputStoriesList,
     overrides: []
@@ -168,6 +169,7 @@ export const largeInputs: Story = {
 };
 
 export const smallInputs: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: inputStoriesList,
     overrides: [
@@ -184,6 +186,7 @@ export const smallInputs: Story = {
 };
 
 export const ultrusInputs: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: inputStoriesList,
     overrides: [
@@ -200,6 +203,7 @@ export const ultrusInputs: Story = {
 };
 
 export const ultrusSmallInputs: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: inputStoriesList,
     overrides: [

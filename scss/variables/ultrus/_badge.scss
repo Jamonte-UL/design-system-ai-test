@@ -1,0 +1,20 @@
+@use '../palette';
+
+.ultrus {
+  --badge-warning-background-color: #{palette.$ultrus-orange};
+  --badge-warning-background-color-light: #{palette.$ultrus-orange-light};
+  --badge-warning-color: #{palette.$neutral-neutral-gray-20};
+  --badge-warning-color-light: #{palette.$neutral-neutral-gray-20};
+  --badge-danger-background-color: #{palette.$brand-ul-red};
+  --badge-danger-background-color-light: #{palette.$master-danger-danger-red-light};
+  --badge-danger-color: #{palette.$brand-ul-white};
+  --badge-danger-color-light: #{palette.$brand-ul-dark-red};
+  --badge-success-background-color: #{palette.$ultrus-moss};
+  --badge-success-background-color-light: #{palette.$ultrus-moss-light};
+  --badge-success-color: #{palette.$brand-ul-white};
+  --badge-success-color-light: #{palette.$ultrus-moss-dark};
+  --badge-info-background-color: #{palette.$ultrus-steel-blue};
+  --badge-info-background-color-light: #{palette.$ultrus-steel-blue-light};
+  --badge-info-color: #{palette.$brand-ul-white};
+  --badge-info-color-light: #{palette.$ultrus-steel-blue};
+}

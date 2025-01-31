@@ -6,7 +6,7 @@ import { chipList } from './chips-list';
 
 const meta = {
   title: 'Components/Lozenge, Badges, Chips/Chips',
-  tags: [],
+  tags: ['autodocs'],
   render: (args) => {
     if (!args.variations) {
       let content = chipRenderer(args);
@@ -94,6 +94,7 @@ const pseudo = {
 };
 
 export const Primary: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: chipList,
     overrides: []
@@ -104,6 +105,7 @@ export const Primary: Story = {
 };
 
 export const PrimarySmall: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: chipList,
     overrides: [{ property: 'size', value: 'small' }]
@@ -114,6 +116,7 @@ export const PrimarySmall: Story = {
 };
 
 export const Ultrus: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: chipList,
     overrides: [{ property: 'ultheme', value: 'ultrus' }]
@@ -124,6 +127,7 @@ export const Ultrus: Story = {
 };
 
 export const UltrusSmall: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: chipList,
     overrides: [

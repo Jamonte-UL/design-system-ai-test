@@ -34,6 +34,7 @@ export const extraLarge: Story = {
 };
 
 export const large: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     spinnerSize: 'large'
@@ -41,6 +42,7 @@ export const large: Story = {
 };
 
 export const medium: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     spinnerSize: 'medium'
@@ -48,6 +50,7 @@ export const medium: Story = {
 };
 
 export const small: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     spinnerSize: 'small'

@@ -117,6 +117,7 @@ export const UlHeader: Story = {
 };
 
 export const UlMobileHeader: Story = {
+  tags: ['!autodocs'],
   parameters: {
     viewport: {
       viewports: INITIAL_VIEWPORTS,
@@ -131,6 +132,7 @@ export const UlMobileHeader: Story = {
 
 
 export const UltrusHeader: Story = {
+  tags: ['!autodocs'],
   parameters: {
     viewport: {
       viewports: INITIAL_VIEWPORTS,
@@ -144,6 +146,7 @@ export const UltrusHeader: Story = {
 };
 
 export const UltrusMobileHeader: Story = {
+  tags: ['!autodocs'],
   parameters: {
     viewport: {
       viewports: INITIAL_VIEWPORTS,

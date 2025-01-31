@@ -4,7 +4,7 @@ import { badgesIconsRenderer } from './badge-icon.factory';
 import { badgesIconsList } from './badge-icons.list';
 const meta = {
   title: 'Components/Lozenge, Badges, Chips/Badge with Icon',
-  tags: [],
+  tags: ['autodocs'],
   render: (args) => {
     if (!args.default) {
       let content = badgesIconsRenderer(args);
@@ -37,6 +37,7 @@ export const Default: Story = {
 };
 
 export const Primary: Story = {
+  tags: ['!autodocs'],
   args: {
     default: {
       variations: badgesIconsList,
@@ -55,6 +56,7 @@ export const Primary: Story = {
 };
 
 export const Ultrus: Story = {
+  tags: ['!autodocs'],
   args: {
     default: {
       variations: badgesIconsList,

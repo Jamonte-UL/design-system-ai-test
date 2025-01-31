@@ -47,6 +47,7 @@ export const Default: Story = {
 };
 
 export const Info: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     style: 'info',
@@ -57,6 +58,7 @@ export const Info: Story = {
 };
 
 export const Warning: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     style: 'warning',
@@ -67,6 +69,7 @@ export const Warning: Story = {
 };
 
 export const Critical: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     style: 'critical',
@@ -77,6 +80,7 @@ export const Critical: Story = {
 };
 
 export const Success: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     style: 'success',

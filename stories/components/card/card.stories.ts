@@ -25,6 +25,7 @@ export default meta;
 type Story = StoryObj<CardProps>;
 
 export const card: Story = {
+  tags: ['autodocs'],
   args: {
     ultheme: 'uls',
     text: ''
@@ -32,6 +33,7 @@ export const card: Story = {
 };
 
 export const ultrusCard: Story = {
+  tags: ['!autodocs'],
     args: {
       ultheme: 'ultrus',
       text: ''

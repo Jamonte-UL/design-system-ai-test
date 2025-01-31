@@ -54,6 +54,7 @@ export const PrimaryNavigation: Story = {
 };
 
 export const PrimaryNavigationUltrus: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'ultrus',
     selected: 'One'

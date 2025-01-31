@@ -6,7 +6,7 @@ import { lozengeStoriesList } from './lozenge-list';
 
 const meta = {
   title: 'Components/Lozenge, Badges, Chips/Lozenge',
-  tags: [],
+  tags: ['autodocs'],
   render: (args) => {
     if (!args.default) {
       let content = lozegneRenderer(args);
@@ -101,6 +101,7 @@ export const Primary: Story = {
 };
 
 export const primaryDefaultLozenge: Story = {
+  tags: ['!autodocs'],
   args: {
     default: {
       variations: lozengeStoriesList,
@@ -119,6 +120,7 @@ export const primaryDefaultLozenge: Story = {
 };
 
 export const primaryDefaultIconLeftLozenge: Story = {
+  tags: ['!autodocs'],
   args: {
     default: {
       variations: lozengeStoriesList,
@@ -146,6 +148,7 @@ export const primaryDefaultIconLeftLozenge: Story = {
 };
 
 export const primaryDefaultIconRightLozenge: Story = {
+  tags: ['!autodocs'],
   args: {
     default: {
       variations: lozengeStoriesList,
@@ -173,6 +176,7 @@ export const primaryDefaultIconRightLozenge: Story = {
 };
 
 export const UltrusLozenge: Story = {
+  tags: ['!autodocs'],
   args: {
     default: {
       variations: lozengeStoriesList,
@@ -200,6 +204,7 @@ export const UltrusLozenge: Story = {
 };
 
 export const UltrusIconLeftLozenge: Story = {
+  tags: ['!autodocs'],
   args: {
     default: {
       variations: lozengeStoriesList,
@@ -235,6 +240,7 @@ export const UltrusIconLeftLozenge: Story = {
 };
 
 export const UltrusIconRightLozenge: Story = {
+  tags: ['!autodocs'],
   args: {
     default: {
       variations: lozengeStoriesList,

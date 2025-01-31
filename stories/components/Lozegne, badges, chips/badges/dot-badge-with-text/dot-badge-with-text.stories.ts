@@ -4,7 +4,7 @@ import { dotBadgeWithTextRenderer } from './dot-badge-with-text-factory';
 import { dotBadgeListWithText } from './dot-badge-with-text-list';
 const meta = {
   title: 'Components/Lozenge, Badges, Chips/Dot Badge with Text',
-  tags: [],
+  tags: ['autodocs'],
   render: (args) => {
     if (!args.default) {
       let content = dotBadgeWithTextRenderer(args);
@@ -32,6 +32,7 @@ export const Default: Story = {
 };
 
 export const Primary: Story = {
+  tags: ['!autodocs'],
   args: {
     default: {
       variations: dotBadgeListWithText,
@@ -41,6 +42,7 @@ export const Primary: Story = {
 };
 
 export const Ultrus: Story = {
+  tags: ['!autodocs'],
   args: {
     default: {
       variations: dotBadgeListWithText,

@@ -49,41 +49,45 @@ export const Default: Story = {
 };
 
 export const Info: Story = {
-    args: {
-      ultheme: 'uls',
-      style: 'info',
-      icon: 'info',
-      showAction: true,
-      showCloseIcon: true
-    }
-  };
-  
-  export const Warning: Story = {
-    args: {
-      ultheme: 'uls',
-      style: 'warning',
-      icon: 'warning',
-      showAction: true,
-      showCloseIcon: true
-    }
-  };
-  
-  export const Critical: Story = {
-    args: {
-      ultheme: 'uls',
-      style: 'critical',
-      icon: 'error',
-      showAction: true,
-      showCloseIcon: true
-    }
-  };
-  
-  export const Success: Story = {
-    args: {
-      ultheme: 'uls',
-      style: 'success',
-      icon: 'check_circle',
-      showAction: true,
-      showCloseIcon: true
-    }
-  };
+  tags: ['!autodocs'],
+  args: {
+    ultheme: 'uls',
+    style: 'info',
+    icon: 'info',
+    showAction: true,
+    showCloseIcon: true
+  }
+};
+
+export const Warning: Story = {
+  tags: ['!autodocs'],
+  args: {
+    ultheme: 'uls',
+    style: 'warning',
+    icon: 'warning',
+    showAction: true,
+    showCloseIcon: true
+  }
+};
+
+export const Critical: Story = {
+  tags: ['!autodocs'],
+  args: {
+    ultheme: 'uls',
+    style: 'critical',
+    icon: 'error',
+    showAction: true,
+    showCloseIcon: true
+  }
+};
+
+export const Success: Story = {
+  tags: ['!autodocs'],
+  args: {
+    ultheme: 'uls',
+    style: 'success',
+    icon: 'check_circle',
+    showAction: true,
+    showCloseIcon: true
+  }
+};

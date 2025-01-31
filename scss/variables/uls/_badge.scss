@@ -1,0 +1,22 @@
+@use '../palette';
+
+:root,
+:host,
+.uls {
+  --badge-warning-background-color: #{palette.$master-warning-warning-orange-light-1};
+  --badge-warning-background-color-light: #{palette.$master-warning-warning-orange-light-2};
+  --badge-warning-color: #{palette.$neutral-neutral-gray-20};
+  --badge-warning-color-light: #{palette.$neutral-neutral-gray-20};
+  --badge-danger-background-color: #{palette.$master-danger-danger-red};
+  --badge-danger-background-color-light: #{palette.$master-danger-danger-red-light};
+  --badge-danger-color: #{palette.$brand-ul-white};
+  --badge-danger-color-light: #{palette.$master-danger-danger-red-hover};
+  --badge-success-background-color: #{palette.$master-success-success-green};
+  --badge-success-background-color-light: #{palette.$master-success-success-green-light-2};
+  --badge-success-color: #{palette.$brand-ul-white};
+  --badge-success-color-light: #{palette.$master-success-success-green-hover};
+  --badge-info-background-color: #{palette.$master-info-info-teal};
+  --badge-info-background-color-light: #{palette.$master-info-info-teal-light};
+  --badge-info-color: #{palette.$brand-ul-white};
+  --badge-info-color-light: #{palette.$master-info-info-teal-hover};
+}

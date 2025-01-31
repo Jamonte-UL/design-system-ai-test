@@ -44,6 +44,7 @@ export const determinateQuarterFull: Story = {
 };
 
 export const determinateHalfFull: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     max: 100,
@@ -53,6 +54,7 @@ export const determinateHalfFull: Story = {
 };
 
 export const determinateThreeQuartersFull: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     max: 100,
@@ -62,6 +64,7 @@ export const determinateThreeQuartersFull: Story = {
 };
 
 export const determinateFull: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     max: 100,
@@ -71,6 +74,7 @@ export const determinateFull: Story = {
 };
 
 export const indeterminateProgress: Story = {
+  tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
     label: ''

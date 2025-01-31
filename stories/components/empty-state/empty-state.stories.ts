@@ -2,7 +2,7 @@ import { Meta, StoryObj } from '@storybook/html';
 
 const meta = {
   title: 'Components/EmptyState',
-  tags: [],
+  tags: ['autodocs'],
   render: (args) => {
     return `<div class="${args.theme} ul-empty-state">
     <img src="/assets/cactus.svg"></img>
@@ -24,17 +24,18 @@ export default meta;
 type Story = StoryObj<any>;
 
 export const EmptyState: Story = {
-    args: {
-        theme: 'uls',
-        heading: 'Headline here',
-        text: 'explicatory message and advice for removing this empty state'
-    }
-}
+  args: {
+    theme: 'uls',
+    heading: 'Headline here',
+    text: 'explicatory message and advice for removing this empty state'
+  }
+};
 
 export const UltrusEmptyState: Story = {
-    args: {
-        theme: 'ultrus',
-        heading: 'Headline here',
-        text: 'explicatory message and advice for removing this empty state'
-    }
-}
+  tags: ['!autodocs'],
+  args: {
+    theme: 'ultrus',
+    heading: 'Headline here',
+    text: 'explicatory message and advice for removing this empty state'
+  }
+};

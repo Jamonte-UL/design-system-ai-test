@@ -1,12 +1,12 @@
 import { StoryObj } from '@storybook/html';
-import { MultiLineInputPropsWithVariations } from './multi-line-input';
 import { EInputState } from '../../common/enums';
-import { multiLineInputStoriesList } from './multi-line-list';
+import { MultiLineInputPropsWithVariations } from './multi-line-input';
 import { multiLineInputRenderer } from './multi-line-input.factory';
+import { multiLineInputStoriesList } from './multi-line-list';
 
 const meta = {
   title: 'Components/Forms/Multi Line Input',
-  tags: [],
+  tags: ['autodocs'],
   render: (args) => {
     if (!args.variations) {
       let content = multiLineInputRenderer(args);
@@ -77,6 +77,7 @@ export const MultiLineInput: Story = {
 };
 
 export const UltrusMultiLineInput: Story = {
+  tags: ['!autodocs'],
   args: {
     variations: multiLineInputStoriesList,
     overrides: [
