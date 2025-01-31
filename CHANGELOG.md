@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.5.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.4.0...design-system-v3.5.0) (2025-01-31)
+
+
+### Features
+
+* **tooltip:** added tooltip ([#78](https://github.com/Underwriters-Labs/design-system/issues/78)) ([2abf53c](https://github.com/Underwriters-Labs/design-system/commit/2abf53c0fc68f5772897d38fe022c911fedb82b9))
+
 ## [3.4.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.3.0...design-system-v3.4.0) (2025-01-10)
 
 
