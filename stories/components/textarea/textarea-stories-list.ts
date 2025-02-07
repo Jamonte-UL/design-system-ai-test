@@ -1,31 +1,31 @@
 import { EInputState } from '../../common/enums';
-import { MultiLineInputProps } from './multi-line-input';
+import { TextareaProps } from './textarea';
 
-export const multiLineInputStoriesList: MultiLineInputProps[] = [
+export const textareaStoriesList: TextareaProps[] = [
   {
     ultheme: 'uls',
-    labelText: 'Multi Line Input',
+    labelText: 'Textarea Label',
     placeholderText: 'Placeholder',
     showHelperText: false,
-    inputState: EInputState.Pristine,
+    inputState: EInputState.Pristine
   },
   {
     ultheme: 'uls',
-    labelText: 'Multi Line Input - Success State',
+    labelText: 'Textarea - Success State',
     placeholderText: 'Placeholder',
     showHelperText: true,
     inputState: EInputState.Success
   },
   {
     ultheme: 'uls',
-    labelText: 'Multi Line Input - Error State',
+    labelText: 'Textarea - Error State',
     placeholderText: 'Placeholder',
     showHelperText: true,
-    inputState: EInputState.Error,
+    inputState: EInputState.Error
   },
   {
     ultheme: 'uls',
-    labelText: 'Multi Line Input - Focus State',
+    labelText: 'Textarea - Focus State',
     placeholderText: 'Placeholder',
     showHelperText: true,
     inputState: EInputState.Pristine,
@@ -33,7 +33,7 @@ export const multiLineInputStoriesList: MultiLineInputProps[] = [
   },
   {
     ultheme: 'uls',
-    labelText: 'Multi Line - Helper Text & Character Count',
+    labelText: 'Textarea - Helper Text & Character Count',
     placeholderText: 'Placeholder',
     showHelperText: true,
     inputState: EInputState.Pristine,
@@ -42,7 +42,7 @@ export const multiLineInputStoriesList: MultiLineInputProps[] = [
   },
   {
     ultheme: 'uls',
-    labelText: 'Multi Line - Success State & Character Count',
+    labelText: 'Textarea - Success State & Character Count',
     placeholderText: 'Placeholder',
     showHelperText: true,
     inputState: EInputState.Success,
@@ -50,7 +50,7 @@ export const multiLineInputStoriesList: MultiLineInputProps[] = [
   },
   {
     ultheme: 'uls',
-    labelText: 'Multi Line - Error State & Character Count',
+    labelText: 'Textarea - Error State & Character Count',
     placeholderText: 'Placeholder',
     showHelperText: true,
     inputState: EInputState.Error,
@@ -58,7 +58,7 @@ export const multiLineInputStoriesList: MultiLineInputProps[] = [
   },
   {
     ultheme: 'uls',
-    labelText: 'Multi Line - Character Count',
+    labelText: 'Textarea - Character Count',
     placeholderText: 'Placeholder',
     showHelperText: false,
     inputState: EInputState.Pristine,
@@ -67,7 +67,7 @@ export const multiLineInputStoriesList: MultiLineInputProps[] = [
   },
   {
     ultheme: 'uls',
-    labelText: 'Multi Line - Success State & Character Count',
+    labelText: 'Textarea - Success State & Character Count',
     placeholderText: 'Placeholder',
     showHelperText: false,
     inputState: EInputState.Success,
@@ -75,7 +75,7 @@ export const multiLineInputStoriesList: MultiLineInputProps[] = [
   },
   {
     ultheme: 'uls',
-    labelText: 'Multi Line - Error State & Character Count',
+    labelText: 'Textarea - Error State & Character Count',
     placeholderText: 'Placeholder',
     showHelperText: false,
     inputState: EInputState.Error,

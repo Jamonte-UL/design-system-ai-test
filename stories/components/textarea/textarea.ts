@@ -1,6 +1,6 @@
-import { EInputState } from "../../common/enums";
+import { EInputState } from '../../common/enums';
 
-export interface MultiLineInputProps {
+export interface TextareaProps {
   /**
    * theme string value?
    * */
@@ -39,11 +39,11 @@ export interface MultiLineInputProps {
   showCharacterCounter?: boolean;
 }
 
-export interface MultiLineInputPropsWithVariations extends MultiLineInputProps {
+export interface TextareaPropsWithVariations extends TextareaProps {
   /**
    * State variations for display
    */
-  variations?: MultiLineInputProps[];
+  variations?: TextareaProps[];
   /**
    * override properties
    */

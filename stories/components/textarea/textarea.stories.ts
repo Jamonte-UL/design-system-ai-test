@@ -1,15 +1,15 @@
 import { StoryObj } from '@storybook/html';
 import { EInputState } from '../../common/enums';
-import { MultiLineInputPropsWithVariations } from './multi-line-input';
-import { multiLineInputRenderer } from './multi-line-input.factory';
-import { multiLineInputStoriesList } from './multi-line-list';
+import { TextareaPropsWithVariations } from './textarea';
+import { textareaRenderer } from './textarea.factory';
+import { textareaStoriesList } from './textarea-stories-list';
 
 const meta = {
-  title: 'Components/Forms/Multi Line Input',
+  title: 'Components/Forms/Textarea',
   tags: ['autodocs'],
   render: (args) => {
     if (!args.variations) {
-      let content = multiLineInputRenderer(args);
+      let content = textareaRenderer(args);
       return `<form action="">
         ${content}
       </form>`;
@@ -21,7 +21,7 @@ const meta = {
       args.overrides?.forEach((override) => {
         tempVariation[override.property] = override.value;
       });
-      htmlContents += multiLineInputRenderer(tempVariation);
+      htmlContents += textareaRenderer(tempVariation);
     });
 
     return `<form action="" style="display: flex; flex-flow: wrap; gap: 32px; margin-left: 24px;">
@@ -63,11 +63,21 @@ const meta = {
 };
 
 export default meta;
-type Story = StoryObj<MultiLineInputPropsWithVariations>;
+type Story = StoryObj<TextareaPropsWithVariations>;
 
-export const MultiLineInput: Story = {
+export const Default: Story = {
   args: {
-    variations: multiLineInputStoriesList,
+    ...textareaStoriesList[0],
+    showCharacterCounter: false,
+    parentWidth: 360,
+    isDisabled: false
+  }
+};
+
+export const Textarea: Story = {
+  tags: ['!autodocs'],
+  args: {
+    variations: textareaStoriesList,
     overrides: []
   },
   play: () => {
@@ -76,10 +86,10 @@ export const MultiLineInput: Story = {
   }
 };
 
-export const UltrusMultiLineInput: Story = {
+export const UltrusTextarea: Story = {
   tags: ['!autodocs'],
   args: {
-    variations: multiLineInputStoriesList,
+    variations: textareaStoriesList,
     overrides: [
       {
         property: 'ultheme',
