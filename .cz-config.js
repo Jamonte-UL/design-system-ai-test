@@ -35,7 +35,8 @@ module.exports = {
     { name: 'empty-state' },
     { name: 'badges' },
     { name: 'chips' },
-    { name: 'tooltip'}
+    { name: 'tooltip'},
+    { name: 'textarea' }
   ],
 
   appendBranchNameToCommitMessage: false,

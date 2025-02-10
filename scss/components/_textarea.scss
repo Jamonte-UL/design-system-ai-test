@@ -2,7 +2,7 @@
 @use '../variables/palette';
 @use '../functions/px-to-rem' as *;
 
-.#{variables.$prefix}multi-line-input {
+.#{variables.$prefix}textarea {
   display: flex;
   flex-direction: column;
   font-family: 'Open Sans', sans-serif;
