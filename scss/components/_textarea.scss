@@ -55,6 +55,23 @@
     }
   }
 
+  &:disabled &__input,
+  &__input:disabled {
+    background-color: inherit;
+    color: palette.$disabled-text-grey !important;
+
+    &::placeholder {
+      color: palette.$disabled-text-grey !important;
+    }
+  }
+
+  .-disabled > &__label,
+  &:disabled > &__label,
+  .-disabled > &__helper-text-wrapper,
+  &:disabled > &__helper-text-wrapper {
+    color: palette.$disabled-text-grey !important;
+  }
+
   &__helper-text {
     align-items: center;
     display: flex;

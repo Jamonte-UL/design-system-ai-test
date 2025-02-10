@@ -8,8 +8,8 @@ export const textareaRenderer = (args: TextareaProps) => {
 
   let inputStateClass = `ul-textarea__input--${args.inputState}`;
 
-  return `<div class="${args.ultheme} ul-textarea" style="width: ${args.parentWidth ?? 360}px; margin-bottom: 16px;" ${args.isDisabled ? 'disabled' : ''}>
-    <label for="${args.isFocusState ? 'ul-text-area' : 'textarea'}">${args.labelText}</label>
+  return `<div class="${args.ultheme} ul-textarea ${args.isDisabled ? '-disabled' : ''}" style="width: ${args.parentWidth ?? 360}px; margin-bottom: 16px;" ${args.isDisabled ? 'disabled' : ''}>
+    <label class="ul-textarea__label" for="${args.isFocusState ? 'ul-text-area' : 'textarea'}">${args.labelText}</label>
     <textarea ${args.isFocusState ? 'id="ul-text-area"' : 'id="textarea"'}  ${args.isDisabled ? 'disabled' : ''} name="textarea" placeholder="${args.placeholderText}" class="ul-textarea__input ${inputStateClass} ${args.showHelperText || args.showCharacterCounter ? '-helper-text' : ''}"></textarea>
     ${bottomRow}
   </div>`;

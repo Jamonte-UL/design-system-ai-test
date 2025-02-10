@@ -89,7 +89,9 @@ $input-sizes: (
   }
 
   .-disabled > &__label,
-  &:disabled > &__label {
+  &:disabled > &__label,
+  .-disabled > &__helper-text,
+  &:disabled > &__helper-text {
     color: palette.$disabled-text-grey !important;
   }
 
