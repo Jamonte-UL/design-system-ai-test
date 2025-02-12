@@ -1,5 +1,24 @@
 # Changelog
 
+## [3.6.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.5.0...design-system-v3.6.0) (2025-02-12)
+
+
+### Features
+
+* **avatar:** added avatar image ([#91](https://github.com/Underwriters-Labs/design-system/issues/91)) ([525c528](https://github.com/Underwriters-Labs/design-system/commit/525c5284f113dc5fe1053225fe89e510c69b9032))
+* **textarea:** fix storybook issue + rename to textarea ([#85](https://github.com/Underwriters-Labs/design-system/issues/85)) ([6870ea0](https://github.com/Underwriters-Labs/design-system/commit/6870ea088f2776b33afbe7a8c313fbcf0d021020)), closes [#84](https://github.com/Underwriters-Labs/design-system/issues/84)
+
+
+### Bug Fixes
+
+* **alerts:** split out alerts theme variables ([#92](https://github.com/Underwriters-Labs/design-system/issues/92)) ([ea8225d](https://github.com/Underwriters-Labs/design-system/commit/ea8225d3d16d3cf899b136397dc22f9db87c2e12))
+* **card:** include font for card ([#87](https://github.com/Underwriters-Labs/design-system/issues/87)) ([dd0b91b](https://github.com/Underwriters-Labs/design-system/commit/dd0b91b029a911ef47bf755a50da142c5cc2beb6))
+* **checkbox:** label not showing as disabled ([#94](https://github.com/Underwriters-Labs/design-system/issues/94)) ([6ff6dce](https://github.com/Underwriters-Labs/design-system/commit/6ff6dce65945df0c42577361ce73eb427517d1c0))
+* **input:** disabled input / textarea label not greyed out ([#90](https://github.com/Underwriters-Labs/design-system/issues/90)) ([201978f](https://github.com/Underwriters-Labs/design-system/commit/201978f0aa810ea4cd486b9c2891ec28b2412be5))
+* **input:** fixed border color on disabled inputs ([#95](https://github.com/Underwriters-Labs/design-system/issues/95)) ([51d6ae7](https://github.com/Underwriters-Labs/design-system/commit/51d6ae7c985f7c28336e38aa40c34426bb0739e8))
+* **input:** textarea helper text not consistent with input ([#88](https://github.com/Underwriters-Labs/design-system/issues/88)) ([7c351fe](https://github.com/Underwriters-Labs/design-system/commit/7c351fe2f06e245d4cff199fdcf04a2ecbbd9ab9))
+* **input:** updated multi-line-input to textarea ([#89](https://github.com/Underwriters-Labs/design-system/issues/89)) ([aa72847](https://github.com/Underwriters-Labs/design-system/commit/aa7284752d65e2b7f2654c7cda14b2b7a24d9c4c))
+
 ## [3.5.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.4.0...design-system-v3.5.0) (2025-01-31)
 
 
