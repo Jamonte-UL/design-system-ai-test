@@ -57,19 +57,6 @@ export const inputStoriesList: InputProps[] = [
   },
   {
     ultheme: 'uls',
-    labelText: 'Single line input - With spinner',
-    placeholderText: 'Placeholder text',
-    inputSize: 'large',
-    showHelperText: false,
-    inputState: EInputState.Pristine,
-    showSpinner: true,
-    showButton: false,
-    isDisabled: false,
-    parentWidth: 343,
-    isResetButton: false
-  },
-  {
-    ultheme: 'uls',
     labelText: 'Single line input - With primary icon button',
     placeholderText: 'Placeholder text',
     inputSize: 'large',

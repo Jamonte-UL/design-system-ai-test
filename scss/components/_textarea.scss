@@ -58,6 +58,7 @@
   &:disabled &__input,
   &__input:disabled {
     background-color: inherit;
+    border: pxtorem(1) solid palette.$disabled-text-grey !important;
     color: palette.$disabled-text-grey !important;
 
     &::placeholder {

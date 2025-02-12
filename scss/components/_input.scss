@@ -88,6 +88,11 @@ $input-sizes: (
     }
   }
 
+  .-disabled &__wrapper,
+  &__wrapper.-disabled {
+    border: pxtorem(1) solid palette.$disabled-text-grey !important;
+  }
+
   .-disabled > &__label,
   &:disabled > &__label,
   .-disabled > &__helper-text,
