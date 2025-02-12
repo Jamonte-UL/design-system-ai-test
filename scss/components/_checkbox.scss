@@ -94,6 +94,7 @@
       transform: translate(pxtorem(4), pxtorem(3));
     }
 
+    &:disabled + label,
     &:disabled + label::before {
       cursor: not-allowed;
       opacity: 0.5;
@@ -103,14 +104,6 @@
     &:hover + label::before {
       outline: max(0, pxtorem(3)) solid palette.$neutral-neutral-gray-50;
       outline-offset: max(0, 0);
-    }
-
-    &:disabled {
-      + label::before {
-        cursor: not-allowed;
-        opacity: 0.5;
-        pointer-events: none;
-      }
     }
   }
 }
