@@ -18,9 +18,9 @@ const config: StorybookConfig = {
         configureJSX: true,
         babelOptions: {},
         sourceLoaderOptions: null,
-        transcludeMarkdown: true,
-      },
-    },
+        transcludeMarkdown: true
+      }
+    }
   ],
 
   framework: {

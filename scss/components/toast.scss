@@ -1,3 +1,5 @@
-@use '../variables/uls' as *;
-@use '../variables/ultrus' as *;
+@use '../variables/uls/alerts' as *;
+@use '../variables/ultrus/alerts' as *; 
+@use '../variables/uls/fonts' as *;
+@use '../variables/ultrus/fonts' as *;
 @forward '_toast';

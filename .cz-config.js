@@ -17,6 +17,7 @@ module.exports = {
   ],
   // scopes should be added once we work on new components
   scopes: [
+    { name: 'alerts' },
     { name: 'avatar' },
     { name: 'button' },
     { name: 'card' },

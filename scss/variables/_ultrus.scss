@@ -1,10 +1,12 @@
 @use './palette';
 @use './variables';
 @use '../functions/px-to-rem' as *;
+@forward './ultrus/alerts';
 @forward './ultrus/avatar';
 @forward './ultrus/badge';
 @forward './ultrus/buttons';
 @forward './ultrus/chip';
+@forward './ultrus/fonts';
 @forward './ultrus/switch';
 @forward './ultrus/lozenge';
 
@@ -38,19 +40,6 @@
   --card-border: #{pxtorem(1)} solid #{palette.$neutral-neutral-gray-50};
   --card-border-radius: #{variables.$card-border-radius-ultrus};
   --card-drop-shadow: #{palette.$ultrus-drop-shadow-card};
-
-  /* alerts */
-  --alerts-info-background-color: #{palette.$ultrus-steel-blue-light};
-  --alerts-info-highlight-color: #{palette.$ultrus-steel-blue};
-  --alerts-warning-background-color: #{palette.$ultrus-orange-light};
-  --alerts-warning-highlight-color: #{palette.$ultrus-orange};
-  --alerts-critical-background-color: #{palette.$master-danger-danger-red-light};
-  --alerts-critical-highlight-color: #{palette.$ultrus-critical-ul-bright-red};
-  --alerts-success-background-color: #{palette.$ultrus-moss-light};
-  --alerts-success-highlight-color: #{palette.$ultrus-moss};
-  --alerts-default-background-color: #{palette.$master-transparent-white};
-  --alerts-default-highlight-color: #{palette.$master-transparent-black};
-  --alerts-banner-default-background-color: #{palette.$neutral-neutral-gray-70};
 
   /* radio button */
   --radio-btn-border-checked: #{pxtorem(2)} solid #{palette.$ultrus-steel-blue};
