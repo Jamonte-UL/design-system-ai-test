@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.6.1](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.6.0...design-system-v3.6.1) (2025-02-17)
+
+
+### Bug Fixes
+
+* **themes:** added themeing files ([#101](https://github.com/Underwriters-Labs/design-system/issues/101)) ([78c7f54](https://github.com/Underwriters-Labs/design-system/commit/78c7f541ec969351f718caed5698234d99ec170e))
+
 ## [3.6.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.5.0...design-system-v3.6.0) (2025-02-12)
 
 
