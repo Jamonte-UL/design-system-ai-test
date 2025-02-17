@@ -6,8 +6,8 @@ const meta = {
   tags: ['autodocs'],
   render: (args) => {
     return `<form action="">
-  <div class="${args.ultheme} ul-radio-btn" ${args.isDisabled ? 'disabled' : ''}>
-    <input type="radio" name="group" id="${args.label.toLocaleLowerCase()}" value="${args.label.toLocaleLowerCase()}"  ${args.isSelected ? 'checked' : ''}>
+  <div class="${args.ultheme} ul-radio-btn">
+    <input type="radio" name="group" id="${args.label.toLocaleLowerCase()}" value="${args.label.toLocaleLowerCase()}"  ${args.isSelected ? 'checked' : ''}  ${args.isDisabled ? 'disabled' : ''}>
     <label for="${args.label.toLocaleLowerCase()}">${args.label}</label>
   </div>
 </form>`;
@@ -21,6 +21,14 @@ const meta = {
     label: {
       name: 'Label',
       control: 'text'
+    },
+    isDisabled: {
+      name: 'Disabled',
+      control: 'boolean'
+    },
+    isSelected: {
+      name: 'Selected',
+      control: 'boolean'
     }
   }
 } satisfies Meta<RadioButtonProps>;

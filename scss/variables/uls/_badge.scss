@@ -1,7 +1,6 @@
 @use '../palette';
 
 :root,
-:host,
 .uls {
   --badge-warning-background-color: #{palette.$master-warning-warning-orange-light-1};
   --badge-warning-background-color-light: #{palette.$master-warning-warning-orange-light-2};

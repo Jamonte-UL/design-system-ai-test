@@ -1,7 +1,6 @@
 @use '../palette';
 
 :root,
-:host,
 .uls {
   --switch-active-color: #{palette.$master-success-success-green};
   --switch-active-hover-color: #{palette.$master-success-success-green-hover};

@@ -1,8 +1,6 @@
-
 @use '../palette';
 
 :root,
-:host,
 .uls {
   --alerts-info-background-color: #{palette.$master-info-info-teal-light};
   --alerts-info-highlight-color: #{palette.$master-info-info-teal};

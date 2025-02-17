@@ -2,7 +2,6 @@
 @use '../../functions/px-to-rem' as *;
 
 :root,
-:host,
 .uls {
   /* chip */
   --chip-border-radius: #{pxtorem(100)};

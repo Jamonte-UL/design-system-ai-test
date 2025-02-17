@@ -3,7 +3,6 @@
 @use '../../functions/px-to-rem' as *;
 
 :root,
-:host,
 .uls {
   /* primary button */
   --btn-primary-background: #{palette.$master-primary-primary-blue};

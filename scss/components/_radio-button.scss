@@ -9,7 +9,6 @@
   font-size: pxtorem(16);
   font-weight: 400;
   gap: pxtorem(8);
-  line-height: pxtorem(21.79);
 
   input[type='radio'] {
     appearance: none;
@@ -20,14 +19,22 @@
     height: pxtorem(20);
     margin: 0;
     place-content: center;
-    transform: translateY(pxtorem(-2));
     width: pxtorem(20);
+
+    &:disabled,
+    &:disabled + label {
+      cursor: not-allowed;
+      opacity: 0.5;
+      pointer-events: none;
+    }
 
     &:checked {
       background-color: palette.$master-primary-primary-blue;
       border: var(--radio-btn-border-checked);
-      box-shadow: inset 0 0 0 .1875em palette.$brand-ul-white;
-      transition: background .15s, box-shadow .1s;
+      box-shadow: inset 0 0 0 0.1875em palette.$brand-ul-white;
+      transition:
+        background 0.15s,
+        box-shadow 0.1s;
     }
 
     &:focus {

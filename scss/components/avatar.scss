@@ -1,3 +1,5 @@
 @use '../variables/uls/avatar' as *;
 @use '../variables/ultrus/avatar' as *;
+@use '../variables/uls/fonts' as *;
+@use '../variables/ultrus/fonts' as *;
 @forward '_avatar';

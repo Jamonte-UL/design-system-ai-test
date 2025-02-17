@@ -1,3 +1,5 @@
 @use '../variables/uls/switch' as *;
 @use '../variables/ultrus/switch' as *;
+@use '../variables/uls/fonts' as *;
+@use '../variables/ultrus/fonts' as *;
 @forward '_switch';

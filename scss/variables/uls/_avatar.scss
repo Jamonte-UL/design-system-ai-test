@@ -1,7 +1,6 @@
 @use '../palette';
 
 :root,
-:host,
 .uls {
   --avatar-team: #{palette.$neutral-neutral-gray-70};
   --avatar-team-text: #{palette.$neutral-neutral-gray-20};

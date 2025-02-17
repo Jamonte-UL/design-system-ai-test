@@ -1,0 +1,355 @@
+@use './palette';
+@use './variables';
+@use '../functions/px-to-rem' as *;
+
+.ultrus {
+  /* app */
+  --app-font-family: 'Poppins', sans-serif;
+
+  /* avatar */
+  --avatar-team: #{palette.$neutral-neutral-gray-70};
+  --avatar-team-text: #{palette.$neutral-neutral-gray-20};
+  --avatar-brand: #{palette.$brand-ul-dark-red};
+  --avatar-team-1: #{palette.$ultrus-aqua};
+  --avatar-team-1-text: #{palette.$brand-ul-white};
+  --avatar-team-2: #{palette.$ultrus-sky-blue};
+  --avatar-team-2-text: #{palette.$brand-ul-white};
+  --avatar-team-3: #{palette.$ultrus-atumn};
+  --avatar-team-3-text: #{palette.$brand-ul-white};
+  --avatar-team-4: #{palette.$ultrus-camel};
+  --avatar-team-4-text: #{palette.$brand-ul-white};
+  --avatar-team-5: #{palette.$ultrus-coral};
+  --avatar-team-5-text: #{palette.$brand-ul-white};
+  --avatar-team-6: #{palette.$ultrus-moss};
+  --avatar-team-6-text: #{palette.$brand-ul-white};
+  --avatar-team-7: #{palette.$ultrus-steel-blue};
+  --avatar-team-7-text: #{palette.$brand-ul-white};
+  --avatar-team-8: #{palette.$ultrus-orange};
+  --avatar-team-8-text: #{palette.$brand-ul-white};
+
+  /* badge */
+  --badge-warning-background-color: #{palette.$ultrus-orange};
+  --badge-warning-background-color-light: #{palette.$ultrus-orange-light};
+  --badge-warning-color: #{palette.$neutral-neutral-gray-20};
+  --badge-warning-color-light: #{palette.$neutral-neutral-gray-20};
+  --badge-danger-background-color: #{palette.$brand-ul-red};
+  --badge-danger-background-color-light: #{palette.$master-danger-danger-red-light};
+  --badge-danger-color: #{palette.$brand-ul-white};
+  --badge-danger-color-light: #{palette.$brand-ul-dark-red};
+  --badge-success-background-color: #{palette.$ultrus-moss};
+  --badge-success-background-color-light: #{palette.$ultrus-moss-light};
+  --badge-success-color: #{palette.$brand-ul-white};
+  --badge-success-color-light: #{palette.$ultrus-moss-dark};
+  --badge-info-background-color: #{palette.$ultrus-steel-blue};
+  --badge-info-background-color-light: #{palette.$ultrus-steel-blue-light};
+  --badge-info-color: #{palette.$brand-ul-white};
+  --badge-info-color-light: #{palette.$ultrus-steel-blue};
+
+  /* primary button */
+  --btn-primary-background: #{palette.$brand-ul-dark-red};
+  --btn-primary-background-hover: #{palette.$ultrus-primary-hover};
+  --btn-primary-background-active: #{palette.$ultrus-primary-pressed};
+  --btn-primary-background-focus: #{palette.$brand-ul-dark-red};
+  --btn-primary-background-disabled: #{palette.$ultrus-disabled-gray};
+  --btn-primary-drop-shadow: #{palette.$ultrus-btn-drop-shadow};
+  --btn-primary-border-color: none;
+  --btn-primary-border-hover: none;
+  --btn-primary-border-active: none;
+  --btn-primary-border-focus: #{pxtorem(1)} solid
+    #{palette.$master-primary-primary-blue-focus};
+  --btn-primary-border-disabled: none;
+  --btn-primary-text-color: #{palette.$brand-ul-white};
+  --btn-primary-text-color-hover: #{palette.$brand-ul-white};
+  --btn-primary-text-color-active: #{palette.$brand-ul-white};
+  --btn-primary-text-color-focus: #{palette.$brand-ul-white};
+  --btn-primary-text-color-disabled: #{palette.$ultrus-disabled-text};
+  --btn-primary-disabled-opacity: 1;
+  --btn-primary-padding-with-icons: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-with-icons-ultrus};
+  --btn-primary-padding-small: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-small-ultrus};
+  --btn-primary-icon-padding: #{variables.$btn-padding-horizontal-small-ultrus};
+
+  /* secondary button */
+  --btn-secondary-background: #{palette.$master-transparent-white};
+  --btn-secondary-background-hover: #{palette.$ultrus-secondary-background};
+  --btn-secondary-background-active: #{palette.$ultrus-secondary-background};
+  --btn-secondary-background-focus: #{palette.$master-transparent-white};
+  --btn-secondary-background-disabled: #{palette.$ultrus-disabled-gray};
+  --btn-secondary-drop-shadow: #{palette.$ultrus-btn-drop-shadow};
+  --btn-secondary-border-color: #{pxtorem(1)} solid
+    #{palette.$ultrus-secondary-hover};
+  --btn-secondary-border-hover: #{pxtorem(1)} solid
+    #{palette.$ultrus-secondary-hover};
+  --btn-secondary-border-active: #{pxtorem(1)} solid
+    #{palette.$ultrus-secondary-hover};
+  --btn-secondary-border-focus: #{pxtorem(1)} solid
+    #{palette.$master-primary-primary-blue-focus};
+  --btn-secondary-border-disabled: #{pxtorem(1)} solid
+    #{palette.$ultrus-disabled-gray};
+  --btn-secondary-text-color: #{palette.$brand-ul-dark-red};
+  --btn-secondary-text-color-hover: #{palette.$brand-ul-dark-red};
+  --btn-secondary-text-color-active: #{palette.$brand-ul-dark-red};
+  --btn-secondary-text-color-focus: #{palette.$brand-ul-dark-red};
+  --btn-secondary-text-color-disabled: #{palette.$ultrus-disabled-text};
+  --btn-secondary-disabled-opacity: 1;
+  --btn-secondary-padding-with-icons: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-with-icons-ultrus};
+  --btn-secondary-padding-small: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-small-ultrus};
+  --btn-secondary-icon-padding: #{variables.$btn-padding-horizontal-small-ultrus};
+
+  /* tertiary button */
+  --btn-tertiary-background: #{palette.$master-transparent-white};
+  --btn-tertiary-background-hover: #{palette.$ultrus-secondary-background};
+  --btn-tertiary-background-active: #{palette.$ultrus-secondary-background};
+  --btn-tertiary-background-focus: #{palette.$master-transparent-white};
+  --btn-tertiary-background-disabled: #{palette.$ultrus-disabled-gray};
+  --btn-tertiary-drop-shadow: #{palette.$ultrus-btn-drop-shadow};
+  --btn-tertiary-border-color: none;
+  --btn-tertiary-border-hover: none;
+  --btn-tertiary-border-active: none;
+  --btn-tertiary-border-focus: #{pxtorem(1)} solid
+    #{palette.$master-primary-primary-blue-focus};
+  --btn-tertiary-border-disabled: none;
+  --btn-tertiary-text-color: #{palette.$brand-ul-dark-red};
+  --btn-tertiary-text-color-hover: #{palette.$brand-ul-dark-red};
+  --btn-tertiary-text-color-active: #{palette.$brand-ul-dark-red};
+  --btn-tertiary-text-color-focus: #{palette.$brand-ul-dark-red};
+  --btn-tertiary-text-color-disabled: #{palette.$ultrus-disabled-text};
+  --btn-tertiary-disabled-opacity: 1;
+  --btn-tertiary-padding-with-icons: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-small-ultrus};
+  --btn-tertiary-padding-small: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-small-ultrus};
+  --btn-tertiary-icon-padding: #{variables.$btn-padding-horizontal-small-ultrus};
+
+  /* alternative button */
+  --btn-alternative-background: #{palette.$ultrus-alternative};
+  --btn-alternative-background-hover: #{palette.$ultrus-alternative-hover};
+  --btn-alternative-background-active: #{palette.$ultrus-alternative-pressed};
+  --btn-alternative-background-focus: #{palette.$ultrus-alternative};
+  --btn-alternative-background-disabled: #{palette.$ultrus-disabled-gray};
+  --btn-alternative-drop-shadow: #{palette.$ultrus-btn-drop-shadow};
+  --btn-alternative-border-color: #{pxtorem(1)} solid #{palette.$brand-ul-white};
+  --btn-alternative-border-hover: none;
+  --btn-alternative-border-active: none;
+  --btn-alternative-border-focus: #{pxtorem(1)} solid
+    #{palette.$master-primary-primary-blue-focus};
+  --btn-alternative-border-disabled: none;
+  --btn-alternative-text-color: #{palette.$brand-ul-black};
+  --btn-alternative-text-color-hover: #{palette.$brand-ul-black};
+  --btn-alternative-text-color-active: #{palette.$brand-ul-black};
+  --btn-alternative-text-color-focus: #{palette.$brand-ul-black};
+  --btn-alternative-text-color-disabled: #{palette.$ultrus-disabled-text};
+  --btn-alternative-disabled-opacity: 1;
+  --btn-alternative-padding-with-icons: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-with-icons-ultrus};
+  --btn-alternative-padding-small: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-small-ultrus};
+  --btn-variables-icon-padding: #{variables.$btn-padding-horizontal-small-ultrus};
+
+  /* save button */
+  --btn-save-background: #{palette.$ultrus-positive};
+  --btn-save-background-hover: #{palette.$ultrus-positive-hover};
+  --btn-save-background-active: #{palette.$ultrus-positive-pressed};
+  --btn-save-background-focus: #{palette.$ultrus-positive};
+  --btn-save-background-disabled: #{palette.$ultrus-disabled-gray};
+  --btn-save-drop-shadow: #{palette.$ultrus-btn-drop-shadow};
+  --btn-save-border-color: none;
+  --btn-save-border-hover: none;
+  --btn-save-border-active: none;
+  --btn-save-border-focus: #{pxtorem(1)} solid
+    #{palette.$master-primary-primary-blue-focus};
+  --btn-save-border-disabled: none;
+  --btn-save-text-color: #{palette.$brand-ul-black};
+  --btn-save-text-color-hover: #{palette.$brand-ul-black};
+  --btn-save-text-color-active: #{palette.$brand-ul-black};
+  --btn-save-text-color-focus: #{palette.$brand-ul-black};
+  --btn-save-text-color-disabled: #{palette.$ultrus-disabled-text};
+  --btn-save-disabled-opacity: 1;
+  --btn-save-padding-with-icons: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-with-icons-ultrus};
+  --btn-save-padding-small: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-small-ultrus};
+  --btn-save-icon-padding: #{variables.$btn-padding-horizontal-small-ultrus};
+
+  /* delete button */
+  --btn-delete-background: #{palette.$ultrus-destructive};
+  --btn-delete-background-hover: #{palette.$ultrus-destructive-8};
+  --btn-delete-background-active: #{palette.$ultrus-destructive-12};
+  --btn-delete-background-focus: #{palette.$ultrus-destructive};
+  --btn-delete-background-disabled: #{palette.$ultrus-disabled-gray};
+  --btn-delete-drop-shadow: #{palette.$ultrus-btn-drop-shadow};
+  --btn-delete-border-color: none;
+  --btn-delete-border-hover: none;
+  --btn-delete-border-active: none;
+  --btn-delete-border-focus: #{pxtorem(1)} solid
+    #{palette.$master-primary-primary-blue-focus};
+  --btn-delete-border-disabled: none;
+  --btn-delete-text-color: #{palette.$brand-ul-black};
+  --btn-delete-text-color-hover: #{palette.$brand-ul-black};
+  --btn-delete-text-color-active: #{palette.$brand-ul-black};
+  --btn-delete-text-color-focus: #{palette.$brand-ul-black};
+  --btn-delete-text-color-disabled: #{palette.$ultrus-disabled-text};
+  --btn-delete-disabled-opacity: 1;
+  --btn-delete-padding-with-icons: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-with-icons-ultrus};
+  --btn-delete-padding-small: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-small-ultrus};
+  --btn-delete-icon-padding: #{variables.$btn-padding-horizontal-small-ultrus};
+
+  /* other button variables */
+  --btn-border-radius: #{variables.$border-radius-ultrus};
+  --font-weight: #{variables.$font-weight-ultrus};
+  --btn-padding-vertical: #{variables.$btn-padding-vertical-ultrus};
+  --btn-padding-horizontal: #{variables.$btn-padding-horizontal-ultrus};
+  --btn-padding-vertical-small: #{variables.$btn-padding-vertical-small-ultrus};
+  --btn-padding-horizontal-small: #{variables.$btn-padding-horizontal-small-ultrus};
+  --btn-padding-no-label: #{variables.$btn-padding-no-label-ultrus};
+  --btn-font-size-small: #{variables.$font-size-small-ultrus};
+  --btn-font-size-medium: #{variables.$font-size-medium-ultrus};
+  --btn-line-height-small: #{variables.$line-height-small-ultrus};
+  --btn-line-height-medium: #{variables.$line-height-medium-ultrus};
+  --btn-min-height: #{variables.$btn-min-height-ultrus};
+  --btn-min-height-small: #{variables.$btn-min-height-small-ultrus};
+  --btn-padding-small: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-ultrus};
+
+  /* group buttons */
+  --group-buttons-gap-primary: #{pxtorem(1)};
+  --group-buttons-gap-secondary: #{pxtorem(-1)};
+  --group-buttons-gap-alternative: #{pxtorem(1)};
+  --group-buttons-margin-left-primary: #{pxtorem(0)};
+  --group-buttons-margin-left-secondary: #{pxtorem(-1)};
+  --group-buttons-margin-left-alternative: #{pxtorem(-1)};
+
+  /* chip */
+  --chip-border-radius: #{pxtorem(4)};
+  --chip-padding: #{pxtorem(6)} #{pxtorem(12)};
+  --chip-icon-right-padding: #{pxtorem(12)};
+  --chip-icon-right-padding-small: #{pxtorem(12)};
+  --chip-avatar-left-padding: #{pxtorem(12)};
+  --chip-secondary-background-color: #{palette.$neutral-neutral-gray-90};
+  --chip-secondary-background-color-hover: #{palette.$neutral-neutral-gray-80};
+  --chip-secondary-background-color-active: #{palette.$neutral-neutral-gray-60};
+  --chip-secondary-background-color-focus: #{palette.$ultrus-steel-blue-light};
+  --chip-secondary-border-color: #{palette.$neutral-neutral-gray-50};
+  --chip-secondary-border-color-hover: #{palette.$neutral-neutral-gray-50};
+  --chip-secondary-border-color-active: #{palette.$neutral-neutral-gray-50};
+  --chip-secondary-border-color-focus: #{palette.$ultrus-sky-blue};
+  --chip-secondary-icon-color: #{palette.$neutral-neutral-gray-20};
+  --chip-success-background-color: #{palette.$brand-ul-white};
+  --chip-success-background-color-hover: #{palette.$neutral-neutral-gray-90};
+  --chip-success-background-color-active: #{palette.$neutral-neutral-gray-80};
+  --chip-success-background-color-focus: #{palette.$ultrus-moss-light};
+  --chip-success-border-color: #{palette.$ultrus-moss};
+  --chip-success-border-color-hover: #{palette.$ultrus-moss};
+  --chip-success-border-color-active: #{palette.$ultrus-moss};
+  --chip-success-border-color-focus: #{palette.$ultrus-moss};
+  --chip-success-icon-color: #{palette.$ultrus-moss};
+  --chip-warning-background-color: #{palette.$brand-ul-white};
+  --chip-warning-background-color-hover: #{palette.$neutral-neutral-gray-90};
+  --chip-warning-background-color-active: #{palette.$neutral-neutral-gray-80};
+  --chip-warning-background-color-focus: #{palette.$ultrus-orange-light};
+  --chip-warning-border-color: #{palette.$ultrus-orange};
+  --chip-warning-border-color-hover: #{palette.$ultrus-orange};
+  --chip-warning-border-color-active: #{palette.$ultrus-orange};
+  --chip-warning-border-color-focus: #{palette.$ultrus-orange};
+  --chip-warning-icon-color: #{palette.$ultrus-orange};
+  --chip-critical-background-color: #{palette.$brand-ul-white};
+  --chip-critical-background-color-hover: #{palette.$neutral-neutral-gray-90};
+  --chip-critical-background-color-active: #{palette.$neutral-neutral-gray-80};
+  --chip-critical-background-color-focus: #{palette.$master-danger-danger-red-light};
+  --chip-critical-border-color: #{palette.$brand-ul-red};
+  --chip-critical-border-color-hover: #{palette.$brand-ul-red};
+  --chip-critical-border-color-active: #{palette.$brand-ul-red};
+  --chip-critical-border-color-focus: #{palette.$brand-ul-red};
+  --chip-critical-icon-color: #{palette.$brand-ul-red};
+
+  /* header */
+  --apphead-font-family: 'Poppins', 'Arial', sans-serif;
+  --apphead-header-background: #{palette.$brand-ul-white};
+  --apphead-header-border-bottom: none;
+  --apphead-header-shadow: #{0 pxtorem(4) pxtorem(4) 0
+    palette.$ultrus-header-shadow};
+  --apphead-header-padding: 0 #{pxtorem(24)};
+  --apphead-header-padding-mobile: 0 #{pxtorem(8)};
+  --apphead-header-height: #{pxtorem(56)};
+  --apphead-logo: url('data:image/svg+xml;charset=utf-8;base64,PHN2ZyB3aWR0aD0iMTczIiBoZWlnaHQ9IjM1IiB2aWV3Qm94PSIwIDAgMTczIDM1IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPg0KPHBhdGggZD0iTTE2Ny40OTQgMC42MzUxODVWMS41MDY5NEgxNjYuMDJWNS41NjQzNUgxNjQuOTgzVjEuNTA2OTRIMTYzLjUwMlYwLjYzNTE4NUgxNjcuNDk4SDE2Ny40OTRaTTE3MS40MDMgMC42MzUxODVIMTcyLjg4NFY1LjU2NzU5SDE3MS45MjVWMi4yMzI4N0MxNzEuOTI1IDIuMTM1NjUgMTcxLjkyNSAyLjAwMjc4IDE3MS45MjggMS44Mjc3OFYxLjQyOTE3TDE3MC45OTQgNS41Njc1OUgxNjkuOTkzTDE2OS4wNjYgMS40MjkxN1YxLjgyNzc4QzE2OS4wNjYgMS45OTk1NCAxNjkuMDY5IDIuMTM1NjUgMTY5LjA2OSAyLjIzMjg3VjUuNTY3NTlIMTY4LjExVjAuNjM1MTg1SDE2OS42MTFMMTcwLjUwOCA0LjUxMTExTDE3MS40IDAuNjM1MTg1SDE3MS40MDNaTTAgMjIuMDM3VjAuNTczNjExSDYuNjcyNjlWMjIuMDM3QzYuNjcyNjkgMjYuMDk3NyA5LjMzMDA5IDI4LjkwMDkgMTMuMzk0IDI4LjkwMDlDMTcuNDU3OSAyOC45MDA5IDIwLjExMiAyNi4wOTc3IDIwLjExMiAyMi4wMzdWMC41NzM2MTFIMjYuNzg0N1YyMi4wMzdDMjYuNzg0NyAyOS44MjEzIDIxLjQ2NjcgMzQuOTkzNSAxMy4zOTQgMzQuOTkzNUM1LjMyMTMgMzQuOTkzNSAwIDI5LjgyMTMgMCAyMi4wMzdaTTMzLjExNzEgMC41NzM2MTFIMzkuNzg5OFYyOC40NjY3SDU1LjQwMzdWMzQuNDEzNEgzMy4xMTcxVjAuNTczNjExWk05MC4zNTgzIDYuMjMxOTRDOTMuNTUwNSA2LjIzMTk0IDk1LjYyNzggOC4xNjM0MyA5NS42Mjc4IDEwLjk2OTlDOTUuNjI3OCAxMy43NzY0IDkzLjU1MDUgMTUuNzU2NSA5MC4zMDk3IDE1Ljc1NjVIODQuNzk3Mkw3OC4xMjc4IDE1LjY5MTdWMzQuNDE2N0g4NC43OTcyVjIxLjM2NjJIODkuNjgxTDk2LjA2MiAzNC40MTY3SDEwMy4zMTJMOTYuMzAxOSAyMC4wNTY5Qzk5LjkyODIgMTguNjA4MyAxMDIuNDkyIDE1LjQ2NDggMTAyLjQ5MiAxMC45Njk5QzEwMi40OTIgNC45MjU5MyA5Ny44NTA5IDAuNTc2ODUyIDkwLjk4NyAwLjU3Njg1Mkg1MC43MjA4VjYuNTIzNjFINjAuODgwNlYzNC40MTY3SDY3LjYwMTlWNi4xOTk1NEw5MC4zNTgzIDYuMjM1MThWNi4yMzE5NFpNMTA3LjY5IDIyLjA0MDNWMC41NzY4NTJIMTE0LjM2M1YyMi4wNDAzQzExNC4zNjMgMjYuMTAwOSAxMTcuMDIgMjguOTA0MiAxMjEuMDg0IDI4LjkwNDJDMTI1LjE0OCAyOC45MDQyIDEyNy44MDIgMjYuMTAwOSAxMjcuODAyIDIyLjA0MDNWMC41NzY4NTJIMTM0LjQ3NVYyMi4wNDAzQzEzNC40NzUgMjkuODI0NSAxMjkuMTU2IDM0Ljk5NjggMTIxLjA4NCAzNC45OTY4QzExMy4wMTEgMzQuOTk2OCAxMDcuNjkzIDI5LjgyNDUgMTA3LjY5MyAyMi4wNDAzSDEwNy42OVpNMTM4Ljg5MiAyNC40MDkzSDE0Ni4wNDdDMTQ2LjQzMyAyNy40MDY5IDE0OC40MTYgMjkuMTQ3MiAxNTEuOTQ1IDI5LjE0NzJDMTU0LjI2NiAyOS4xNDcyIDE1Ni43ODEgMjcuOTM4NCAxNTYuNzgxIDI1LjMyOTZDMTU2Ljc4MSAyMy4wMDkzIDE1NS4yODMgMjEuNzUxOSAxNTEuNzU0IDIwLjY4ODlMMTQ3LjkzNyAxOS41Mjg3QzE0Mi41MjEgMTcuOTM0MyAxMzkuODE1IDE0LjU1MDkgMTM5LjgxNSA5Ljg2MTU3QzEzOS44MTUgMy45NjM0MyAxNDQuNjk5IDAgMTUwLjkzNCAwQzE1Ny43NSAwIDE2Mi44NzMgNC4zMDM3IDE2My4wMTkgOS43NjQzNUgxNTUuODYzQzE1NS41NzUgNy41ODk4MSAxNTMuNjQgNS44NDk1NCAxNTAuODg2IDUuODQ5NTRDMTQ4LjY2MyA1Ljg0OTU0IDE0Ni42NzkgNy4zNDY3NiAxNDYuNjc5IDkuNTczMTVDMTQ2LjY3OSAxMS42NTA1IDE0OC4yMjUgMTIuNzE2NyAxNTEuNTE0IDEzLjczMUwxNTQuOTQ2IDE0Ljc0NTRDMTYwLjk0MiAxNi41MzQzIDE2My42NDggMTkuOTY2MiAxNjMuNjQ4IDI1LjEzODRDMTYzLjY0OCAzMS4xODI0IDE1OC4zNzggMzUgMTUxLjkgMzVDMTQzLjk3MyAzNSAxMzkuMDg5IDMwLjY0NzcgMTM4Ljg5NSAyNC40MTI1TDEzOC44OTIgMjQuNDA5M1oiIGZpbGw9IiM1QjA0MjgiLz4NCjwvc3ZnPg==');
+  --apphead-logo-height: #{pxtorem(32)};
+  --apphead-logo-height-mobile: #{pxtorem(18)};
+  --apphead-logo-width-mobile: #{pxtorem(92.7)};
+  --apphead-logo-width: #{pxtorem(164.8)};
+  --apphead-appname-display: block;
+  --apphead-appname-color: #{palette.$neutral-neutral-gray-20};
+  --apphead-appname-font-weight: 500;
+  --apphead-appname-font-size: #{pxtorem(20)};
+  --apphead-button-color: #{palette.$neutral-neutral-gray-20};
+  --apphead-tab-nav-active-border: #{palette.$brand-ul-dark-red};
+  --apphead-button-active-state: #{palette.$neutral-neutral-gray-80};
+
+  /* lozenge */
+  --lozenge-secondary: #{palette.$neutral-neutral-gray-70};
+  --lozenge-secondary-border: #{pxtorem(1) solid
+    palette.$neutral-neutral-gray-50};
+  --lozenge-warning: #{palette.$ultrus-orange};
+  --lozenge-warning-light: #{palette.$ultrus-orange-light};
+  --lozenge-warning-light-border: #{pxtorem(1) solid #{palette.$ultrus-orange}};
+  --lozenge-danger: #{palette.$brand-ul-red};
+  --lozenge-danger-light: #{palette.$master-danger-danger-red-light};
+  --lozenge-danger-light-color: #{palette.$ultrus-secondary-hover};
+  --lozenge-danger-light-border: #{pxtorem(1) solid
+    #{palette.$ultrus-critical-ul-bright-red}};
+  --lozenge-success: #{palette.$ultrus-moss};
+  --lozenge-success-light: #{palette.$ultrus-moss-light};
+  --lozenge-success-light-color: #{palette.$ultrus-moss-dark};
+  --lozenge-success-light-border: #{pxtorem(1) solid
+    #{palette.$ultrus-moss-dark}};
+  --lozenge-info: #{palette.$ultrus-steel-blue};
+  --lozenge-info-light: #{palette.$ultrus-steel-blue-light};
+  --lozenge-info-light-color: #{palette.$ultrus-moss-dark};
+  --lozenge-info-light-border: #{pxtorem(1) solid #{palette.$ultrus-moss-dark}};
+  --lozenge-black: #{palette.$brand-ul-black};
+  --lozenge-white: #{palette.$brand-ul-white};
+  --lozenge-white-border: #{pxtorem(1) solid palette.$brand-ul-black};
+
+  /* switch */
+  --switch-active-color: #{palette.$ultrus-moss};
+  --switch-active-hover-color: #{palette.$ultrus-switch-hover-color};
+  --switch-focus-outline-color: #{palette.$ultrus-sky-blue};
+
+  /* card */
+  --card-border: #{pxtorem(1)} solid #{palette.$neutral-neutral-gray-50};
+  --card-border-radius: #{variables.$card-border-radius-ultrus};
+  --card-drop-shadow: #{palette.$ultrus-drop-shadow-card};
+
+  /* alerts */
+  --alerts-info-background-color: #{palette.$ultrus-steel-blue-light};
+  --alerts-info-highlight-color: #{palette.$ultrus-steel-blue};
+  --alerts-warning-background-color: #{palette.$ultrus-orange-light};
+  --alerts-warning-highlight-color: #{palette.$ultrus-orange};
+  --alerts-critical-background-color: #{palette.$master-danger-danger-red-light};
+  --alerts-critical-highlight-color: #{palette.$ultrus-critical-ul-bright-red};
+  --alerts-success-background-color: #{palette.$ultrus-moss-light};
+  --alerts-success-highlight-color: #{palette.$ultrus-moss};
+  --alerts-default-background-color: #{palette.$master-transparent-white};
+  --alerts-default-highlight-color: #{palette.$master-transparent-black};
+  --alerts-banner-default-background-color: #{palette.$neutral-neutral-gray-70};
+
+  /* radio button */
+  --radio-btn-border-checked: #{pxtorem(2)} solid #{palette.$ultrus-steel-blue};
+  --radio-btn-outline-focus: #{max(0, pxtorem(3))} solid
+    #{palette.$brand-ul-dark-red};
+
+  /* spinner */
+  --spinner-color: #{palette.$brand-ul-dark-red};
+
+  /* progress bar */
+  --progress-bar-background-colour: #{palette.$brand-ul-dark-red};
+
+  /* input */
+  --input-focus-color: #{palette.$ultrus-sky-blue};
+  --input-success-color: #{palette.$ultrus-moss};
+  --input-error-color: #{palette.$brand-ul-red};
+}

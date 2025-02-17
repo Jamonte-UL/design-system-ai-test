@@ -2,32 +2,30 @@
 @use '../../functions/px-to-rem' as *;
 
 :root,
-:host,
 .uls {
-    --lozenge-secondary: #{palette.$neutral-neutral-gray-70};
-    --lozenge-secondary-border: #{pxtorem(1) solid
-      palette.$neutral-neutral-gray-50};
-    --lozenge-warning: #{palette.$master-warning-warning-orange-light-1};
-    --lozenge-warning-light: #{palette.$master-warning-warning-orange-light-2};
-    --lozenge-warning-light-border: #{pxtorem(1) solid
-      #{palette.$master-warning-warning-orange}};
-    --lozenge-danger: #{palette.$master-danger-danger-red-disabled};
-    --lozenge-danger-light: #{palette.$ultrus-critical-ul-bright-red-light};
-    --lozenge-danger-light-color: #{palette.$master-danger-danger-red-hover};
-    --lozenge-danger-light-border: #{pxtorem(1) solid
-      #{palette.$master-danger-danger-red-disabled}};
-    --lozenge-success: #{palette.$master-success-success-green};
-    --lozenge-success-light: #{palette.$master-success-success-green-light-2};
-    --lozenge-success-light-color: #{palette.$master-success-success-green-hover};
-    --lozenge-success-light-border: #{pxtorem(1) solid
-      #{palette.$master-success-success-green-hover}};
-    --lozenge-info: #{palette.$master-info-info-teal};
-    --lozenge-info-light: #{palette.$master-info-info-teal-light};
-    --lozenge-info-light-color: #{palette.$master-success-success-green-hover};
-    --lozenge-info-light-border: #{pxtorem(1) solid
-      #{palette.$master-success-success-green-hover}};
-    --lozenge-black: #{palette.$brand-ul-black};
-    --lozenge-white: #{palette.$brand-ul-white};
-    --lozenge-white-border: #{pxtorem(1) solid palette.$brand-ul-black};
-  }
-  
+  --lozenge-secondary: #{palette.$neutral-neutral-gray-70};
+  --lozenge-secondary-border: #{pxtorem(1) solid
+    palette.$neutral-neutral-gray-50};
+  --lozenge-warning: #{palette.$master-warning-warning-orange-light-1};
+  --lozenge-warning-light: #{palette.$master-warning-warning-orange-light-2};
+  --lozenge-warning-light-border: #{pxtorem(1) solid
+    #{palette.$master-warning-warning-orange}};
+  --lozenge-danger: #{palette.$master-danger-danger-red-disabled};
+  --lozenge-danger-light: #{palette.$ultrus-critical-ul-bright-red-light};
+  --lozenge-danger-light-color: #{palette.$master-danger-danger-red-hover};
+  --lozenge-danger-light-border: #{pxtorem(1) solid
+    #{palette.$master-danger-danger-red-disabled}};
+  --lozenge-success: #{palette.$master-success-success-green};
+  --lozenge-success-light: #{palette.$master-success-success-green-light-2};
+  --lozenge-success-light-color: #{palette.$master-success-success-green-hover};
+  --lozenge-success-light-border: #{pxtorem(1) solid
+    #{palette.$master-success-success-green-hover}};
+  --lozenge-info: #{palette.$master-info-info-teal};
+  --lozenge-info-light: #{palette.$master-info-info-teal-light};
+  --lozenge-info-light-color: #{palette.$master-success-success-green-hover};
+  --lozenge-info-light-border: #{pxtorem(1) solid
+    #{palette.$master-success-success-green-hover}};
+  --lozenge-black: #{palette.$brand-ul-black};
+  --lozenge-white: #{palette.$brand-ul-white};
+  --lozenge-white-border: #{pxtorem(1) solid palette.$brand-ul-black};
+}
