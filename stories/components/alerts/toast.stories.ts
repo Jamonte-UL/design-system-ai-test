@@ -10,7 +10,7 @@ const meta = {
           <div class="ul-toast__text">UL LLC is a global safety certification company.</div>
           <div class="ul-banner__action-group">
             ${args.showAction ? '<div class="ul-toast__action">Action</div>' : ''}
-            ${args.showCloseIcon ? '<i class="ul-icon -small">close</i>' : ''}
+            ${args.showCloseIcon ? '<i class="ul-icon -small ul-toast__close">close</i>' : ''}
           </div>
       </div>`;
   },

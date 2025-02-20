@@ -30,7 +30,7 @@ $alert-colors: (
   align-items: center;
   box-shadow: pxtorem(0) pxtorem(0) pxtorem(8) pxtorem(0)
     palette.$toast-drop-shadow-color;
-  display: flex;  
+  display: flex;
   font-family: var(--app-font-family);
   font-size: pxtorem(14);
   font-weight: 400;
@@ -58,6 +58,7 @@ $alert-colors: (
 
   &__action {
     color: variables.$blue-1;
+    cursor: pointer;
     padding: 0 pxtorem(16);
     text-decoration: underline;
   }
@@ -67,8 +68,8 @@ $alert-colors: (
     display: flex;
   }
 
-  svg:nth-child(2),
-  i:nth-child(2) {
+  &__close {
     color: palette.$master-transparent-black;
+    cursor: pointer;
   }
 }
