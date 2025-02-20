@@ -4,7 +4,7 @@ const meta = {
   title: 'Components/EmptyState',
   tags: ['autodocs'],
   render: (args) => {
-    return `<div class="${args.theme} ul-empty-state">
+    return `<div class="${args.ultheme} ul-empty-state">
     <img src="/assets/cactus.svg"></img>
     <span class="ul-empty-state__heading">${args.heading}</span>
     <span class="ul-empty-state__description">${args.text}</span>
@@ -14,8 +14,16 @@ const meta = {
   argTypes: {
     ultheme: {
       name: 'Theme',
-      control: { type: 'select' },
+      control: { type: 'radio' },
       options: ['uls', 'ultrus']
+    },
+    heading: {
+      name: 'Heading',
+      type: 'string'
+    },
+    text: {
+      name: 'Text',
+      type: 'string'
     }
   }
 } satisfies Meta<any>;
@@ -25,7 +33,7 @@ type Story = StoryObj<any>;
 
 export const EmptyState: Story = {
   args: {
-    theme: 'uls',
+    ultheme: 'uls',
     heading: 'Headline here',
     text: 'explicatory message and advice for removing this empty state'
   }
@@ -34,7 +42,7 @@ export const EmptyState: Story = {
 export const UltrusEmptyState: Story = {
   tags: ['!autodocs'],
   args: {
-    theme: 'ultrus',
+    ultheme: 'ultrus',
     heading: 'Headline here',
     text: 'explicatory message and advice for removing this empty state'
   }

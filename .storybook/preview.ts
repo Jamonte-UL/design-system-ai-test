@@ -1,5 +1,6 @@
 import type { Preview } from '@storybook/html';
 import '../dist/index.css';
+import '../scss/assets/images/cactus.svg';
 
 const preview: Preview = {
   parameters: {

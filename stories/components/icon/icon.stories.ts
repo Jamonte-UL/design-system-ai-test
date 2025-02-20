@@ -42,7 +42,7 @@ const meta = {
     size: {
       name: 'Icon Size',
       control: { type: 'select' },
-      options: ['small', 'medium', 'large'],
+      options: ['extra-small', 'small', 'medium', 'large'],
       table: {
         type: { summary: 'select' },
         defaultValue: { summary: 'small' }
@@ -54,11 +54,11 @@ const meta = {
         type: 'radio',
         labels: {
           '': 'Default',
-          'success': 'Success',
-          'danger': 'Danger',
-          'warning': 'Warning',
-          'info': 'Info',
-          'inactive': 'Inactive'
+          success: 'Success',
+          danger: 'Danger',
+          warning: 'Warning',
+          info: 'Info',
+          inactive: 'Inactive'
         }
       },
       options: ['', 'success', 'danger', 'warning', 'info', 'inactive']
