@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.6.2](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.6.1...design-system-v3.6.2) (2025-02-20)
+
+
+### Bug Fixes
+
+* **card:** fix for missing image on storybook ([#106](https://github.com/Underwriters-Labs/design-system/issues/106)) ([42e9d35](https://github.com/Underwriters-Labs/design-system/commit/42e9d35ebe50d0fd68fa6f7e3981f82c5d24181f))
+* **toast:** missing cursor pointer on toast icon / action ([#107](https://github.com/Underwriters-Labs/design-system/issues/107)) ([fc1027c](https://github.com/Underwriters-Labs/design-system/commit/fc1027c3c815efa7db67b235c22c60c72e1c8304))
+
 ## [3.6.1](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.6.0...design-system-v3.6.1) (2025-02-17)
 
 
