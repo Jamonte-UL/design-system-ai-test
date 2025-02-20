@@ -73,7 +73,7 @@
     "stylelint-prettier": "^5.0.2",
     "stylelint-selector-bem-pattern": "^4.0.1",
     "typescript": "^5.7.3",
-    "vite": "^6.0.7"
+    "vite": "^6.0.9"
   },
   "config": {
     "commitizen": {
