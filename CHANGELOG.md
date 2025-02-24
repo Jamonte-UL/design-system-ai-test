@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.7.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.6.2...design-system-v3.7.0) (2025-02-24)
+
+
+### Features
+
+* **modal:** added modal component scss ([#110](https://github.com/Underwriters-Labs/design-system/issues/110)) ([ed22769](https://github.com/Underwriters-Labs/design-system/commit/ed227699c0700b1f9cb90145a0d2a8ae6b73b001))
+
 ## [3.6.2](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.6.1...design-system-v3.6.2) (2025-02-20)
 
 
