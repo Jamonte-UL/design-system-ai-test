@@ -39,7 +39,8 @@ module.exports = {
     { name: 'chips' },
     { name: 'tooltip' },
     { name: 'textarea' },
-    { name: 'toast' }
+    { name: 'toast' },
+    { name: 'modal' }
   ],
 
   appendBranchNameToCommitMessage: false,
