@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.7.1](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.7.0...design-system-v3.7.1) (2025-02-27)
+
+
+### Bug Fixes
+
+* **button:** fix for padding on ul-icon components ([#118](https://github.com/Underwriters-Labs/design-system/issues/118)) ([2008c0b](https://github.com/Underwriters-Labs/design-system/commit/2008c0b1a3b18fdce50ed58db97a938bdefd5cce))
+
 ## [3.7.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.6.2...design-system-v3.7.0) (2025-02-24)
 
 
