@@ -186,19 +186,19 @@ $button-colors: (
         padding: map.get($color, 'padding-small');
 
         // Add styles when there is no text and icons are visible
-        &:has(:is(svg, i):only-child) {
+        &:has(:is(svg, i, ul-icon):only-child) {
           max-width: pxtorem(32);
         }
       }
 
       // Add padding to the button when it has an icon on right
-      &:has(:nth-child(2):is(svg, i)) {
+      &:has(:nth-child(2):is(svg, i, ul-icon)) {
         padding-right: map.get($color, 'icon-padding');
       }
 
       // Add padding to the button when it has an icon on left
       &:has(:nth-child(2)) {
-        &:has(:first-child:is(svg, i)) {
+        &:has(:first-child:is(svg, i, ul-icon)) {
           padding-left: map.get($color, 'icon-padding');
         }
       }
@@ -210,7 +210,7 @@ $button-colors: (
       }
 
       // Add styles when there is no text and icons are visible
-      &:has(:is(svg, i):only-child) {
+      &:has(:is(svg, i, ul-icon):only-child) {
         max-width: pxtorem(40);
         padding: var(--btn-padding-vertical);
       }
