@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.7.2](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.7.1...design-system-v3.7.2) (2025-03-03)
+
+
+### Bug Fixes
+
+* **button:** fixed gap issue with shadowroot in WC ([#120](https://github.com/Underwriters-Labs/design-system/issues/120)) ([8feeb6e](https://github.com/Underwriters-Labs/design-system/commit/8feeb6e7d38a19e635d33466da3a01c7fc288ebf))
+
 ## [3.7.1](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.7.0...design-system-v3.7.1) (2025-02-27)
 
 
