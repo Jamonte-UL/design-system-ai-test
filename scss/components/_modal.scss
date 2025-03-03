@@ -16,6 +16,7 @@
 
   &__header {
     align-items: center;
+    background-color: palette.$brand-ul-white;
     border-bottom: pxtorem(1) solid palette.$neutral-neutral-gray-40;
     box-sizing: border-box;
     display: flex;
@@ -37,6 +38,7 @@
   }
 
   &__content {
+    background-color: palette.$brand-ul-white;
     border: pxtorem(1) solid palette.$neutral-neutral-gray-40;
     box-sizing: border-box;
     min-height: pxtorem(47);
