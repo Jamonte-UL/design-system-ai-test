@@ -3,8 +3,8 @@ import { InputProps } from './input';
 
 export const inputRenderer = (args: InputProps) => {
   let helperTextIcon = `${args.inputState !== EInputState.Pristine && !args.isDisabled ? (args.inputState === EInputState.Success ? `<i class="ul-icon -small ul-input__state-icon">check</i>` : `<i class="ul-icon -small ul-input__state-icon">close</i>`) : ''}`;
-  let helperTextClass = `${args.inputState !== EInputState.Pristine && !args.isDisabled ? (args.inputState === EInputState.Success ? 'ul-input__helper-text--success' : 'ul-input__helper-text--error') : ''}`;
-  let helperText = `${args.showHelperText || args.inputState !== EInputState.Pristine ? `<span class="ul-input__helper-text ${helperTextClass}">${helperTextIcon} Helper text goes here when needed</span>` : ''}`;
+  let helperTextClass = `${args.inputState !== EInputState.Pristine && !args.isDisabled ? (args.inputState === EInputState.Success ? 'ul-helper-field--success' : 'ul-helper-field--error') : ''}`;
+  let helperText = `${args.showHelperText || args.inputState !== EInputState.Pristine ? `<span class="ul-helper-field ${helperTextClass}">${helperTextIcon} Helper text goes here when needed</span>` : ''}`;
   let inputStateClass = `ul-input__wrapper--${args.inputState}`;
   let isDisabled = args.isDisabled ? 'disabled' : '';
 
@@ -30,10 +30,9 @@ export const inputRenderer = (args: InputProps) => {
 
   return `
       <div class="${args.ultheme} ul-input -${args.inputSize} ${isDisabled ? '-disabled' : ''}" style="width: ${args.parentWidth ?? 343}px; margin-bottom: 32px;" >
-        <label class="ul-input__label" for="first-name">${args.labelText}</label>
+        <label class="ul-label" for="first-name">${args.labelText}</label>
         <div class="ul-input__wrapper ${inputStateClass}">
           <input class="ul-input__input" type="text" name="group" ${args.isFocusState ? 'id="first-name"' : ''} placeholder="${args.placeholderText}" ${isDisabled}>
-          ${args.showSpinner ? `<div class="${args.ultheme} ul-spinner ${args.inputSize === 'large' ? '-medium' : '-small'} ul-input__spinner"></div>` : ''}
           ${button}
         </div>
         ${helperText}

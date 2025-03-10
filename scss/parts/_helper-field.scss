@@ -1,0 +1,16 @@
+@use '../functions/px-to-rem' as *;
+
+.ul-helper-field {
+  align-items: center;
+  display: flex;
+  font-size: pxtorem(12);
+  margin-top: pxtorem(8);
+
+  &--error {
+    color: var(--input-error-color);
+  }
+
+  &--success {
+    color: var(--input-success-color);
+  }
+}

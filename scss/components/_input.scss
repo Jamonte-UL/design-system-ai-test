@@ -96,7 +96,11 @@ $input-sizes: (
   .-disabled > &__label,
   &:disabled > &__label,
   .-disabled > &__helper-text,
-  &:disabled > &__helper-text {
+  &:disabled > &__helper-text,
+  &.-disabled .ul-label,
+  &:disabled .ul-label,
+  &.-disabled .ul-helper-field,
+  &:disabled .ul-helper-field {
     color: palette.$disabled-text-grey !important;
   }
 
@@ -117,10 +121,6 @@ $input-sizes: (
 
   &__state-icon {
     margin-right: pxtorem(4);
-  }
-
-  &__spinner {
-    margin-right: pxtorem(8);
   }
 
   &__button {

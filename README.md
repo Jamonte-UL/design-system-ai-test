@@ -14,7 +14,8 @@ If you wish to contribute to the design system, see the
 [Design System](https://designsystem.ul.com/) site contributions section. If you're implementing
 a designed component then see the [CONTRIBUTING](CONTRIBUTING.md) document.
 
-----
+---
+
 ## Installation
 
 Before installing, ensure you have a Personal Access Token from GitHub with
@@ -34,6 +35,7 @@ one:
 Next, you'll need to configure your package manager (`NPM`, `Yarn1` or `Yarn2`). Either create or add the following to the appropriate config file for the package manager you're using, and replace `YOUR_TOKEN` with the token from step 6 above.
 
 for NPM `.npmrc`
+
 ```conf
 registry=https://registry.npmjs.org
 //npm.pkg.github.com/:_authToken=YOUR_TOKEN
@@ -42,6 +44,7 @@ always-auth = true
 ```
 
 for Yarn1 `.npmrc`
+
 ```conf
 registry=https://registry.yarnpkg.com/
 //npm.pkg.github.com/:_authToken=YOUR_TOKEN
@@ -50,6 +53,7 @@ always-auth = true
 ```
 
 for Yarn2 `.yarnrc.yml`
+
 ```yml
 npmScopes:
   underwriters-labs:
@@ -65,10 +69,13 @@ npm install @underwriters-labs/design-system
 ```
 
 or `yarn`
+
 ```bash
 yarn add @underwriters-labs/design-system
 ```
-----
+
+---
+
 ## Usage
 
 To use the design system directly into your Node application, add it to your
@@ -76,24 +83,6 @@ SCSS entry file:
 
 ```scss
 @import '@underwriters-labs/design-system';
-```
-
-### Global scope pollution
-
-By default, element-level rules are not defined, to reduce the risk of causing
-visual regression on your own product. You can opt in to enabling these rules by
-flipping the switch variable off before importing the SCSS file:
-
-```scss
-$noglobal: false;
-
-@import '@underwriters-labs/design-system';
-```
-
-If you're using Dart Sass, use the `@use` rule:
-
-```scss
-@use '@underwriters-labs/design-system' as ul with ($noglobal: false);
 ```
 
 ### Prefixing
@@ -110,7 +99,9 @@ $prefix: 'my-prefix-';
 If you're using Dart Sass, use the `@use` rule:
 
 ```scss
-@use '@underwriters-labs/design-system' as ul with ($prefix: 'my-prefix-');
+@use '@underwriters-labs/design-system' as ul with (
+  $prefix: 'my-prefix-'
+);
 ```
 
 ### Customization
@@ -124,13 +115,13 @@ Here's an example for changing the primary colors:
 
 ```scss
 @use '@underwriters-labs/design-system' as ul with (
-  $primary: #27D9D3,
-  $primary-hover: lighten(#27D9D3, 10%)
-  $primary-pressed: darken(#27D9D3, 10%)
+  $primary: #27d9d3,
+  $primary-hover: lighten(#27d9d3, 10%) $primary-pressed: darken(#27d9d3, 10%)
 );
 ```
 
-----
+---
+
 ## Testing `design-system` locally
 
 This documentation is written from the perspective of an Angular application but can be adapted to suit your environment.
@@ -151,7 +142,7 @@ In your SCSS entry file (e.g. `styles.scss`) replace the package reference with 
 // @import '~@underwriters-labs/design-system';
 @import '../../../design-system/index.css';
 
-// or if you want to import specific file 
+// or if you want to import specific file
 @import '../../../design-system/components/label.css';
 ```
 

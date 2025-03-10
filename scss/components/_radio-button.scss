@@ -10,6 +10,12 @@
   font-weight: 400;
   gap: pxtorem(8);
 
+  &:has(:disabled) {
+    cursor: not-allowed;
+    opacity: 0.5;
+    pointer-events: none;
+  }
+
   input[type='radio'] {
     appearance: none;
     background-color: palette.$brand-ul-white;
@@ -20,13 +26,6 @@
     margin: 0;
     place-content: center;
     width: pxtorem(20);
-
-    &:disabled,
-    &:disabled + label {
-      cursor: not-allowed;
-      opacity: 0.5;
-      pointer-events: none;
-    }
 
     &:checked {
       background-color: palette.$master-primary-primary-blue;
@@ -46,11 +45,5 @@
       outline: max(0, pxtorem(3)) solid palette.$neutral-neutral-gray-50;
       outline-offset: max(0, 0);
     }
-  }
-
-  &[disabled] {
-    cursor: not-allowed;
-    opacity: 0.5;
-    pointer-events: none;
   }
 }

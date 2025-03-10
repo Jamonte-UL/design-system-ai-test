@@ -6,9 +6,17 @@ const meta = {
   tags: ['autodocs'],
   render: (args) => {
     return `<form action="">
-  <div class="${args.ultheme} ul-radio-btn">
-    <input type="radio" name="group" id="${args.label.toLocaleLowerCase()}" value="${args.label.toLocaleLowerCase()}"  ${args.isSelected ? 'checked' : ''}  ${args.isDisabled ? 'disabled' : ''}>
-    <label for="${args.label.toLocaleLowerCase()}">${args.label}</label>
+  <div class="${args.ultheme}" style="display: flex; flex-direction: column; gap: 8px;">
+    <!-- label instead of wrapping div -->
+    <label class="ul-radio-btn">
+      <input type="radio" name="group" value="${args.label.toLocaleLowerCase()}"  ${args.isSelected ? 'checked' : ''}  ${args.isDisabled ? 'disabled' : ''}>
+      ${args.label} 
+    </label>
+    <!-- sibling elements with wrapping div -->
+    <div class="ul-radio-btn">
+      <input type="radio" name="group" id="${args.label.toLocaleLowerCase() + '2'}" value="${args.label.toLocaleLowerCase()}"  ${args.isSelected ? 'checked' : ''}  ${args.isDisabled ? 'disabled' : ''}>
+      <label for="${args.label.toLocaleLowerCase() + '2'}">${args.label} 2</label>
+    </div>
   </div>
 </form>`;
   },
