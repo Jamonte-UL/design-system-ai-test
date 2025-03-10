@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.7.3](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.7.2...design-system-v3.7.3) (2025-03-10)
+
+
+### Bug Fixes
+
+* **input:** split out input component ([#123](https://github.com/Underwriters-Labs/design-system/issues/123)) ([4b621f2](https://github.com/Underwriters-Labs/design-system/commit/4b621f2a9dec30f6d9135110c76d09fd4ab1537a))
+
 ## [3.7.2](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.7.1...design-system-v3.7.2) (2025-03-03)
 
 
