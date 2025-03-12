@@ -53,10 +53,6 @@ $header-gap-12: pxtorem(12);
     border-left: pxtorem(1) solid palette.$neutral-neutral-gray-50;
     height: auto;
     min-height: pxtorem(24);
-
-    @media (max-width: map.get(variables.$breakpoints, 'md')) {
-      display: none;
-    }
   }
 
   &__center {
@@ -102,10 +98,6 @@ $header-gap-12: pxtorem(12);
 
     a {
       color: inherit;
-    }
-
-    @media (max-width: map.get(variables.$breakpoints, 'md')) {
-      display: none;
     }
   }
 

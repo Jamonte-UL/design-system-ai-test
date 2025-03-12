@@ -65,9 +65,9 @@ $chips: (
   font-style: normal;
   font-weight: 400;
   gap: pxtorem(8);
+  justify-content: center;
   line-height: pxtorem(32);
   min-height: pxtorem(32);
-  min-width: pxtorem(90);
   padding: var(--chip-padding);
 
   svg:first-child,
