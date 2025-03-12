@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.7.4](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.7.3...design-system-v3.7.4) (2025-03-12)
+
+
+### Bug Fixes
+
+* **header:** app header & chip issues ([#125](https://github.com/Underwriters-Labs/design-system/issues/125)) ([b79103d](https://github.com/Underwriters-Labs/design-system/commit/b79103d21d3dbabba23d1f9002eb05f0f02adbcf))
+
 ## [3.7.3](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.7.2...design-system-v3.7.3) (2025-03-10)
 
 
