@@ -2,7 +2,7 @@ import { EInputState } from '../../common/enums';
 import { InputProps } from './input';
 
 export const inputRenderer = (args: InputProps) => {
-  let helperTextIcon = `${args.inputState !== EInputState.Pristine && !args.isDisabled ? (args.inputState === EInputState.Success ? `<i class="ul-icon -small ul-input__state-icon">check</i>` : `<i class="ul-icon -small ul-input__state-icon">close</i>`) : ''}`;
+  let helperTextIcon = `${args.inputState !== EInputState.Pristine && !args.isDisabled ? (args.inputState === EInputState.Success ? `<i class="ul-icon -small">check</i>` : `<i class="ul-icon -small">close</i>`) : ''}`;
   let helperTextClass = `${args.inputState !== EInputState.Pristine && !args.isDisabled ? (args.inputState === EInputState.Success ? 'ul-helper-field--success' : 'ul-helper-field--error') : ''}`;
   let helperText = `${args.showHelperText || args.inputState !== EInputState.Pristine ? `<span class="ul-helper-field ${helperTextClass}">${helperTextIcon} Helper text goes here when needed</span>` : ''}`;
   let inputStateClass = `ul-input__wrapper--${args.inputState}`;
@@ -12,7 +12,7 @@ export const inputRenderer = (args: InputProps) => {
     args.inputSize === 'large' ? 'ul-icon -medium' : 'ul-icon -small';
 
   let button = args.showButton
-    ? ` <button type="button" ${args.isDisabled ? 'disabled' : ''} class="ul-button ul-input__button -${args.buttonType}${args.inputSize === 'small' ? ' -small' : ''} ul-input__${args.ultheme}-button">
+    ? ` <button type="button" ${args.isDisabled ? 'disabled' : ''} class="ul-button ul-input__button -${args.buttonType}${args.inputSize === 'small' ? ' -small' : ''} ul-button__input-btn">
         ${args.leftIcon ? `<i class="ul-button__icon-left ` + `${iconSize}` + `">${args.leftIcons ? args.leftIcons : ''}</i>` : ``}
         ${args.isButtonLabelVisible ? (args.leftIcon || args.rightIcon ? `<span>${args.buttonLabel}</span>` : `${args.buttonLabel}`) : ''}
         ${args.rightIcon ? `<i class="ul-button__icon-right ` + `${iconSize}` + `">${args.rightIcons ? args.rightIcons : ''}</i>` : ``}

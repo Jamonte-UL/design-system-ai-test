@@ -119,31 +119,8 @@ $input-sizes: (
     }
   }
 
-  &__state-icon {
-    margin-right: pxtorem(4);
-  }
-
   &__button {
     outline: 0 !important;
-  }
-
-  &__uls-button {
-    border-left: pxtorem(1) solid palette.$brand-ul-black;
-  }
-
-  &__uls-button.-primary {
-    border-left: none;
-  }
-
-  &__ultrus-button {
-    border-bottom-right-radius: 0;
-    border-top-right-radius: 0;
-    font-size: pxtorem(18);
-    padding-right: pxtorem(8) !important;
-  }
-
-  &__ultrus-button.-secondary {
-    border-left: var(--btn-secondary-border-color);
   }
 
   &__reset-button {

@@ -1,10 +1,12 @@
 @use '../functions/px-to-rem' as *;
+@use '../variables/palette';
 
 .ul-helper-field {
   align-items: center;
   display: flex;
   font-family: 'Open Sans', sans-serif;
   font-size: pxtorem(12);
+  gap: pxtorem(4);
   margin-top: pxtorem(8);
 
   &--radio {
@@ -17,5 +19,9 @@
 
   &--success {
     color: var(--input-success-color);
+  }
+
+  &--disabled {
+    color: palette.$disabled-text-grey !important;
   }
 }

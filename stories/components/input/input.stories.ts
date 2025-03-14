@@ -31,7 +31,7 @@ const meta = {
   argTypes: {
     ultheme: {
       name: 'Theme',
-      control: { type: 'select' },
+      control: { type: 'radio' },
       options: ['uls', 'ultrus']
     },
     labelText: {

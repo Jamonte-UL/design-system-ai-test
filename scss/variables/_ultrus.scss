@@ -56,4 +56,11 @@
   --input-focus-color: #{palette.$ultrus-sky-blue};
   --input-success-color: #{palette.$ultrus-moss};
   --input-error-color: #{palette.$brand-ul-red};
+
+  /* input button */
+  --input-btn-border-left: #{pxtorem(1)} solid #{palette.$brand-ul-black};
+  --input-btn-padding-right: #{pxtorem(8)};
+  --input-btn-primary-border: none;
+  --input-btn-secondary-border: #{pxtorem(1)} solid
+    #{palette.$ultrus-secondary-hover};
 }

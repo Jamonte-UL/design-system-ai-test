@@ -114,4 +114,10 @@
   --input-focus-color: #{palette.$master-primary-primary-blue-focus};
   --input-success-color: #{palette.$master-success-success-green};
   --input-error-color: #{palette.$master-danger-danger-red};
+
+  /* input button */
+  --input-btn-border-left: #{pxtorem(1)} solid #{palette.$brand-ul-black};
+  --input-btn-padding-right: #{variables.$btn-padding-horizontal};
+  --input-btn-primary-border: none;
+  --input-btn-secondary-border: #{pxtorem(1)} solid #{palette.$brand-ul-black};
 }

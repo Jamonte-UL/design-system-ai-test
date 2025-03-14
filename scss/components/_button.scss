@@ -1,5 +1,6 @@
 @use 'sass:map';
 @use '../functions/px-to-rem' as *;
+@use '../variables/palette';
 @use '../variables/variables';
 
 // Map containing button styles for different button types
@@ -234,6 +235,22 @@ $button-colors: (
         color: map.get($color, 'color-active');
         outline: map.get($color, 'border-active');
       }
+    }
+  }
+
+  &__input-btn {
+    border-bottom-right-radius: 0;
+    border-left: var(--input-btn-border-left);
+    border-top-right-radius: 0;
+    font-size: pxtorem(18);
+    padding-right: var(--input-btn-padding-right) !important;
+
+    &.-primary {
+      border-left: var(--input-btn-primary-border);
+    }
+
+    &.-secondary {
+      border-left: var(--input-btn-secondary-border);
     }
   }
 }
