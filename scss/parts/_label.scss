@@ -1,6 +1,7 @@
 @use '../functions/px-to-rem' as *;
 
 .ul-label {
+  display: flex;
   font-family: 'Open Sans', sans-serif;
   font-size: pxtorem(16);
   font-weight: 400;

@@ -5,8 +5,15 @@ const meta = {
   title: 'Components/Buttons/RadioButton',
   tags: ['autodocs'],
   render: (args) => {
-    return `<form action="">
-  <div class="${args.ultheme}" style="display: flex; flex-direction: column; gap: 8px;">
+    const helperField = args.showHelperField
+      ? '<div class="ul-helper-field ul-helper-field--radio">Helper text goes here when needed</div>'
+      : '';
+    return `<form action="" class="${args.ultheme}">
+  <div class="ul-radio-btn-group ${args.isDisabled ? '-disabled' : ''}">
+    <span>
+      <div class="ul-radio-btn-group__title">${args.groupLabel}</div>
+      ${helperField}
+    </span>
     <!-- label instead of wrapping div -->
     <label class="ul-radio-btn">
       <input type="radio" name="group" value="${args.label.toLocaleLowerCase()}"  ${args.isSelected ? 'checked' : ''}  ${args.isDisabled ? 'disabled' : ''}>
@@ -26,12 +33,20 @@ const meta = {
       control: { type: 'select' },
       options: ['uls', 'ultrus']
     },
+    groupLabel: {
+      name: 'Group Label',
+      control: 'text'
+    },
     label: {
       name: 'Label',
       control: 'text'
     },
     isDisabled: {
       name: 'Disabled',
+      control: 'boolean'
+    },
+    showHelperField: {
+      name: 'Show Helper Field',
       control: 'boolean'
     },
     isSelected: {
@@ -48,8 +63,10 @@ export const Default: Story = {
   args: {
     ultheme: 'uls',
     label: 'Label',
+    groupLabel: 'Select One:',
     isDisabled: false,
-    isSelected: false
+    isSelected: false,
+    showHelperField: true
   }
 };
 
@@ -58,6 +75,7 @@ export const Hover: Story = {
   args: {
     ultheme: 'uls',
     label: 'Label',
+    groupLabel: 'Select One:',
     isDisabled: false,
     isSelected: false
   },
@@ -73,6 +91,7 @@ export const Focus: Story = {
   args: {
     ultheme: 'uls',
     label: 'Label',
+    groupLabel: 'Select One:',
     isDisabled: false,
     isSelected: false
   },
@@ -88,6 +107,7 @@ export const Disabled: Story = {
   args: {
     ultheme: 'uls',
     label: 'Label',
+    groupLabel: 'Select One:',
     isDisabled: true,
     isSelected: false
   }
@@ -98,6 +118,7 @@ export const DisabledSelected: Story = {
   args: {
     ultheme: 'uls',
     label: 'Label',
+    groupLabel: 'Select One:',
     isDisabled: true,
     isSelected: true
   }

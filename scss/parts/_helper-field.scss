@@ -3,8 +3,13 @@
 .ul-helper-field {
   align-items: center;
   display: flex;
+  font-family: 'Open Sans', sans-serif;
   font-size: pxtorem(12);
   margin-top: pxtorem(8);
+
+  &--radio {
+    margin-top: 0;
+  }
 
   &--error {
     color: var(--input-error-color);

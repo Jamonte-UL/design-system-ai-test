@@ -2,6 +2,29 @@
 @use '../variables/palette';
 @use '../functions/px-to-rem' as *;
 
+.#{variables.$prefix}radio-btn-group {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 400;
+  gap: pxtorem(8);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  &.-disabled > &__title,
+  &.-disabled &__title,
+  &.-disabled .ul-helper-field,
+  &:disabled .ul-helper-field {
+    color: palette.$disabled-text-grey !important;
+  }
+
+  &__title {
+    font-size: pxtorem(20);
+    vertical-align: middle;
+  }
+}
+
 .#{variables.$prefix}radio-btn {
   align-items: center;
   display: flex;
