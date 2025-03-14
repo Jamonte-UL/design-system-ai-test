@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.7.5](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.7.4...design-system-v3.7.5) (2025-03-14)
+
+
+### Bug Fixes
+
+* **radio-button:** added radio button group and form field fixes ([#128](https://github.com/Underwriters-Labs/design-system/issues/128)) ([5e75fd0](https://github.com/Underwriters-Labs/design-system/commit/5e75fd0938bf361f501a53e701301ccd01924d9c))
+
 ## [3.7.4](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.7.3...design-system-v3.7.4) (2025-03-12)
 
 
