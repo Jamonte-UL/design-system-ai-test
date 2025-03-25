@@ -14,13 +14,17 @@ export interface RadioButtonProps {
   /**
    * Is the button disabled?
    */
-  isDisabled: boolean;
+  isGroupDisabled: boolean;
   /**
-   * Should the helper field be visible?
+   * Helper text, or empty if none
    */
-  showHelperField?: boolean;
+  showHelperField: boolean;
   /**
    * Is the button selected?
    */
-  isSelected: boolean;
+  isSelected: string;
+  /**
+   * Is the button disabled?
+   */
+  isDisabled: string[];
 }

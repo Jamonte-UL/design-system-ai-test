@@ -1,88 +1,112 @@
 import { Meta, StoryObj } from '@storybook/html';
 import { RadioButtonProps } from './radio-button';
 
+const groupLabel = 'Radio button group label';
+const optionLabel = 'Option';
+const helperText = 'Helper text goes here when needed';
+
 const meta = {
-  title: 'Components/Buttons/RadioButton',
+  title: 'Components/Radio Button',
   tags: ['autodocs'],
   render: (args) => {
     const helperField = args.showHelperField
-      ? '<div class="ul-helper-field ul-helper-field--radio">Helper text goes here when needed</div>'
+      ? `\n    <div class="ul-helper-field">${helperText}</div>`
       : '';
+
+    const groupDisabled = args.isGroupDisabled ? ' disabled' : '';
+    const checked = (index) =>
+      args.isSelected === index.toString() ? ' checked' : '';
+    const disabled = (index) =>
+      args.isDisabled.includes('Option ' + index.toString()) ? ' disabled' : '';
+    
     return `<form action="" class="${args.ultheme}">
-  <div class="ul-radio-btn-group ${args.isDisabled ? '-disabled' : ''}">
-    <span>
-      <div class="ul-radio-btn-group__title">${args.groupLabel}</div>
-      ${helperField}
-    </span>
+  <fieldset class="ul-radio-btn-group"${args.isGroupDisabled ? ' disabled' : ''}>
+    <legend>${groupLabel}</legend>${helperField}
+
     <!-- label instead of wrapping div -->
     <label class="ul-radio-btn">
-      <input type="radio" name="group" value="${args.label.toLocaleLowerCase()}"  ${args.isSelected ? 'checked' : ''}  ${args.isDisabled ? 'disabled' : ''}>
-      ${args.label} 
+      <input type="radio" name="group" value="option1"${checked(1)}${disabled(1)}>
+      ${optionLabel} 1
     </label>
+
+    <label class="ul-radio-btn">
+      <input type="radio" name="group" value="option2"${checked(2)}${disabled(2)}>
+      ${optionLabel} 2
+    </label>
+
     <!-- sibling elements with wrapping div -->
     <div class="ul-radio-btn">
-      <input type="radio" name="group" id="${args.label.toLocaleLowerCase() + '2'}" value="${args.label.toLocaleLowerCase()}"  ${args.isSelected ? 'checked' : ''}  ${args.isDisabled ? 'disabled' : ''}>
-      <label for="${args.label.toLocaleLowerCase() + '2'}">${args.label} 2</label>
+      <input type="radio" name="group" id="option3" value="option3"${checked(3)}${disabled(3)}>
+      <label for="option3">${optionLabel} 3</label>
     </div>
-  </div>
+  </fieldset>
 </form>`;
   },
   argTypes: {
     ultheme: {
       name: 'Theme',
-      control: { type: 'select' },
+      control: {
+        type: 'inline-radio',
+        labels: {
+          '': '',
+          uls: 'UL Solutions',
+          ultrus: 'Ultrus'
+        }
+      },
       options: ['uls', 'ultrus']
     },
-    groupLabel: {
-      name: 'Group Label',
-      control: 'text'
-    },
-    label: {
-      name: 'Label',
-      control: 'text'
-    },
-    isDisabled: {
-      name: 'Disabled',
+    showHelperField: {
+      name: 'Show helper field',
       control: 'boolean'
     },
-    showHelperField: {
-      name: 'Show Helper Field',
+    isGroupDisabled: {
+      name: 'Group disabled',
       control: 'boolean'
     },
     isSelected: {
       name: 'Selected',
-      control: 'boolean'
+      control: {
+        type: 'radio',
+        labels: {
+          '1': optionLabel + ' 1',
+          '2': optionLabel + ' 2',
+          '3': optionLabel + ' 3'
+        }
+      },
+      options: ['1', '2', '3']
+    },
+    isDisabled: {
+      name: 'Disabled',
+      control: {
+        type: 'check',
+        labels: {
+          '1': 'Option 1',
+          '2': 'Option 2',
+          '3': 'Option 3'
+        }
+      },
+      options: ['Option 1', 'Option 2', 'Option 3']
     }
+  },
+  args: {
+    ultheme: 'uls',
+    showHelperField: true,
+    isGroupDisabled: false,
+    isSelected: '',
+    isDisabled: []
   }
 } satisfies Meta<RadioButtonProps>;
 
 export default meta;
 type Story = StoryObj<RadioButtonProps>;
 
-export const Default: Story = {
-  args: {
-    ultheme: 'uls',
-    label: 'Label',
-    groupLabel: 'Select One:',
-    isDisabled: false,
-    isSelected: false,
-    showHelperField: true
-  }
-};
+export const Default: Story = {};
 
 export const Hover: Story = {
   tags: ['!autodocs'],
-  args: {
-    ultheme: 'uls',
-    label: 'Label',
-    groupLabel: 'Select One:',
-    isDisabled: false,
-    isSelected: false
-  },
   parameters: {
-    pseudo: {
-      hover: true
-    }
+    pseudo: { hover: true },
+    controls: { exclude: ['Group disabled', 'Disabled'] }
   }
 };
 
@@ -90,36 +114,35 @@ export const Focus: Story = {
   tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
-    label: 'Label',
-    groupLabel: 'Select One:',
-    isDisabled: false,
-    isSelected: false
+    isGroupDisabled: false,
   },
   parameters: {
-    pseudo: {
-      focus: true
-    }
+    pseudo: { focus: true },
+    controls: { exclude: ['Group disabled', 'Disabled'] }
   }
 };
 
-export const Disabled: Story = {
+export const GroupDisabled: Story = {
   tags: ['!autodocs'],
   args: {
-    ultheme: 'uls',
-    label: 'Label',
-    groupLabel: 'Select One:',
-    isDisabled: true,
-    isSelected: false
+    isGroupDisabled: true,
+    isSelected: '1',
+    isDisabled: []
+  },
+  parameters: {
+    controls: { exclude: ['Group disabled', 'Disabled'] }
   }
 };
 
-export const DisabledSelected: Story = {
+export const OptionDisabled: Story = {
   tags: ['!autodocs'],
   args: {
     ultheme: 'uls',
-    label: 'Label',
-    groupLabel: 'Select One:',
-    isDisabled: true,
-    isSelected: true
+    isGroupDisabled: false,
+    isSelected: '1',
+    isDisabled: ['Option 3']
+  },
+  parameters: {
+    controls: { exclude: ['Group disabled', 'Disabled'] }
   }
 };
