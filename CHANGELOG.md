@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.8.1](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.8.0...design-system-v3.8.1) (2025-03-25)
+
+
+### Bug Fixes
+
+* :bug: Group label now fades when disabled ([#136](https://github.com/Underwriters-Labs/design-system/issues/136)) ([3414621](https://github.com/Underwriters-Labs/design-system/commit/3414621ca28365b63572b82c00f68a4d818ce658))
+
 ## [3.8.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.7.5...design-system-v3.8.0) (2025-03-14)
 
 
