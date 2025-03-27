@@ -252,5 +252,9 @@ $button-colors: (
     &.-secondary {
       border-left: var(--input-btn-secondary-border);
     }
+
+    &.-alternative {
+      border-left: var(--input-btn-alternative-border);
+    }
   }
 }

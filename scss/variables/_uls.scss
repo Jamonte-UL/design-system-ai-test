@@ -120,4 +120,5 @@
   --input-btn-padding-right: #{variables.$btn-padding-horizontal};
   --input-btn-primary-border: none;
   --input-btn-secondary-border: #{pxtorem(1)} solid #{palette.$brand-ul-black};
+  --input-btn-alternative-border: #{pxtorem(1)} solid #{palette.$brand-ul-black};
 }
