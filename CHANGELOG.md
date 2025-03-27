@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.8.2](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.8.1...design-system-v3.8.2) (2025-03-27)
+
+
+### Bug Fixes
+
+* **input:** removed border from alternative input btn ultrus ([#141](https://github.com/Underwriters-Labs/design-system/issues/141)) ([d72a433](https://github.com/Underwriters-Labs/design-system/commit/d72a43365dbab8936ace962aef7da8d36f4f6236))
+
 ## [3.8.1](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.8.0...design-system-v3.8.1) (2025-03-25)
 
 
