@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.8.3](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.8.2...design-system-v3.8.3) (2025-03-28)
+
+
+### Bug Fixes
+
+* :bug: Support for WC radio button group ([#144](https://github.com/Underwriters-Labs/design-system/issues/144)) ([d96573f](https://github.com/Underwriters-Labs/design-system/commit/d96573fac84ab5d8a158feef1a26eb05363894b9))
+
 ## [3.8.2](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.8.1...design-system-v3.8.2) (2025-03-27)
 
 
