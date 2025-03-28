@@ -25,11 +25,6 @@ fieldset.#{variables.$prefix}radio-btn-group,
     margin: 0;
   }
 
-  /** Group title **/
-  &:is(:disabled, .-disabled) :is(legend, .#{variables.$prefix}radio-btn-group__title) {
-    opacity: 0.5;
-  }
-
   /** Helper text **/
   &:is(&:disabled, .-disabled) .#{variables.$prefix}helper-field {
     margin-top: 0;
@@ -57,6 +52,17 @@ fieldset.#{variables.$prefix}radio-btn-group,
     cursor: not-allowed;
   }
 }
+
+/**
+ * Radio button group label for ShadowDOM
+*/
+:host(:disabled) ::slotted(legend),
+:host(:disabled) ::slotted(ul-helper-text),
+.#{variables.$prefix}radio-btn-group:disabled :is(.#{variables.$prefix}radio-btn-group__title, legend) {
+  opacity: 0.5;
+}
+
+/** End of ShadowDOM specific code */
 
 .#{variables.$prefix}radio-btn {
   align-items: center;
