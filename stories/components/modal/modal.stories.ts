@@ -5,21 +5,24 @@ const meta = {
   tags: ['autodocs'],
   render: (args) => {
     return `
-    <div class="${args.ultheme}">
-      <div class="ul-modal">
-        <div class="ul-modal__header">
-        <h1 class="ul-modal__title">${args.titleText}</h1>
-        <i class="ul-icon ul-modal__close-icon">close</i>
-        </div>
-        <div class="ul-modal__content">
-            ${args.content}
-        </div>
-        <div class="ul-modal__footer">
-          ${args.showThirdButton ? '<button type="button" class="ul-button -small -tertiary ul-modal__tertiary-button">Cancel</button>' : ''}
-          <span class="ul-modal__button-group">
-            ${args.showThirdButton ? '<button class="ul-button -small -secondary">Secondary Action</button>' : '<button class="ul-button -small -tertiary">Cancel</button>'}
-            <button class="ul-button -small -primary">Primary Action</button>
-          </span>
+    <div class="${args.ultheme}" style="height: 900px">
+      <div class="ul-modal ul-modal--open">
+        <div class="ul-modal__backdrop"></div>
+        <div class="ul-modal__body">
+          <div class="ul-modal__header">
+          <h1 class="ul-modal__title">${args.titleText}</h1>
+          <i class="ul-icon ul-modal__close-icon">close</i>
+          </div>
+          <div class="ul-modal__content">
+              ${args.content}
+          </div>
+          <div class="ul-modal__footer">
+            ${args.showThirdButton ? '<button type="button" class="ul-button -small -tertiary ul-modal__tertiary-button">Cancel</button>' : ''}
+            <span class="ul-modal__button-group">
+              ${args.showThirdButton ? '<button class="ul-button -small -secondary">Secondary Action</button>' : '<button class="ul-button -small -tertiary">Cancel</button>'}
+              <button class="ul-button -small -primary">Primary Action</button>
+            </span>
+          </div>
         </div>
       </div>
     </div>`;

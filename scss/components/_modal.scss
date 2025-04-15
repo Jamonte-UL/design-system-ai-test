@@ -5,14 +5,45 @@
 
 .#{variables.$prefix}modal {
   align-items: center;
-  border-radius: pxtorem(3);
-  box-shadow: pxtorem(0) pxtorem(0) pxtorem(8) pxtorem(0)
-    palette.$modal-drop-shadow-color;
-  display: flex;
-  flex-direction: column;
-  font-family: Poppins, 'Open Sans', Arial, sans-serif;
-  font-size: pxtorem(14);
-  font-style: normal;
+  bottom: 0;
+  box-sizing: border-box;
+  display: none;
+  justify-content: center;
+  left: 0;
+  padding-left: pxtorem(16);
+  padding-right: pxtorem(16);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+
+  &--open {
+    display: flex;
+  }
+
+  &__body {
+    align-items: center;
+    border-radius: pxtorem(3);
+    box-shadow: pxtorem(0) pxtorem(0) pxtorem(8) pxtorem(0)
+      palette.$modal-drop-shadow-color;
+    display: flex;
+    flex-direction: column;
+    font-family: Poppins, 'Open Sans', Arial, sans-serif;
+    font-size: pxtorem(14);
+    font-style: normal;
+    z-index: 1;
+  }
+
+  &__backdrop {
+    background: grey;
+    height: 100%;
+    left: 0;
+    opacity: 0.5;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 0;
+  }
 
   &__header {
     align-items: center;
@@ -50,6 +81,7 @@
     background-color: palette.$neutral-neutral-gray-90;
     box-sizing: border-box;
     display: flex;
+    gap: pxtorem(16);
     justify-content: flex-end;
     min-height: pxtorem(64);
     padding: pxtorem(16);
