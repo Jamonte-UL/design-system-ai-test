@@ -97,9 +97,10 @@
   --btn-secondary-icon-padding: #{variables.$btn-padding-with-icon};
 
   /* tertiary button */
+  --btn-tertiary-background: transparent;
   --btn-tertiary-background-hover: #{palette.$master-primary-primary-blue};
   --btn-tertiary-background-active: #{palette.$master-primary-primary-blue-pressed};
-  --btn-tertiary-background-focus: #{palette.$master-transparent-white};
+  --btn-tertiary-background-focus: transparent;
   --btn-tertiary-background-disabled: #{palette.$master-transparent-white};
   --btn-tertiary-drop-shadow: #{palette.$master-btn-drop-shadow};
   --btn-tertiary-border-color: none;

@@ -71,6 +71,42 @@ const meta = {
       )
       .join('');
     return buttonSections;
+  },
+  argTypes: {
+    ultheme: {
+      name: 'Theme',
+      control: {
+        type: 'inline-radio',
+        labels: {
+          '': '',
+          uls: 'UL Solutions',
+          ultrus: 'Ultrus'
+        }
+      },
+      options: ['uls', 'ultrus']
+    },
+    buttonType: {
+      name: 'Button Type',
+      control: {
+        type: 'radio',
+        labels: {
+          primary: 'Primary',
+          secondary: 'Secondary',
+          tertiary: 'Tertiary',
+          alternative: 'Alternative',
+          save: 'Save',
+          delete: 'Delete'
+        }
+      },
+      options: [
+        'primary',
+        'secondary',
+        'tertiary',
+        'alternative',
+        'save',
+        'delete'
+      ]
+    }
   }
 } satisfies Meta<ButtonPropsWithVariations>;
 
