@@ -1,5 +1,5 @@
 export interface ButtonProps {
-  /** 
+  /**
    * theme string value?
    * */
   ultheme: string;
@@ -42,20 +42,20 @@ export interface ButtonProps {
   /**
    * rounded button?
    */
-  isRounded?: boolean; 
+  isRounded?: boolean;
   id: string;
 }
 
-  export interface ButtonVariationsOverrides {
-    /**
-     * State variations for display
-     */
-    variations: ButtonProps[];
-    /**
-     * override properties
-     */
-    overrides: {
-      property: string;
-      value: string | boolean;
-    }[];
-  }
+export interface ButtonPropsWithVariations extends ButtonProps {
+  /**
+   * State variations for display
+   */
+  variations: ButtonProps[];
+  /**
+   * override properties
+   */
+  overrides: {
+    property: string;
+    value: string | boolean;
+  }[];
+}

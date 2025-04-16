@@ -214,6 +214,7 @@
   --btn-min-height-small: #{variables.$btn-min-height-small-ultrus};
   --btn-padding-small: #{variables.$btn-padding-vertical-small-ultrus
     variables.$btn-padding-horizontal-ultrus};
+  --icon-btn-text-color: #{variables.$text-primary};
 
   /* group buttons */
   --group-buttons-gap-primary: #{pxtorem(1)};

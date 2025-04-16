@@ -170,6 +170,7 @@
   --btn-min-height-small: #{variables.$btn-min-height-small};
   --btn-padding-small: #{variables.$btn-padding-vertical
     variables.$btn-padding-horizontal};
+  --icon-btn-text-color: #{variables.$text-primary};
 
   /* group buttons */
   --group-buttons-gap-primary: #{pxtorem(1)};

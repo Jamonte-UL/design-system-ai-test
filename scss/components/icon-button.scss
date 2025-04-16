@@ -1,0 +1,5 @@
+@use '../variables/uls/buttons' as *;
+@use '../variables/ultrus/buttons' as *;
+@use '../variables/uls/fonts' as *;
+@use '../variables/ultrus/fonts' as *;
+@forward '_icon-button';

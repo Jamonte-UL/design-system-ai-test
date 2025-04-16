@@ -5,7 +5,11 @@
   font-family: 'Material Symbols Filled';
   font-style: normal;
   font-weight: 400;
-  src: url('../assets/fonts/MaterialSymbolsFilled/woff2/Material_Symbols_Filled-400.woff2') format('woff2'), url('../assets/fonts/MaterialSymbolsFilled/ttf/Material_Symbols_Filled-400.ttf') format('truetype');
+  src:
+    url('../assets/fonts/MaterialSymbolsFilled/woff2/Material_Symbols_Filled-400.woff2')
+      format('woff2'),
+    url('../assets/fonts/MaterialSymbolsFilled/ttf/Material_Symbols_Filled-400.ttf')
+      format('truetype');
 }
 
 $icon-themes: (
@@ -13,7 +17,7 @@ $icon-themes: (
   warning: variables.$warning,
   success: variables.$success,
   info: variables.$info,
-  inactive: variables.$secondary-hover,
+  inactive: variables.$secondary-hover
 );
 $icon-sizes: (
   extra-small: pxtorem(8),

@@ -103,21 +103,14 @@ $header-gap-12: pxtorem(12);
 
   &__right {
     align-items: center;
-    display: inherit;
+    display: flex;
     flex-grow: 0;
-    gap: 0;
+    gap: $header-gap-8;
     justify-content: flex-end;
-
-    &:has(:nth-child(2)) {
-      gap: $header-gap-8;
-    }
 
     @media (max-width: map.get(variables.$breakpoints, 'md')) {
       flex-grow: 1;
-
-      &:has(:nth-child(2)) {
-        gap: $header-gap-12;
-      }
+      gap: $header-gap-12;
     }
   }
 

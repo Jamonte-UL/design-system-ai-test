@@ -1,0 +1,62 @@
+@use '../functions/px-to-rem' as *;
+@use '../variables/palette';
+@use '../variables/variables';
+
+.#{variables.$prefix}icon-button {
+  align-items: center;
+  background: none;
+  border: none;
+  border-radius: var(--btn-border-radius);
+  box-sizing: border-box;
+  cursor: pointer;
+  display: inline-flex;
+  height: pxtorem(40);
+  justify-content: center;
+  padding: pxtorem(8) pxtorem(16);
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  width: pxtorem(40);
+
+  &.-small {
+    height: pxtorem(32);
+    width: pxtorem(32);
+  }
+
+  i,
+  .ul-icon,
+  ul-icon {
+    color: var(--icon-btn-text-color);
+  }
+
+  &:hover,
+  &:active {
+    i,
+    .ul-icon,
+    ul-icon {
+      color: variables.$ul-black;
+    }
+  }
+
+  &:hover {
+    background: variables.$gray-8;
+  }
+
+  &:active {
+    background: palette.$neutral-neutral-gray-60;
+  }
+
+  &:focus {
+    outline: pxtorem(1) solid variables.$text-hover-focus;
+  }
+
+  ul-icon[size='medium'] {
+    // align icon inside button - account for internal padding
+    margin-top: pxtorem(5);
+  }
+
+  ul-icon[size='small'] {
+    // align icon inside button - account for internal padding
+    margin-top: pxtorem(5);
+  }
+}

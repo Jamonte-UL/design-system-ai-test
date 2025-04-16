@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/html';
 import { variationRenderer } from '../../../common/utils/variation.renderer';
-import { ButtonVariationsOverrides } from './button';
+import { ButtonPropsWithVariations } from './button';
 import { buttonRenderer } from './button-factory';
 import { ButtonList } from './button-list';
 
@@ -72,10 +72,10 @@ const meta = {
       .join('');
     return buttonSections;
   }
-} satisfies Meta<ButtonVariationsOverrides>;
+} satisfies Meta<ButtonPropsWithVariations>;
 
 export default meta;
-type Story = StoryObj<ButtonVariationsOverrides>;
+type Story = StoryObj<ButtonPropsWithVariations>;
 
 export const Primary: Story = {
   args: {
