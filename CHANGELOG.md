@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.9.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.8.3...design-system-v3.9.0) (2025-04-16)
+
+
+### Features
+
+* **icon:** icon button component ([#148](https://github.com/Underwriters-Labs/design-system/issues/148)) ([87f059b](https://github.com/Underwriters-Labs/design-system/commit/87f059b231e4a12556bdb2f26c045e8f9705c2c3))
+
+
+### Bug Fixes
+
+* **button:** tertiary button focus state to transparent ([#153](https://github.com/Underwriters-Labs/design-system/issues/153)) ([98facc1](https://github.com/Underwriters-Labs/design-system/commit/98facc1ddac2ed7e7258ae0ff26280e3f3cabb95))
+* **modal:** fix few small modal issues ([#151](https://github.com/Underwriters-Labs/design-system/issues/151)) ([d940aa6](https://github.com/Underwriters-Labs/design-system/commit/d940aa603eddd4d4e7744bcff7c26c5642bf89ff))
+
 ## [3.8.3](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.8.2...design-system-v3.8.3) (2025-03-28)
 
 
