@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.10.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.9.0...design-system-v3.10.0) (2025-04-29)
+
+
+### Features
+
+* **modal:** used dialog element & HTMLDialogElement API for modal ([#156](https://github.com/Underwriters-Labs/design-system/issues/156)) ([2737078](https://github.com/Underwriters-Labs/design-system/commit/273707887afbfa0030e37b2640d7c37f9b27db56))
+
 ## [3.9.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.8.3...design-system-v3.9.0) (2025-04-16)
 
 
