@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.10.1](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.10.0...design-system-v3.10.1) (2025-05-01)
+
+
+### Bug Fixes
+
+* **textarea:** removed extra margin on helpertext ([#163](https://github.com/Underwriters-Labs/design-system/issues/163)) ([2e00794](https://github.com/Underwriters-Labs/design-system/commit/2e00794f3e67154989dcd08bc2dd3492b943d03b))
+
 ## [3.10.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.9.0...design-system-v3.10.0) (2025-04-29)
 
 
