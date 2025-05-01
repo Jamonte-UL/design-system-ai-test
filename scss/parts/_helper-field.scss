@@ -25,3 +25,8 @@
     color: palette.$disabled-text-grey !important;
   }
 }
+
+// Remove margin-top from helper field when it is inside text areas helper text wrapper (prevent duplicate margin)
+.ul-textarea__helper-text-wrapper > .ul-helper-field {
+  margin-top: 0 !important;
+}

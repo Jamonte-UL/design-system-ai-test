@@ -91,8 +91,8 @@
   }
 
   &__helper-text-wrapper {
-    align-items: center;
-    color: palette.$brand-ul-black;    
+    align-items: flex-end;
+    color: palette.$brand-ul-black;
     display: flex;
     font-size: pxtorem(12);
     justify-content: space-between;
