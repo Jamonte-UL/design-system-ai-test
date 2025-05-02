@@ -7,11 +7,16 @@
   font-family: var(--app-font-family);
   font-size: pxtorem(14);
   font-weight: 400;
+  line-height: 1.36;
 
   &__text {
     display: flex;
     justify-content: space-between;
     margin: pxtorem(-10) 0;
+  }
+
+  & label {
+    color: palette.$neutral-neutral-gray-20;
   }
 
   progress,

@@ -19,7 +19,10 @@ $input-sizes: (
   font-size: pxtorem(16);
   font-weight: 400;
 
-  &__label {
+  #{variables.$prefix}_label,
+  label {
+    color: palette.$brand-ul-black;
+    line-height: 1.38;
     margin-bottom: pxtorem(8);
   }
 
@@ -54,6 +57,7 @@ $input-sizes: (
   input[type='text'] {
     background: none;
     border: none;
+    color: palette.$brand-ul-black;
     flex-grow: 1;
     font-size: pxtorem(14);
     height: pxtorem(40);

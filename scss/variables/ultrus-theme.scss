@@ -231,7 +231,6 @@
   --chip-icon-right-padding: #{pxtorem(12)};
   --chip-icon-right-padding-small: #{pxtorem(12)};
   --chip-avatar-left-padding: #{pxtorem(12)};
-  --chip-secondary-background-color: #{palette.$neutral-neutral-gray-90};
   --chip-secondary-background-color-hover: #{palette.$neutral-neutral-gray-80};
   --chip-secondary-background-color-active: #{palette.$neutral-neutral-gray-60};
   --chip-secondary-background-color-focus: #{palette.$ultrus-steel-blue-light};
@@ -313,8 +312,9 @@
   --lozenge-info-light-border: #{pxtorem(1) solid #{palette.$ultrus-moss-dark}};
   --lozenge-black: #{palette.$brand-ul-black};
   --lozenge-white: #{palette.$brand-ul-white};
+  --lozenge-white-color: #{palette.$brand-ul-black};
   --lozenge-white-border: #{pxtorem(1) solid palette.$brand-ul-black};
-
+  
   /* switch */
   --switch-active-color: #{palette.$ultrus-moss};
   --switch-active-hover-color: #{palette.$ultrus-switch-hover-color};

@@ -13,7 +13,6 @@ $chips: (
     'hover-border-color': var(--chip-secondary-border-color-hover),
     'active-border-color': var(--chip-secondary-border-color-active),
     'focus-border-color': var(--chip-secondary-border-color-focus),
-    'color': var(--chip-secondary-text-color),
     'icon-color': var(--chip-secondary-icon-color)
   ),
   'success': (
@@ -25,7 +24,6 @@ $chips: (
     'hover-border-color': var(--chip-success-border-color-hover),
     'active-border-color': var(--chip-success-border-color-active),
     'focus-border-color': var(--chip-success-border-color-focus),
-    'color': var(--chip-success-text-color),
     'icon-color': var(--chip-success-icon-color)
   ),
   'warning': (
@@ -37,7 +35,6 @@ $chips: (
     'hover-border-color': var(--chip-warning-border-color-hover),
     'active-border-color': var(--chip-warning-border-color-active),
     'focus-border-color': var(--chip-warning-border-color-focus),
-    'color': var(--chip-warning-text-color),
     'icon-color': var(--chip-warning-icon-color)
   ),
   'critical': (
@@ -49,7 +46,6 @@ $chips: (
     'hover-border-color': var(--chip-critical-border-color-hover),
     'active-border-color': var(--chip-critical-border-color-active),
     'focus-border-color': var(--chip-critical-border-color-focus),
-    'color': var(--chip-critical-text-color),
     'icon-color': var(--chip-critical-icon-color)
   )
 );
@@ -59,6 +55,7 @@ $chips: (
   background-color: palette.$brand-ul-white;
   border: pxtorem(1) solid palette.$neutral-neutral-gray-50;
   border-radius: var(--chip-border-radius);
+  color: palette.$brand-ul-black;
   display: inline-flex;
   font-family: 'Open Sans', sans-serif;
   font-size: pxtorem(16);

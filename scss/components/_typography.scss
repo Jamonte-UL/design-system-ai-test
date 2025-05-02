@@ -1,0 +1,140 @@
+@use 'sass:map';
+@use '../functions/px-to-rem' as *;
+@use '../variables/palette';
+@use '../variables/variables';
+
+:host(#{variables.$prefix}page-title) {
+  display: block;
+  margin: var(--page-title-margin);
+}
+
+:host(#{variables.$prefix}section-title) {
+  display: block;
+  margin: var(--section-title-margin);
+}
+
+:host(#{variables.$prefix}paragraph-title) {
+  display: block;
+  margin: var(--paragraph-title-margin);
+}
+
+:host(#{variables.$prefix}page-title:first-child),
+:host(#{variables.$prefix}section-title:first-child),
+:host(#{variables.$prefix}paragraph-title:first-child) {
+  margin-top: 0;
+}
+
+@layer design-system {
+   /* PageTitle */
+   h1,
+   h1.#{variables.$prefix}page-title {
+      color: var(--page-title-color);
+      font: var(--page-title-font);
+      line-height: var(--page-title-line-height);
+      margin: var(--page-title-margin);
+      text-wrap: balance;
+
+      &:first-child {
+         margin-top: var(--page-title-first-top-margin);
+      }
+
+      &:has(+ div[role="doc-subtitle"]) {
+         margin-bottom: 0;
+      }
+   }
+
+   /* PageSubTitle */
+   h1 + div[role="doc-subtitle"] {
+      color: var(--page-subtitle-color);
+      font: var(--page-subtitle-font);
+      line-height: var(--page-subtitle-line-height);
+      margin-bottom: var(--page-subtitle-bottom-margin);
+      margin-top: var(--page-subtitle-top-margin);
+      text-wrap: balance;
+   }
+   
+   /* SectionTitle */
+   h2,
+   h2.#{variables.$prefix}section-title {
+      color: var(--section-title-color);
+      font: var(--section-title-font);
+      line-height: var(--section-title-line-height);
+      margin: var(--section-title-margin);
+      text-wrap: balance;
+
+      &:first-child {
+         margin-top: var(--section-title-first-top-margin);
+      }
+
+      &:has(+ div[role="doc-subtitle"]) {
+         margin-bottom: 0;
+      }
+   }
+
+   /* SectionSubTitle */
+   h2 + div[role="doc-subtitle"] {
+      color: var(--section-subtitle-color);
+      font: var(--section-subtitle-font);
+      line-height: var(--section-subtitle-line-height);
+      margin-bottom: var(--section-subtitle-bottom-margin);
+      margin-top: var(--section-subtitle-top-margin);
+      text-wrap: balance;
+   }
+
+   /* ParagraphTitle */
+   h3,
+   h3.#{variables.$prefix}paragraph-title {
+      color: var(--paragraph-title-color);
+      font: var(--paragraph-title-font);
+      line-height: var(--paragraph-title-line-height);
+      margin: var(--paragraph-title-margin);
+      text-wrap: balance;
+
+      &:first-child {
+         margin-top: var(--paragraph-title-first-top-margin);
+      }
+   }
+
+   /* Overline */
+   .overline {
+      color: var(--overline-color);
+      font: var(--overline-font);
+      margin: var(--overline-margin);
+      text-transform: var(--overline-text-transform);
+      text-wrap: balance;
+
+      & + h3,
+      & + h3.ul-paragraph-title {
+         margin-top: 0;
+      }
+   }
+   
+   h3:has(+ div[role="doc-subtitle"]),
+   h3.#{variables.$prefix}paragraph-title:has(+ div[role="doc-subtitle"]) {
+      margin-bottom: 0;
+   }
+
+   /* ParagraphSubTitle */ 
+   h3 + div[role="doc-subtitle"] {
+      color: var(--paragraph-subtitle-color);
+      font: var(--paragraph-subtitle-font);
+      line-height: var(--paragraph-subtitle-line-height);
+      margin-bottom: var(--paragraph-subtitle-bottom-margin);
+      margin-top: var(--paragraph-subtitle-top-margin);
+      text-wrap: balance;
+   }
+
+   body {
+      color: var(--body-color);
+      font: var(--body-font);
+      line-height: 1.66;
+   }
+   
+   a {
+      color: var(--link-color);
+   }
+   
+   .small {
+      font-size: var(--body-small);
+   }
+}

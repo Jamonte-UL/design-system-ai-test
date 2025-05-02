@@ -52,6 +52,8 @@ $spinner-sizes: (
   }
 
   label {
+    color: palette.$brand-ul-black;
+    line-height: 1.36;
     margin-bottom: pxtorem(6);
   }
   

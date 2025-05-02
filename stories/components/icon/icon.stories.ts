@@ -53,7 +53,8 @@ const meta = {
       control: {
         type: 'radio',
         labels: {
-          '': 'Default',
+          '': 'Inherit',
+          default: 'Default',
           success: 'Success',
           danger: 'Danger',
           warning: 'Warning',
@@ -61,33 +62,47 @@ const meta = {
           inactive: 'Inactive'
         }
       },
-      options: ['', 'success', 'danger', 'warning', 'info', 'inactive']
+      options: ['', 'default', 'success', 'danger', 'warning', 'info', 'inactive']
     }
+  },
+
+  args: {
+     size: 'medium',
+     commonIcon: 'account_circle',
+     colour: 'default'
   }
 } satisfies Meta<IconProps>;
 
 export default meta;
 type Story = StoryObj<IconProps>;
 
+export const Default: Story = {};
+
 export const small: Story = {
-  args: {
-    size: 'small',
-    commonIcon: 'account_circle'
+   tags: ['!autodocs'],
+   args: {
+    size: 'small'
+  },
+  parameters: {
+     controls: { exclude: ['Icon Size'] }
   }
 };
 
 export const medium: Story = {
-  tags: ['!autodocs'],
-  args: {
-    size: 'medium',
-    commonIcon: 'account_circle'
-  }
-};
+   args: {
+      size: 'medium',
+   },
+   parameters: {
+      controls: { exclude: ['Icon Size'] }
+   }
+ };
 
 export const large: Story = {
   tags: ['!autodocs'],
   args: {
-    size: 'large',
-    commonIcon: 'account_circle'
+    size: 'large'
+  },
+  parameters: {
+     controls: { exclude: ['Icon Size'] }
   }
 };

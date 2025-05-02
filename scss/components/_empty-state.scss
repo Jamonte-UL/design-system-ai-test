@@ -1,4 +1,5 @@
 @use '../variables/variables';
+@use '../variables/palette';
 @use '../functions/px-to-rem' as *;
 
 .#{variables.$prefix}empty-state {

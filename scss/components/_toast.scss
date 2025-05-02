@@ -28,13 +28,14 @@ $alert-colors: (
 
 .#{variables.$prefix}toast {
   align-items: center;
-  box-shadow: pxtorem(0) pxtorem(0) pxtorem(8) pxtorem(0)
-    palette.$toast-drop-shadow-color;
+  box-shadow: pxtorem(0) pxtorem(0) pxtorem(8) pxtorem(0) palette.$toast-drop-shadow-color;
+  color: palette.$brand-ul-black;
   display: flex;
   font-family: var(--app-font-family);
   font-size: pxtorem(14);
   font-weight: 400;
   justify-content: space-between;
+  line-height: 1.3;
   padding: pxtorem(8) pxtorem(8) pxtorem(8) pxtorem(16);
   text-align: left;
 

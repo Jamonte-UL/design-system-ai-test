@@ -15,7 +15,9 @@ fieldset.#{variables.$prefix}radio-btn-group,
 
   .#{variables.$prefix}radio-btn-group__title,
   legend {
+    color: palette.$brand-ul-black;
     font-size: pxtorem(20);
+    line-height: 1.4;
     margin: 0 0 0.5rem;
     padding: 0;
     vertical-align: middle;

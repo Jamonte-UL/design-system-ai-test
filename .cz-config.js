@@ -40,7 +40,8 @@ module.exports = {
     { name: 'tooltip' },
     { name: 'textarea' },
     { name: 'toast' },
-    { name: 'modal' }
+    { name: 'modal' },
+    { name: 'typography' }
   ],
 
   appendBranchNameToCommitMessage: false,

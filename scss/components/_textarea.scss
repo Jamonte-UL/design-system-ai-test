@@ -12,6 +12,8 @@
 
   label,
   &__label {
+    color: palette.$brand-ul-black;
+    line-height: 1.375;
     margin-bottom: pxtorem(8);
   }
 
@@ -96,6 +98,7 @@
     display: flex;
     font-size: pxtorem(12);
     justify-content: space-between;
+    line-height: 1.42;
   }
 
   &__character-counter {

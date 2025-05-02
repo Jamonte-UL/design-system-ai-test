@@ -8,4 +8,5 @@ package-lock.json
 *storybook.log
 *build-storybook.log
 storybook-static
+**/.DS_Store
 .vscode

@@ -56,6 +56,7 @@ $lozenge-colors: (
   'white': (
     'background': var(--lozenge-white),
     'border': var(--lozenge-white-border),
+    'color': var(--lozenge-white-color),
     'isLightMode': false,
     'haveDefaultBorder': true
   )
@@ -63,7 +64,11 @@ $lozenge-colors: (
 
 .#{variables.$prefix}lozenge {
   align-items: center;
+  background: var(--lozenge-secondary);
+  border: 1px solid var(--lozenge-secondary-border);
   border-radius: pxtorem(3);
+  box-sizing: border-box;
+  color: palette.$neutral-neutral-gray-20;
   display: inline-flex;
   font-family: var(--app-font-family);
   font-size: pxtorem(14);
@@ -95,14 +100,14 @@ $lozenge-colors: (
       color: map.get($values, 'color');
 
       @if map.get($values, 'haveDefaultBorder') {
-        outline: map.get($values, 'border');
+        border: map.get($values, 'border');
       }
       
       @if map.get($values, 'isLightMode') {
         &--light {
           background-color: map.get($values, 'background-light');
+          border: map.get($values, 'border-light');
           color: map.get($values, 'color-light');
-          outline: map.get($values, 'border-light');
         }
       }
     }

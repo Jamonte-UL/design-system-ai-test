@@ -1,0 +1,54 @@
+@use '../palette';
+
+:root,
+.uls {
+   --page-title-color: #{palette.$brand-ul-black};
+   --page-title-font: 600 1.5rem Poppins, Arial, sans-serif;
+   --page-title-line-height: 1.333;
+   --page-title-margin: 2.5rem 0 1rem 0;
+   --page-title-first-top-margin: 0;
+
+   --page-subtitle-color: #{palette.$neutral-neutral-gray-20};
+   --page-subtitle-font: 400 1rem Poppins, Arial, sans-serif;
+   --page-subtitle-line-height: 1.333;
+   --page-subtitle-top-margin: 0.5rem;
+   --page-subtitle-bottom-margin: 1rem;
+
+   --section-title-color: #{palette.$brand-ul-black};
+   --section-title-font: 600 1.125rem Poppins, Arial, sans-serif;
+   --section-title-line-height: 1.5;
+   --section-title-margin: 2.5rem 0 1rem 0;
+   --section-title-first-top-margin: 0;
+   
+   --section-subtitle-color: #{palette.$neutral-neutral-gray-20};
+   --section-subtitle-font: 400 0.875rem Poppins, Arial, sans-serif;
+   --section-subtitle-line-height: 1.5;
+   --section-subtitle-top-margin: 0.5rem;
+   --section-subtitle-bottom-margin: 1rem;
+
+   --overline-color: #{palette.$brand-ul-red};
+   --overline-font: 600 0.75rem "Open Sans", Arial, sans-serif;
+   --overline-text-transform: uppercase;
+   --overline-line-height: 1.33;
+   --overline-margin: 1.5rem 0 0.25rem 0;
+
+   --paragraph-title-color: #{palette.$brand-ul-black};
+   --paragraph-title-font: 400 1.25rem Poppins, Arial, sans-serif;
+   --paragraph-title-line-height: 1.5;
+   --paragraph-title-margin: 1.5rem 0 1rem 0;
+   --paragraph-title-first-margin: 0;
+   --paragraph-subtitle-bottom-margin: 1rem;
+   
+   --paragraph-subtitle-color: #{palette.$neutral-neutral-gray-20};
+   --paragraph-subtitle-font: 400 1rem "Open Sans", Arial, sans-serif;
+   --paragraph-subtitle-line-height: 1.33;
+   --paragraph-subtitle-top-margin: 0.25rem;
+
+   --body-color: #{palette.$neutral-neutral-gray-20};
+   --body-emphasis-color: #{palette.$brand-ul-black};
+   --body-font: 400 0.875rem "Open Sans", Arial, sans-serif;
+   --body-small: 0.75rem;
+   --body-line-height: 1.333;
+
+   --link-color: #{palette.$master-primary-primary-blue};
+}

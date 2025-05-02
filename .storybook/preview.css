@@ -1,0 +1,8 @@
+.docblock-argstable .docblock-argstable-head th:nth-child(3) {
+   display: none !important;
+ }
+ 
+ 
+ .docblock-argstable .docblock-argstable-body td:nth-child(3) {
+   display: none !important;
+ }

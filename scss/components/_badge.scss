@@ -116,6 +116,7 @@ $badge-colors: (
 
 .#{variables.$prefix}badge-with-text {
   align-items: center;
+  color: palette.$brand-ul-black;
   display: flex;
   font-family: 'Open Sans', sans-serif;
   font-size: pxtorem(12);

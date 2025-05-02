@@ -4,6 +4,7 @@
 
 .#{variables.$prefix}checkbox {
   align-items: center;
+  color: palette.$brand-ul-black;
   display: inline-block;
   font-family: var(--app-font-family);
   font-size: pxtorem(16);

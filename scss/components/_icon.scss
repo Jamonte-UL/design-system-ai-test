@@ -17,7 +17,8 @@ $icon-themes: (
   warning: variables.$warning,
   success: variables.$success,
   info: variables.$info,
-  inactive: variables.$secondary-hover
+  inactive: variables.$secondary-hover,
+  default: variables.$ul-black,
 );
 $icon-sizes: (
   extra-small: pxtorem(8),
