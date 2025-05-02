@@ -96,6 +96,9 @@
     display: flex;
     font-size: pxtorem(12);
     justify-content: space-between;
+  }
+
+  &__character-counter {
     margin-top: pxtorem(8);
   }
 
