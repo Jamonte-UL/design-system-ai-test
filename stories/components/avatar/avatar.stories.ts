@@ -43,7 +43,7 @@ const meta = {
       control: { type: 'select' },
       options: [
         '',
-        '-initials',
+        '-initials-0',
         '-initials-1',
         '-initials-2',
         '-initials-3',

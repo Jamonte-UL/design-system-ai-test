@@ -38,6 +38,15 @@
           "for"
         ]
       }
+    ],
+    "value-keyword-case": [
+      "lower",
+      {
+        "ignoreKeywords": [
+          "Arial",
+          "Poppins"
+        ]
+      }
     ]
   }
 }
