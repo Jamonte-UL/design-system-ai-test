@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.11.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.10.2...design-system-v3.11.0) (2025-05-09)
+
+
+### Features
+
+* **Typography:** Adds basic Typographic styles ([#133](https://github.com/Underwriters-Labs/design-system/issues/133)) ([23da0dc](https://github.com/Underwriters-Labs/design-system/commit/23da0dc0c7b99d43cc878248ea59a9d1f1277715))
+
+
+### Bug Fixes
+
+* **alerts:** fixed issue with inline alerts not stretching to full width ([#170](https://github.com/Underwriters-Labs/design-system/issues/170)) ([4a3edad](https://github.com/Underwriters-Labs/design-system/commit/4a3edad97326d285573d07e3f85850e9a8087f5b))
+* **switch:** added disabled opacity to label ([cd86f19](https://github.com/Underwriters-Labs/design-system/commit/cd86f196e87e1c29c357baf28e43d3cc5d8ba7d8))
+
 ## [3.10.2](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.10.1...design-system-v3.10.2) (2025-05-02)
 
 
