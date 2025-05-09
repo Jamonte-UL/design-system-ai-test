@@ -55,8 +55,13 @@ $spinner-sizes: (
     color: palette.$brand-ul-black;
     line-height: 1.36;
     margin-bottom: pxtorem(6);
+
+      &:has(+ input:disabled) { opacity: 0.5; }
   }
   
+
+
+
   input[type='checkbox'] {
     appearance: none;
     background: variables.$border-contrast;
