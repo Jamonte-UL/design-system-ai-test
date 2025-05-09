@@ -42,10 +42,7 @@
     "value-keyword-case": [
       "lower",
       {
-        "ignoreKeywords": [
-          "Arial",
-          "Poppins"
-        ]
+        "ignoreKeywords": ["Arial", "Poppins"]
       }
     ]
   }
