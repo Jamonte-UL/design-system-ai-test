@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.11.1](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.11.0...design-system-v3.11.1) (2025-05-19)
+
+
+### Bug Fixes
+
+* **toast:** small fixes needed for WebComponent ([#171](https://github.com/Underwriters-Labs/design-system/issues/171)) ([693cf70](https://github.com/Underwriters-Labs/design-system/commit/693cf7093aedf78611f778f6ffb4590c1a8b7099))
+
 ## [3.11.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.10.2...design-system-v3.11.0) (2025-05-09)
 
 
