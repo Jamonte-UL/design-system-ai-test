@@ -26,7 +26,7 @@ $spinner-sizes: (
   display: flex;
   flex-direction: column;
   font-family: 'Open Sans', sans-serif;
-    
+
   @each $size, $settings in $spinner-sizes {
     &.-#{$size} {
       label {
@@ -56,11 +56,10 @@ $spinner-sizes: (
     line-height: 1.36;
     margin-bottom: pxtorem(6);
 
-      &:has(+ input:disabled) { opacity: 0.5; }
+    &:has(+ input:disabled) {
+      opacity: 0.5;
+    }
   }
-  
-
-
 
   input[type='checkbox'] {
     appearance: none;
@@ -88,7 +87,7 @@ $spinner-sizes: (
     }
 
     &:focus {
-      outline: pxtorem(2) solid var(--switch-focus-outline-color);     
+      outline: pxtorem(2) solid var(--switch-focus-outline-color);
       outline-offset: pxtorem(2);
     }
 
@@ -100,7 +99,7 @@ $spinner-sizes: (
       font-weight: 700;
       padding: pxtorem(7) pxtorem(5);
     }
-  
+
     &::after {
       background: variables.$ul-white;
       border-radius: 50%;

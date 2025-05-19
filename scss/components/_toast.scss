@@ -28,7 +28,8 @@ $alert-colors: (
 
 .#{variables.$prefix}toast {
   align-items: center;
-  box-shadow: pxtorem(0) pxtorem(0) pxtorem(8) pxtorem(0) palette.$toast-drop-shadow-color;
+  box-shadow: pxtorem(0) pxtorem(0) pxtorem(8) pxtorem(0)
+    palette.$toast-drop-shadow-color;
   color: palette.$brand-ul-black;
   display: flex;
   font-family: var(--app-font-family);
@@ -36,6 +37,7 @@ $alert-colors: (
   font-weight: 400;
   justify-content: space-between;
   line-height: 1.3;
+  margin-bottom: pxtorem(8);
   padding: pxtorem(8) pxtorem(8) pxtorem(8) pxtorem(16);
   text-align: left;
 
@@ -53,7 +55,13 @@ $alert-colors: (
     }
   }
 
+  svg:first-child,
+  i:first-child {
+    flex-grow: 1;
+  }
+
   &__text {
+    flex-grow: 1;
     padding-left: pxtorem(16);
   }
 
@@ -73,4 +81,11 @@ $alert-colors: (
     color: palette.$master-transparent-black;
     cursor: pointer;
   }
+}
+
+.#{variables.$prefix}toast-container {
+  box-sizing: border-box;
+  margin: 0 auto;
+  position: fixed;
+  width: fit-content;
 }
