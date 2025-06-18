@@ -28,7 +28,10 @@ const config: StorybookConfig = {
     options: {}
   },
 
-  staticDirs: [{ from: '../dist/assets/images/', to: '/assets' }, { from: '../stories/assets/', to: '/images'}],
+  staticDirs: [
+    { from: '../dist/assets/images/', to: '/assets' },
+    { from: '../stories/assets/', to: '/images' }
+  ],
 
   viteFinal: (config) => {
     config.assetsInclude = config.assetsInclude || [];

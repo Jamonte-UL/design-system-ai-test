@@ -1,0 +1,10 @@
+@use '../palette';
+
+.ultrus {
+  --list-item-background-default: #{palette.$brand-ul-white};
+  --list-item-background-hover: #{palette.$neutral-neutral-gray-80};
+  --list-item-background-active: #{palette.$neutral-neutral-gray-50};
+  --list-item-background-selected: #{palette.$ultrus-steel-blue-light};
+  --list-item-outline-default: none;
+  --list-item-outline-focus: 1px solid #{palette.$ultrus-sky-blue};
+}

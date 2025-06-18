@@ -42,7 +42,10 @@
 @use 'components/_modal';
 @use 'components/_typography';
 @use 'components/_icon-button';
-
+@use 'components/_list-header';
+@use 'components/_list-item';
+@use 'components/_list' as ds-list;
+ 
 // parts
 @use 'parts/_reset-button';
 @use 'parts/_helper-field';

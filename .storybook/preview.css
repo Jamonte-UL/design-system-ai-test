@@ -6,3 +6,17 @@
  .docblock-argstable .docblock-argstable-body td:nth-child(3) {
    display: none !important;
  }
+
+ div table.docblock-argstable thead.docblock-argstable-head th:nth-child(1),
+ div table.docblock-argstable thead.docblock-argstable-head th:nth-child(2),
+ div table.docblock-argstable thead.docblock-argstable-head th:nth-child(3),
+ div table.docblock-argstable thead.docblock-argstable-head th:nth-child(4) {
+   width: unset;
+ }
+
+ div table.docblock-argstable tbody.docblock-argstable-body td:nth-child(1),
+ div table.docblock-argstable tbody.docblock-argstable-body td:nth-child(2),
+ div table.docblock-argstable tbody.docblock-argstable-body td:nth-child(3),
+ div table.docblock-argstable tbody.docblock-argstable-body td:nth-child(4) {
+  width: unset;
+ }

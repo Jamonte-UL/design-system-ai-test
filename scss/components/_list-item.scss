@@ -1,0 +1,138 @@
+@use '../variables/variables';
+@use '../mixins/width';
+
+ul-list-item .clip {
+  flex: 1 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+ul-list-item .wrap {
+  flex: 1 1;
+  white-space: wrap;
+}
+
+ul-list-item ul-icon {
+  position: relative;
+  top: 0.2rem;
+}
+
+li.#{variables.$prefix}list-item,
+li.#{variables.$prefix}list-item details summary {
+  background-color: var(--list-item-background-default);
+  box-sizing: border-box;
+  column-gap: 0.5rem;
+  display: flex;
+  outline: var(--list-item-outline-default);
+  overflow: hidden;
+  padding: 0.25rem 1rem 0.25rem calc(
+    var(--list-depth) * 1rem + 0.75rem
+  );
+
+  @include width.stretch;
+
+  /* stylelint-disable no-descending-specificity -- nesting appears to be confusing stylelint */  
+  & > div {
+    align-items: first baseline;
+    display: flex;
+    gap: 0.5rem;
+
+    div {
+      flex-grow: 0;
+      flex-shrink: 0;
+    }
+  }
+  
+  .clip {
+    flex: 1 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .wrap {
+    flex: 1 1;
+    white-space: wrap;
+  }
+  
+  i.#{variables.$prefix}icon {
+    position: relative;
+    top: 0.2rem;
+  }
+  
+  div.left {
+    margin-right: auto;
+    overflow: hidden;
+  }
+  
+  div.right {
+    justify-content: flex-end;
+    overflow: visible;
+  }
+  
+  &:hover:not(:has(ul.#{variables.$prefix}list, ul-list), .disabled) {
+    background-color: var(--list-item-background-hover);
+  }
+
+  &:active:not(:has(ul.#{variables.$prefix}list), .disabled) {
+    background-color: var(--list-item-background-active);
+  }
+
+  &:focus-visible {
+    outline: var(--list-item-outline-focus);
+  }
+
+  &.-selected {
+    background-color: var(--list-item-background-selected);
+  }
+  
+  &.-disabled > * {
+    opacity: 0.5;
+  }
+}
+
+li.#{variables.$prefix}list-item {
+  overflow: visible;
+  
+  details summary {
+    align-items: center;
+    display: flex;
+    gap: 1rem;
+    
+    // Removes the default details marker
+    &::marker,
+    &::-webkit-details-marker {
+      display: none;
+    }
+    
+    // Provides the arrow as the details marker
+    &::after {
+      align-self: baseline;
+      content: 'arrow_right';
+      /* stylelint-disable-next-line font-family-no-missing-generic-family-keyword */
+      font-family: 'Material Symbols Filled';
+      font-size: 1rem;
+      font-style: normal;
+      font-weight: 400;
+    }
+  }
+  
+  details[open] > summary {
+    margin-bottom: 1px;
+    
+    // points the details arrow downward when it's open
+    &::after {
+      transform: rotate(90deg);
+    }
+  }
+}
+
+
+// This is a list item which contains a sub-list, and so has a details element with a list of list items.
+li.#{variables.$prefix}list-item:has(details) {
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}

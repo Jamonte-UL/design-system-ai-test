@@ -1,0 +1,59 @@
+@use '../variables/variables';
+@use '../mixins/width';
+
+ul-list-header .clip {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.#{variables.$prefix}list-header {
+  align-items: center;
+  background-color: var(--list-bg);
+  display: flex;
+  font-family: var(--list-title-font-family);
+  font-size:  1.125rem;
+  font-weight: bold;
+  gap: 1rem;
+  line-height: 1.5rem;
+  padding: 1rem 1rem 1rem 0.75rem;
+
+  @include width.stretch;
+
+  & > div {
+    align-items: first baseline;
+    display: flex;
+    gap: 0.5rem;
+
+    div {
+      flex-grow: 0;
+      flex-shrink: 0;
+    }
+  }
+
+  div.left {
+    margin-right: auto;
+    overflow: hidden;
+  }
+  
+  div.right {
+    justify-content: flex-end;
+    overflow: visible;
+  }
+  
+  .clip {
+    flex: 1 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+  .wrap {
+    flex: 1 1;
+    white-space: wrap;
+  }
+
+  &:has(+ ul.#{variables.$prefix}list details):has(div.right) {
+    padding-right: 3rem;
+  }
+}

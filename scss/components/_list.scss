@@ -1,0 +1,55 @@
+@use '../variables/variables';
+@use '../mixins/width';
+
+:root {
+  --list-depth: 0;
+}
+
+ul.#{variables.$prefix}list {
+  background-color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 1px; 
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  @include width.stretch;
+
+  &.celled {
+    background-color: var(--list-separator);
+    border: 1px solid var(--list-separator);
+  }
+
+  &.divided {
+    background-color: var(--list-separator);
+  }
+
+  &:has(details li.#{variables.$prefix}list-item) li.#{variables.$prefix}list-item:not(:has(details)) {
+    padding-right: 3rem;
+  }
+
+  & ul.#{variables.$prefix}list {
+    --list-depth: 1;
+
+    & ul.#{variables.$prefix}list {
+      --list-depth: 2;
+
+      & ul.#{variables.$prefix}list {
+        --list-depth: 3;
+
+        & ul.#{variables.$prefix}list {
+          --list-depth: 4;
+
+          & ul.#{variables.$prefix}list {
+            --list-depth: 5;
+
+            & ul.#{variables.$prefix}list {
+              --list-depth: 6;
+            }
+          }
+        }
+      }
+    }
+  }
+}

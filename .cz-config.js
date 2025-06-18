@@ -41,6 +41,7 @@ module.exports = {
     { name: 'textarea' },
     { name: 'toast' },
     { name: 'modal' },
+    { name: 'list' },
     { name: 'typography' }
   ],
 
