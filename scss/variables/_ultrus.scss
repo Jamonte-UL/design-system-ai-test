@@ -7,6 +7,8 @@
 @forward './ultrus/buttons';
 @forward './ultrus/chip';
 @forward './ultrus/fonts';
+@forward './ultrus/header';
+@forward './ultrus/switch';
 @forward './ultrus/list-item';
 @forward './ultrus/list';
 @forward './ultrus/lozenge';
@@ -16,28 +18,6 @@
 .ultrus {
   /* app */
   --app-font-family: 'Poppins', sans-serif;
-
-  /* header */
-  --apphead-font-family: 'Poppins', 'Arial', sans-serif;
-  --apphead-header-background: #{palette.$brand-ul-white};
-  --apphead-header-border-bottom: none;
-  --apphead-header-shadow: #{0 pxtorem(4) pxtorem(4) 0
-    palette.$ultrus-header-shadow};
-  --apphead-header-padding: 0 #{pxtorem(24)};
-  --apphead-header-padding-mobile: 0 #{pxtorem(8)};
-  --apphead-header-height: #{pxtorem(56)};
-  --apphead-logo: url('data:image/svg+xml;charset=utf-8;base64,PHN2ZyB3aWR0aD0iMTczIiBoZWlnaHQ9IjM1IiB2aWV3Qm94PSIwIDAgMTczIDM1IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPg0KPHBhdGggZD0iTTE2Ny40OTQgMC42MzUxODVWMS41MDY5NEgxNjYuMDJWNS41NjQzNUgxNjQuOTgzVjEuNTA2OTRIMTYzLjUwMlYwLjYzNTE4NUgxNjcuNDk4SDE2Ny40OTRaTTE3MS40MDMgMC42MzUxODVIMTcyLjg4NFY1LjU2NzU5SDE3MS45MjVWMi4yMzI4N0MxNzEuOTI1IDIuMTM1NjUgMTcxLjkyNSAyLjAwMjc4IDE3MS45MjggMS44Mjc3OFYxLjQyOTE3TDE3MC45OTQgNS41Njc1OUgxNjkuOTkzTDE2OS4wNjYgMS40MjkxN1YxLjgyNzc4QzE2OS4wNjYgMS45OTk1NCAxNjkuMDY5IDIuMTM1NjUgMTY5LjA2OSAyLjIzMjg3VjUuNTY3NTlIMTY4LjExVjAuNjM1MTg1SDE2OS42MTFMMTcwLjUwOCA0LjUxMTExTDE3MS40IDAuNjM1MTg1SDE3MS40MDNaTTAgMjIuMDM3VjAuNTczNjExSDYuNjcyNjlWMjIuMDM3QzYuNjcyNjkgMjYuMDk3NyA5LjMzMDA5IDI4LjkwMDkgMTMuMzk0IDI4LjkwMDlDMTcuNDU3OSAyOC45MDA5IDIwLjExMiAyNi4wOTc3IDIwLjExMiAyMi4wMzdWMC41NzM2MTFIMjYuNzg0N1YyMi4wMzdDMjYuNzg0NyAyOS44MjEzIDIxLjQ2NjcgMzQuOTkzNSAxMy4zOTQgMzQuOTkzNUM1LjMyMTMgMzQuOTkzNSAwIDI5LjgyMTMgMCAyMi4wMzdaTTMzLjExNzEgMC41NzM2MTFIMzkuNzg5OFYyOC40NjY3SDU1LjQwMzdWMzQuNDEzNEgzMy4xMTcxVjAuNTczNjExWk05MC4zNTgzIDYuMjMxOTRDOTMuNTUwNSA2LjIzMTk0IDk1LjYyNzggOC4xNjM0MyA5NS42Mjc4IDEwLjk2OTlDOTUuNjI3OCAxMy43NzY0IDkzLjU1MDUgMTUuNzU2NSA5MC4zMDk3IDE1Ljc1NjVIODQuNzk3Mkw3OC4xMjc4IDE1LjY5MTdWMzQuNDE2N0g4NC43OTcyVjIxLjM2NjJIODkuNjgxTDk2LjA2MiAzNC40MTY3SDEwMy4zMTJMOTYuMzAxOSAyMC4wNTY5Qzk5LjkyODIgMTguNjA4MyAxMDIuNDkyIDE1LjQ2NDggMTAyLjQ5MiAxMC45Njk5QzEwMi40OTIgNC45MjU5MyA5Ny44NTA5IDAuNTc2ODUyIDkwLjk4NyAwLjU3Njg1Mkg1MC43MjA4VjYuNTIzNjFINjAuODgwNlYzNC40MTY3SDY3LjYwMTlWNi4xOTk1NEw5MC4zNTgzIDYuMjM1MThWNi4yMzE5NFpNMTA3LjY5IDIyLjA0MDNWMC41NzY4NTJIMTE0LjM2M1YyMi4wNDAzQzExNC4zNjMgMjYuMTAwOSAxMTcuMDIgMjguOTA0MiAxMjEuMDg0IDI4LjkwNDJDMTI1LjE0OCAyOC45MDQyIDEyNy44MDIgMjYuMTAwOSAxMjcuODAyIDIyLjA0MDNWMC41NzY4NTJIMTM0LjQ3NVYyMi4wNDAzQzEzNC40NzUgMjkuODI0NSAxMjkuMTU2IDM0Ljk5NjggMTIxLjA4NCAzNC45OTY4QzExMy4wMTEgMzQuOTk2OCAxMDcuNjkzIDI5LjgyNDUgMTA3LjY5MyAyMi4wNDAzSDEwNy42OVpNMTM4Ljg5MiAyNC40MDkzSDE0Ni4wNDdDMTQ2LjQzMyAyNy40MDY5IDE0OC40MTYgMjkuMTQ3MiAxNTEuOTQ1IDI5LjE0NzJDMTU0LjI2NiAyOS4xNDcyIDE1Ni43ODEgMjcuOTM4NCAxNTYuNzgxIDI1LjMyOTZDMTU2Ljc4MSAyMy4wMDkzIDE1NS4yODMgMjEuNzUxOSAxNTEuNzU0IDIwLjY4ODlMMTQ3LjkzNyAxOS41Mjg3QzE0Mi41MjEgMTcuOTM0MyAxMzkuODE1IDE0LjU1MDkgMTM5LjgxNSA5Ljg2MTU3QzEzOS44MTUgMy45NjM0MyAxNDQuNjk5IDAgMTUwLjkzNCAwQzE1Ny43NSAwIDE2Mi44NzMgNC4zMDM3IDE2My4wMTkgOS43NjQzNUgxNTUuODYzQzE1NS41NzUgNy41ODk4MSAxNTMuNjQgNS44NDk1NCAxNTAuODg2IDUuODQ5NTRDMTQ4LjY2MyA1Ljg0OTU0IDE0Ni42NzkgNy4zNDY3NiAxNDYuNjc5IDkuNTczMTVDMTQ2LjY3OSAxMS42NTA1IDE0OC4yMjUgMTIuNzE2NyAxNTEuNTE0IDEzLjczMUwxNTQuOTQ2IDE0Ljc0NTRDMTYwLjk0MiAxNi41MzQzIDE2My42NDggMTkuOTY2MiAxNjMuNjQ4IDI1LjEzODRDMTYzLjY0OCAzMS4xODI0IDE1OC4zNzggMzUgMTUxLjkgMzVDMTQzLjk3MyAzNSAxMzkuMDg5IDMwLjY0NzcgMTM4Ljg5NSAyNC40MTI1TDEzOC44OTIgMjQuNDA5M1oiIGZpbGw9IiM1QjA0MjgiLz4NCjwvc3ZnPg==');
-  --apphead-logo-height: #{pxtorem(32)};
-  --apphead-logo-height-mobile: #{pxtorem(18)};
-  --apphead-logo-width-mobile: #{pxtorem(92.7)};
-  --apphead-logo-width: #{pxtorem(164.8)};
-  --apphead-appname-display: block;
-  --apphead-appname-color: #{palette.$neutral-neutral-gray-20};
-  --apphead-appname-font-weight: 500;
-  --apphead-appname-font-size: #{pxtorem(20)};
-  --apphead-button-color: #{palette.$neutral-neutral-gray-20};
-  --apphead-tab-nav-active-border: #{palette.$brand-ul-dark-red};
-  --apphead-button-active-state: #{palette.$neutral-neutral-gray-80};
 
   /* card */
   --card-border: #{pxtorem(1)} solid #{palette.$neutral-neutral-gray-50};

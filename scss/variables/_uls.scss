@@ -7,6 +7,8 @@
 @forward './uls/buttons';
 @forward './uls/chip';
 @forward './uls/fonts';
+@forward './uls/header';
+@forward './uls/switch';
 @forward './uls/list';
 @forward './uls/list-item';
 @forward './uls/lozenge';
@@ -73,28 +75,6 @@
   --brand-ul-dark-red: #{palette.$brand-ul-dark-red};
   --brand-ul-red: #{palette.$brand-ul-red};
   --brand-ul-white: #{palette.$brand-ul-white};
-
-  /* header */
-  --apphead-font-family: 'Poppins', 'Arial', sans-serif;
-  --apphead-header-background: #{palette.$brand-ul-white};
-  --apphead-header-border-bottom: 0.0625rem solid
-    #{palette.$neutral-neutral-gray-40};
-  --apphead-header-shadow: transparent;
-  --apphead-header-padding: 0 #{pxtorem(24)};
-  --apphead-header-padding-mobile: 0 #{pxtorem(8)};
-  --apphead-header-height: #{pxtorem(56)};
-  --apphead-logo: url('data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDQ4Ni44IDIwMCI+DQogICA8dGl0bGU+VUwgU29sdXRpb25zIExvZ288L3RpdGxlPg0KICAgPGxpbmVhckdyYWRpZW50IGlkPSJncmFkMSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIyNS45MyIgeTE9IjAiIHgyPSIyMTkuMDkiIHkyPSIwIj4NCiAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdHlsZT0ic3RvcC1jb2xvcjojQ0EwMTIzIj48L3N0b3A+DQogICAgIDxzdG9wIG9mZnNldD0iMC4xNSIgc3R5bGU9InN0b3AtY29sb3I6I0MxMDEyMyI+PC9zdG9wPg0KICAgICA8c3RvcCBvZmZzZXQ9IjAuNCIgc3R5bGU9InN0b3AtY29sb3I6I0E5MDIyNCI+PC9zdG9wPg0KICAgICA8c3RvcCBvZmZzZXQ9IjAuNzEiIHN0eWxlPSJzdG9wLWNvbG9yOiM4MTAzMjYiPjwvc3RvcD4NCiAgICAgPHN0b3Agb2Zmc2V0PSIwLjk3IiBzdHlsZT0ic3RvcC1jb2xvcjojNUIwNDI4Ij48L3N0b3A+DQogICA8L2xpbmVhckdyYWRpZW50Pg0KICAgPGxpbmVhckdyYWRpZW50IGlkPSJncmFkMiIgaHJlZj0iI2dyYWQxIiB4MT0iMTU3Ljg1ODIiIHkxPSI1Mi4yMzc4IiB4Mj0iMTYuMTI4MSIgeTI9IjE3MS4xNTc4Ij4NCiAgIDwvbGluZWFyR3JhZGllbnQ+DQogICA8Zz4NCiAgICAgPHBhdGggZmlsbD0idXJsKCNncmFkMSkiIGQ9Ik05NS41LDE3NWM0My41LDAsNzQuNS0zNSw3NC41LTc1cy0zMS41LTcwLTcwLTcwYy00LDAtOSwwLjUtMTEuNSwxYzQuNS0xLjUsMTItMiwxNi0yYzUxLDAsODEuNSw0MSw4MS41LDg1YzAsNTEuNS0zOC41LDg2LTg2LDg2QzQ1LDIwMCwwLDE1NSwwLDEwMGMwLTE5LjUsNi00NSwyNi41LTY3LjVjLTEzLDE4LTE2LjUsMzYtMTYuNSw1NEMxMCwxMzMsNDEuNSwxNzUsOTUuNSwxNzV6Ij48L3BhdGg+DQogICAgIDxwYXRoIGZpbGw9InVybCgjZ3JhZDIpIiBkPSJNMTA0LjUsMjVDNjEsMjUsMzAsNjAsMzAsMTAwczMxLjUsNzAsNzAsNzBjNCwwLDktMC41LDExLjUtMWMtNC41LDEuNS0xMiwyLTE2LDJjLTUxLDAtODEuNS00MS04MS41LTg1YzAtNTEuNSwzOC41LTg2LDg2LTg2YzU1LDAsMTAwLDQ1LDEwMCwxMDBjMCwxOS41LTYsNDUtMjYuNSw2Ny41YzEzLTE4LDE2LjUtMzYsMTYuNS01NEMxOTAsNjcsMTU4LjUsMjUsMTA0LjUsMjV6Ij48L3BhdGg+DQogICAgIDxwYXRoIGZpbGw9IiNDQTAxMjMiIGQ9Ik0yNDUuMSwxMjQuOGMtMTAsMC0xNS41LTYtMTYtMTUuNWg5LjVjMCw1LDIuNSw3LjUsNiw3LjVjMi41LDAsNS0xLDUtNC41cy0yLjUtNS41LTctOGwtMy41LTJjLTUtMi41LTktNi05LTEzYzAtOSw2LjUtMTMuNSwxNS0xMy41YzksMCwxNC41LDUuNSwxNC41LDE0LjVoLTkuNWMtMC41LTUtMi03LjUtNS41LTcuNWMtMywwLTQuNSwyLTQuNSw0LjVjMCwzLjUsMyw1LjUsNi41LDcuNWwzLDJjMy41LDIsMTAsNS41LDEwLDE0LjVDMjYwLjEsMTIwLjgsMjUyLjYsMTI0LjgsMjQ1LjEsMTI0Ljh6IE0yNzkuMSwxMjQuM2M4LjUsMCwxNS41LTYsMTUuNS0xOHMtNy0xOC0xNS41LTE4cy0xNS41LDYuNS0xNS41LDE4QzI2My42LDExOC40LDI3MC42LDEyNC44LDI3OS4xLDEyNC4zeiBNMjc5LjEsMTE2LjRjLTMuNSwwLTYtMy41LTYtMTBzMi41LTEwLDYtMTBzNiwzLjUsNiwxMFMyODMuMSwxMTYuNCwyNzkuMSwxMTYuNHogTTI5OS42LDEyNC4zaDkuNVY3NC45aC05LjVWMTI0LjN6IE0zNDQsMTIzLjh2LTM0aC05LjV2MjFjMCw0LTIsNi01LDZzLTUtMi01LTZWODkuM0gzMTV2MjMuNWMwLDcuNSw0LDEyLDEwLjUsMTJjNC41LDAsNy0yLDguNS00LjVoMC41bDEsMy41SDM0NHogTTM4Mi41LDg0LjljMywwLDUuNS0yLjUsNS41LTUuNXMtMi41LTUuNS01LjUtNS41Yy0zLjUsMC02LDIuNS02LDUuNVMzNzkuNSw4NC45LDM4Mi41LDg0Ljl6IE0zNzcuNSwxMjMuOGg5LjVWODkuM2gtOS41VjEyMy44eiBNNDA3LjksMTI0LjNjOC41LDAsMTUuNS02LDE1LjUtMThzLTctMTgtMTUuNS0xOHMtMTUuNSw2LjUtMTUuNSwxOEMzOTIuNCwxMTguNCwzOTkuNCwxMjQuMyw0MDcuOSwxMjQuM3ogTTQwNy45LDExNi40Yy0zLjUsMC02LTMuNS02LTEwczIuNS0xMCw2LTEwczYsMy41LDYsMTBTNDExLjQsMTE2LjQsNDA3LjksMTE2LjR6TTQ3NC4zLDEyMy44YzYuNSwwLDEyLjUtMywxMi41LTEwcy01LTkuNS05LjUtMTFsLTIuNS0xYy0yLjUtMS00LjUtMi00LjUtNHMxLTMsMy0zYzIuNSwwLDQsMS41LDQsNGg5YzAtNi00LjUtMTAuNS0xMi41LTEwLjVjLTcsMC0xMi41LDMuNS0xMi41LDEwLjVjMCw2LjUsNSw4LjUsOSwxMGwyLjUsMWMzLDEsNSwyLDUsNC41YzAsMi0xLjUsMy0zLjUsM2MtMi41LDAtNC0xLTQuNS00LjVoLTlDNDYxLjQsMTIwLjMsNDY1LjgsMTI0LjMsNDc0LjMsMTIzLjh6IE0zNjQuNSwxMjQuM2MyLDAsNC41LDAsNi0wLjV2LTdjLTEsMC41LTIsMC41LTMsMC41Yy0zLDAtNC0yLTQtNFY5Ni44aDguNXYtNy41aC04LjV2LTlIMzU1djRjMCwzLjUtMS41LDUtNSw1aC0xLjV2Ny41aDZ2MThDMzU0LjUsMTIwLjMsMzU3LjUsMTI0LjgsMzY0LjUsMTI0LjN6IE00MjcuOSw4OS40djM0LjVoOS41di0yMWMwLTQuNSwyLTYuNSw1LTYuNXM1LDIsNSw2djIxLjVoOS41di0yMy41YzAtNy41LTQtMTItMTAuNS0xMmMtNC41LDAtNywyLTguNSw0LjVoLTAuNWwtMS0zLjVINDI3Ljl6IE01Ni42LDUyLjV2NTAuMWMwLDE0LjIsOCwyMC44LDIxLjgsMjAuOGMxNi42LDAsMjEuOC05LDIxLjgtMjAuOFY1Mi41SDg0djUxLjhjMCwyLjktMS4zLDYuNi01LjUsNi42Yy00LjYsMC01LjYtMi45LTUuNi02LjJWNTIuNUg1Ni42IE0xMDYuNiwxNDYuOFY3Ny41aDE2LjJ2NTUuNGgxOS44djEzLjlMMTA2LjYsMTQ2LjgiPjwvcGF0aD4NCiAgIDwvZz4NCiAgIDwvc3ZnPg==');
-  --apphead-logo-height: #{pxtorem(32.01)};
-  --apphead-logo-height-mobile: #{pxtorem(24)};
-  --apphead-logo-width-mobile: #{pxtorem(58.39)};
-  --apphead-logo-width: #{pxtorem(77.88)};
-  --apphead-appname-display: block;
-  --apphead-appname-color: #{palette.$brand-ul-red};
-  --apphead-appname-font-weight: 500;
-  --apphead-appname-font-size: #{pxtorem(20)};
-  --apphead-button-color: #{palette.$neutral-neutral-gray-20};
-  --apphead-tab-nav-active-border: #{palette.$brand-ul-red};
-  --apphead-button-active-state: #{palette.$brand-ul-white};
 
   /* card */
   --card-border: #{pxtorem(1)} solid #{palette.$neutral-neutral-gray-50};
