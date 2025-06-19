@@ -1,5 +1,17 @@
 # Changelog
 
+## [3.12.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.11.1...design-system-v3.12.0) (2025-06-19)
+
+
+### Features
+
+* **list:** Added list, list-item and list-header components ([#176](https://github.com/Underwriters-Labs/design-system/issues/176)) ([805184e](https://github.com/Underwriters-Labs/design-system/commit/805184e52c35d5431ed040136fd9672984a58606))
+
+
+### Bug Fixes
+
+* **header:** Updated app-header colour of app name ([#174](https://github.com/Underwriters-Labs/design-system/issues/174)) ([ad8c3ec](https://github.com/Underwriters-Labs/design-system/commit/ad8c3ec562f5f0ef6d5c0c854930afcf19306231))
+
 ## [3.11.1](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.11.0...design-system-v3.11.1) (2025-05-19)
 
 
