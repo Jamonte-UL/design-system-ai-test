@@ -1,0 +1,11 @@
+@use '../palette';
+
+:root,
+.uls {
+  --icon-info-color: #0C7489;
+  --icon-warning-color: #FFA700;
+  --icon-critical-color: #E12D33;
+  --icon-success-color: #238424;
+  --icon-default-color: #000000;
+  --icon-disabled-color: #00000080;
+}

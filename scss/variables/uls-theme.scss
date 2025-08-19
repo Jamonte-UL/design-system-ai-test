@@ -397,4 +397,11 @@
   --input-btn-primary-border: none;
   --input-btn-secondary-border: #{pxtorem(1)} solid #{palette.$brand-ul-black};
   --input-btn-alternative-border: #{pxtorem(1)} solid #{palette.$brand-ul-black};
+
+  /* icon */
+  --icon-info-color: #{palette.$master-info-info-teal};
+  --icon-warning-color: #{palette.$master-warning-warning-orange};
+  --icon-critical-color: #{palette.$master-danger-danger-red};
+  --icon-success-color: #{palette.$master-success-success-green};
+  --icon-default-color: #{palette.$master-transparent-black};
 }

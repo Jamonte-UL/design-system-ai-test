@@ -1,6 +1,11 @@
 
 export interface IconProps {
   /**
+   * Theme selection
+   * 
+   */
+  theme: string;
+  /**
    * Is this the principal call to action on the page?
    */
   commonIcon: string;

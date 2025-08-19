@@ -340,4 +340,11 @@
   --input-btn-secondary-border: #{pxtorem(1)} solid
     #{palette.$ultrus-secondary-hover};
   --input-btn-alternative-border: none;
+
+  /* icon */
+  --icon-info-color: #{palette.$ultrus-steel-blue};
+  --icon-warning-color: #{palette.$ultrus-orange};
+  --icon-critical-color: #{palette.$ultrus-critical-ul-bright-red};
+  --icon-success-color: #{palette.$ultrus-moss};
+  --icon-default-color: #{palette.$master-transparent-black};
 }

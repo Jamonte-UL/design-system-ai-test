@@ -13,12 +13,12 @@
 }
 
 $icon-themes: (
-  danger: variables.$danger,
-  warning: variables.$warning,
-  success: variables.$success,
-  info: variables.$info,
-  inactive: variables.$secondary-hover,
-  default: variables.$ul-black,
+  danger: var(--icon-critical-color),
+  warning: var(--icon-warning-color),
+  success: var(--icon-success-color),
+  info: var(--icon-info-color),
+  inactive: var(--icon-disabled-color),
+  default: var(--icon-default-color),
 );
 $icon-sizes: (
   extra-small: pxtorem(8),
