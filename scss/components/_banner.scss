@@ -47,7 +47,7 @@ $banner-colors: (
       color: map.get($color, 'iconColor');
 
       svg,
-      i {
+      i.#{variables.$prefix}icon {
         color: map.get($color, 'iconColor');
       }
     }
@@ -58,6 +58,7 @@ $banner-colors: (
   }
 
   &__action {
+    cursor: pointer;
     padding: 0 pxtorem(16);
     text-decoration: underline;
   }
@@ -65,6 +66,9 @@ $banner-colors: (
   &__action-group {
     align-items: center;
     display: flex;
+    i.#{variables.$prefix}icon {
+      cursor: pointer;
+    }
   }
 }
 
