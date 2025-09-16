@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.13.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.12.0...design-system-v3.13.0) (2025-09-16)
+
+
+### Features
+
+* **sidebar-nav:** Added sidebar navigation component ([#197](https://github.com/Underwriters-Labs/design-system/issues/197)) ([ae5ea67](https://github.com/Underwriters-Labs/design-system/commit/ae5ea67e7ed603a116193efefb588c7a6ecb3075))
+
+
+### Bug Fixes
+
+* **banner:** cursor for action and close is now a pointer ([8abe6f1](https://github.com/Underwriters-Labs/design-system/commit/8abe6f118a44738bb022b60ef2d211d9142307b4))
+* **icon:** colour variants now correctly reference themes ([3a80cd1](https://github.com/Underwriters-Labs/design-system/commit/3a80cd1f4c257f11d7cbdf4dfd34b4b695312b45))
+
 ## [3.12.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.11.1...design-system-v3.12.0) (2025-06-19)
 
 
