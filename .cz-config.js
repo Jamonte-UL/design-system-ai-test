@@ -42,7 +42,8 @@ module.exports = {
     { name: 'toast' },
     { name: 'modal' },
     { name: 'list' },
-    { name: 'typography' }
+    { name: 'typography' },
+    { name: 'sidebar-nav' }
   ],
 
   appendBranchNameToCommitMessage: false,

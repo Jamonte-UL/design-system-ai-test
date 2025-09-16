@@ -1,10 +1,31 @@
 @use '../palette';
 
+
 .ultrus {
-  --list-item-background-default: #{palette.$brand-ul-white};
   --list-item-background-hover: #{palette.$neutral-neutral-gray-80};
   --list-item-background-active: #{palette.$neutral-neutral-gray-50};
   --list-item-background-selected: #{palette.$ultrus-steel-blue-light};
-  --list-item-outline-default: none;
-  --list-item-outline-focus: 1px solid #{palette.$ultrus-sky-blue};
+  --list-item-background-selected-hover: #{palette.$ultrus-steel-blue-light-tinted};
+  --list-item-background-selected-active: #{palette.$ultrus-steel-blue-light-tinted-dark};
+
+  --list-item-border-width: 0;
+  
+  --list-item-border-color-default: transparent;
+  --list-item-border-color-hover: transparent;
+  --list-item-border-color-active: transparent;
+  --list-item-border-color-selected: transparent;
+
+  --list-item-outline-width: 1px;
+  --list-item-outline-default-color: transparent;
+  --list-item-outline-focus-color: #{palette.$ultrus-sky-blue};
+
+  --list-item-padding-top: 0.25rem;
+  --list-item-padding-bottom: 0.25rem;
+  --list-item-padding-left: 0.75rem;
+  --list-item-padding-right: 0.75rem;
+  --list-item-indent-increment: 1rem;
+
+  --list-item-expand-gutter: 3rem;
+  --list-item-inter-gap: 0.5rem;
+  --list-item-intra-gap: 0.5rem;
 }

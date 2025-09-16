@@ -1,5 +1,0 @@
-Make sure any theme differences between ULS and ULTRUS are in variables
-
-Make sure the pointer is set appropriately for the various list items
-
-Delete this TODO file!

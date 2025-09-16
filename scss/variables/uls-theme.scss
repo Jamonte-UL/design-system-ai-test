@@ -2,6 +2,9 @@
 @use './palette';
 @use '../functions/px-to-rem' as *;
 @use './uls/header';
+@use './uls/list';
+@use './uls/list-header';
+@use './uls/list-item';
 
 :root,
 .uls {

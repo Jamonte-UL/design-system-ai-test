@@ -1,49 +1,30 @@
 @use '../variables/variables';
 @use '../mixins/width';
+@use './_list-item.wc';
 
-ul-list-item .clip {
-  flex: 1 1;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-ul-list-item .wrap {
-  flex: 1 1;
-  white-space: wrap;
-}
-
-ul-list-item ul-icon {
-  position: relative;
-  top: 0.2rem;
-}
-
+// Base layout for list item, both leaf items and sublist headers
 li.#{variables.$prefix}list-item,
 li.#{variables.$prefix}list-item details summary {
-  background-color: var(--list-item-background-default);
+  background-color: var(--list-background);
   box-sizing: border-box;
-  column-gap: 0.5rem;
+  column-gap: var(--list-item-inter-gap);
   display: flex;
-  outline: var(--list-item-outline-default);
-  overflow: hidden;
-  padding: 0.25rem 1rem 0.25rem calc(
-    var(--list-depth) * 1rem + 0.75rem
-  );
+  flex-direction: row;
+
+  // removes outline from focussed items, specificity is higher than :hover
+  outline: none;
+  padding: 0;
+  position: relative;
 
   @include width.stretch;
 
   /* stylelint-disable no-descending-specificity -- nesting appears to be confusing stylelint */  
-  & > div {
+  & > .left, .right {
     align-items: first baseline;
     display: flex;
-    gap: 0.5rem;
-
-    div {
-      flex-grow: 0;
-      flex-shrink: 0;
-    }
+    gap: var(--list-item-intra-gap);
   }
-  
+
   .clip {
     flex: 1 1;
     overflow: hidden;
@@ -55,50 +36,138 @@ li.#{variables.$prefix}list-item details summary {
     flex: 1 1;
     white-space: wrap;
   }
-  
+
   i.#{variables.$prefix}icon {
     position: relative;
     top: 0.2rem;
   }
-  
-  div.left {
-    margin-right: auto;
+
+  .left {
+    @include width.stretch;
+
     overflow: hidden;
+    padding: var(--list-item-padding-top)
+             0
+             var(--list-item-padding-bottom)
+             calc(var(--list-depth) * var(--list-item-indent-increment) + var(--list-item-padding-left));
   }
-  
-  div.right {
+
+  .right {
     justify-content: flex-end;
     overflow: visible;
+    padding: var(--list-item-padding-top)
+             var(--list-item-padding-right)
+             var(--list-item-padding-top)
+             0;
   }
   
-  &:hover:not(:has(ul.#{variables.$prefix}list, ul-list), .disabled) {
-    background-color: var(--list-item-background-hover);
+  &:not(:has(ul.#{variables.$prefix}list, ul-list)).-disabled > * {
+    opacity: 0.5;
   }
 
-  &:active:not(:has(ul.#{variables.$prefix}list), .disabled) {
-    background-color: var(--list-item-background-active);
-  }
-
-  &:focus-visible {
-    outline: var(--list-item-outline-focus);
-  }
-
-  &.-selected {
-    background-color: var(--list-item-background-selected);
-  }
-  
-  &.-disabled > * {
+  &.-disabled > details > summary {
     opacity: 0.5;
   }
 }
 
+li.#{variables.$prefix}list-item:not(:has(ul.#{variables.$prefix}list, ul-list)) {
+  align-items: center;
+}
+
+// Item state styles
 li.#{variables.$prefix}list-item {
   overflow: visible;
-  
-  details summary {
+
+  // State indicator precedence from highest to lowest
+  // active
+  // selected
+  // hover
+  // default
+  // NB: focus is indicated regardless of other states.
+
+  // ::before is being used as the container for applying both the borders
+  // and the outline. This makes sure the outline appears around the whole of
+  // the list item, and includes the border inside it.
+
+  // default state of the list item, including no focus
+  &::before,
+  & > details > summary::before {
+    bottom: 0;
+    content: '';
+    left: 0;
+    outline-color: var(--list-item-outline-default-color);
+    outline-style: solid;
+    outline-width: var(--list-item-outline-width);
+    pointer-events: none;
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+
+  // default borders (background set above)
+  &:not(:has(ul.#{variables.$prefix}list, ul-list)),
+  & > details > summary {
+    &::before {
+      border-color: var(--list-item-border-color-default);
+      border-style: solid;
+      border-width: var(--list-item-border-width);
+    }
+  }
+
+  // hover borders and background
+  &:not(:has(ul.#{variables.$prefix}list, ul-list)):not(.-disabled):hover,
+  & > details > summary:hover {
+    background-color: var(--list-item-background-hover);
+
+    &::before {
+      border-color: var(--list-item-border-color-hover);
+    }
+  }
+
+  // active borders and background
+  &:not(:has(ul.#{variables.$prefix}list, ul-list)):not(.-disabled):active,
+  & > details > summary:active {
+    background-color: var(--list-item-background-active);
+    border-color: var(--list-item-border-color-active);
+  }
+
+  // selected borders width and background colour (higher precedence than hover/active)
+  &:not(:has(ul.#{variables.$prefix}list, ul-list)):not(.-disabled).-selected,
+  &.-selected > details > summary {
+    background-color: var(--list-item-background-selected);
+
+    &::before {
+      border-color: var(--list-item-border-color-selected);
+    }
+  }
+
+  // selected border colour (higher precedence that hover/active)
+  &:not(:has(ul.#{variables.$prefix}list, ul-list)):not(.-disabled).-selected:hover,
+  &.-selected > details > summary:hover {
+    background-color: var(--list-item-background-selected-hover);
+  }
+
+  // selected border colour (higher precedence that hover/active)
+  &:not(:has(ul.#{variables.$prefix}list, ul-list)):not(.-disabled).-selected:active,
+  &.-selected > details > summary:active {
+        background-color: var(--list-item-background-selected-active);
+  }
+}
+
+// Layout of sublist headers
+li.#{variables.$prefix}list-item {
+  details > summary {
     align-items: center;
+    column-gap: 0;
     display: flex;
-    gap: 1rem;
+    
+    .left {
+      padding-right: var(--list-item-inter-gap);
+    }
+    
+    .right {
+      padding-right: 0;
+    }
     
     // Removes the default details marker
     &::marker,
@@ -108,13 +177,19 @@ li.#{variables.$prefix}list-item {
     
     // Provides the arrow as the details marker
     &::after {
-      align-self: baseline;
       content: 'arrow_right';
+      flex-grow: 0;
+      flex-shrink: 0;
       /* stylelint-disable-next-line font-family-no-missing-generic-family-keyword */
       font-family: 'Material Symbols Filled';
       font-size: 1rem;
       font-style: normal;
       font-weight: 400;
+      height: 1.5rem;
+      margin: 0 calc((var(--list-item-expand-gutter) - 1.5rem) / 2);
+      text-align: center;
+      width: 1.5rem;
+      z-index: 1;
     }
   }
   
@@ -128,11 +203,62 @@ li.#{variables.$prefix}list-item {
   }
 }
 
-
 // This is a list item which contains a sub-list, and so has a details element with a list of list items.
 li.#{variables.$prefix}list-item:has(details) {
   background-color: transparent;
-  display: flex;
   flex-direction: column;
-  padding: 0;
+}
+
+// if the list has one or more sublists, then it needs the expansion gutter
+ul.#{variables.$prefix}list:has(details li.#{variables.$prefix}list-item) li.#{variables.$prefix}list-item:not(:has(details)) {
+  padding-right: calc(var(--list-item-expand-gutter) - var(--list-item-padding-right));
+}
+
+// focus presentation logic
+li.#{variables.$prefix}list-item {
+  position: relative;
+
+  // focus outline for li.ul-list-item when it does not contain an <a>
+  // NB: in this case you need tabindex='0' on the li.ul-list-item.
+  &:focus-visible:not(:has(details))::before {
+    border-width: var(--list-item-border-width);
+    left: var(--list-item-outline-inset);
+    outline-color: var(--list-item-outline-focus-color);
+    right: var(--list-item-outline-inset);
+  }
+
+  &:focus-visible > details > summary::before {
+    outline-color: var(--list-item-outline-focus-color);
+  }
+
+  // focus for the list item when a contained <a> element has focus
+  // in this case the li.ul-list-item should not have a tabindex on it.
+  &:has(> a:focus-visible)::before {
+    left: var(--list-item-outline-inset);
+    outline-color: var(--list-item-outline-focus-color);
+    right: var(--list-item-outline-inset);
+    top: 0;
+  }
+
+  // focus outline for the expansion control, when it has focus
+  // in other words when the <summary> has focus
+  & > details > summary:focus-visible::after {
+    outline-color: var(--list-item-outline-focus-color);
+    outline-style: solid;
+    outline-width: var(--list-item-outline-width);
+  }
+
+  // focus outline for <summary> element itself, when the contained
+  // <a> has focus
+  // NB The <summary> gets focus first, before the contained <a> which
+  // is the opposite of what we want, so give the <a> tabindex='1' to correct this.
+  & > details > summary:has(> a:focus-visible)::before {
+    left: var(--list-item-outline-inset);
+    outline-color: var(--list-item-outline-focus-color);
+    right: var(--list-item-outline-inset);
+  }
+
+  & a:focus-visible {
+    outline: none;
+  }
 }

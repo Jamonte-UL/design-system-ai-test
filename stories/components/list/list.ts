@@ -38,4 +38,9 @@ export interface ListProps {
    * Disabled
    */
   disabled: string[];
+
+  /**
+   * Selection mode: false for no selection, true for leaf items only, 'branch' for any item
+   */
+  selectable: 'branch' | boolean;
 }

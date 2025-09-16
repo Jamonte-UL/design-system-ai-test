@@ -9,27 +9,29 @@ import {
   storyElement
 } from '../../common/utils/storybook.utils';
 
-const items: any = [
-  { leftIcon: 'settings', label: 'Settings', badge: 2 },
-  {
-    leftIcon: 'save',
-    label:
-      'Backup all data ready for export via CSV file (backup-01-01-2025.csv)',
-    badge: 1
-  },
-  { leftIcon: 'shopping_cart', label: 'Purchases', badge: 3 },
-  { leftIcon: 'bookmark', label: 'Bookmarks', badge: null },
-  { leftIcon: 'person', label: 'Personal details', badge: null },
-  { leftIcon: 'account_circle', label: 'Account', badge: 1 },
-  { leftIcon: 'apps', label: 'Applications', badge: 1 },
-  { leftIcon: 'description', label: 'Document', badge: 1 },
-  { leftIcon: 'folder', label: 'Folder', badge: 1 },
-  { leftIcon: 'question_answer', label: 'Q&A', badge: 1 },
-  { leftIcon: 'favorite', label: 'Favourites', badge: 1 },
-  { leftIcon: 'home', label: 'Home', badge: 1 },
-  { leftIcon: 'notifications', label: 'Notifications', badge: 1 },
-  { leftIcon: 'search', label: 'Search', badge: null }
-];
+const items: any =
+  // prettier-ignore
+  [
+    { leftIcon: 'settings', label: 'Settings', badge: 2 },  
+    { leftIcon: 'save', label: 'Backup all data ready for export via CSV file (backup-01-01-2025.csv)', badge: 1 },
+    { leftIcon: 'person', label: 'Sub list1, depth 1', badge: 1 },
+    { leftIcon: 'shopping_cart', label: 'Purchases', badge: 3 },
+    { leftIcon: 'bookmark', label: 'Bookmarks', badge: null },
+    { leftIcon: 'person', label: 'Sub list2, depth 2', badge: 2 },
+    { leftIcon: 'person', label: 'Personal details', badge: null },
+    { leftIcon: 'account_circle', label: 'Account', badge: 1 },
+    { leftIcon: 'person', label: 'Sub list3, depth 3', badge: 3 },
+    { leftIcon: 'apps', label: 'Applications', badge: 1 },
+    { leftIcon: 'description', label: 'Document', badge: 1 },
+    { leftIcon: 'person', label: 'Sub list4, depth 4', badge: 4 },
+    { leftIcon: 'folder', label: 'Folder', badge: 1 },
+    { leftIcon: 'question_answer', label: 'Q&A', badge: 1 },
+    { leftIcon: 'person', label: 'Sub list5, depth 5', badge: 5 },
+    { leftIcon: 'favorite', label: 'Favourites', badge: null },
+    { leftIcon: 'home', label: 'Home', badge: 1 },
+    { leftIcon: 'notifications', label: 'Notifications', badge: 1 },
+    { leftIcon: 'search', label: 'Search', badge: null },
+  ];
 
 for (let i = 0; i < items.length; i++) {
   items[i].index = i;
@@ -75,7 +77,9 @@ function createListItems(args, itemCount) {
     if (args.disabled && args.disabled.includes(item.index.toString())) {
       flags += ' -disabled';
     } else {
-      tabIndex = ` tabindex='0'`;
+      if (args.selectable !== false) {
+        tabIndex = ` tabindex='0'`;
+      }
     }
 
     output += clearConditionals(`
@@ -97,17 +101,25 @@ function createListItems(args, itemCount) {
 
 function createSubList(args, itemCount, depth) {
   if (args.depth <= depth) return '<<<--->>>\n';
+  const item = itemIterator.next().value as any;
+
+  let tabIndex = args.selectable === 'branch' ? ' tabindex="0"' : '';
+
+  let flags =
+    args.selected && args.selected.includes(item.index.toString())
+      ? ' -selected'
+      : '';
 
   return dedent(`
-    <li class='ul-list-item'>
+    <li class='ul-list-item${flags}' ${tabIndex}>
       <details open>
         <summary tabindex='0'>
           <div class='left'>
             <i class="ul-icon -small ">person</i>
-            <span class='${args.overflow}'>Sub list, depth ${depth + 1}</span>
+            <span class='${args.overflow}'>${item.label}</span>
           </div>
           <div class='right'>
-            <span class="ul-badge" role="status" aria-live="off">3</span>
+            <span class="ul-badge" role="status" aria-live="off">${item.badge}</span>
           </div>
         </summary>
         <ul class='ul-list'>
@@ -126,11 +138,11 @@ function template(args) {
   const style = args.style ? ` ${args.style}` : '';
 
   return clearConditionals(`
-    ${conditional(args.showHeader, indent(createListHeader(args), 6))}
+    ${conditional(args.showHeader, indent(createListHeader(args), 4))}
     <ul class='ul-list${style}'>
-      ${indent(createListItems(args, 2), 8)}
-      ${indent(createSubList(args, 2, 0), 8)}
-      ${indent(createListItems(args, 2), 8)}
+      ${indent(createListItems(args, 2), 6)}
+      ${indent(createSubList(args, 2, 0), 6)}
+      ${indent(createListItems(args, 2), 6)}
     </ul>`);
 }
 
@@ -187,6 +199,18 @@ const meta = {
       },
       options: ['wrap', 'clip']
     },
+    selectable: {
+      name: 'Selection mode',
+      control: {
+        type: 'inline-radio',
+        labels: {
+          false: 'No selection',
+          true: 'Leaves only',
+          branch: 'Any item'
+        }
+      },
+      options: [false, true, 'branch']
+    },
     selected: {
       name: 'Selected',
       control: {
@@ -213,6 +237,7 @@ const meta = {
     style: 'celled',
     depth: 2,
     overflow: 'clip',
+    selectable: true,
     selected: [],
     disabled: []
   }

@@ -1,5 +1,6 @@
+@use '../palette';
+
 .ultrus {
-  --list-bg: #fff;
-  --list-separator: #d3d3d3;
-  --list-title-font-family: "Poppins";
+  --list-background: #{palette.$brand-ul-white};
+  --list-separator: #{palette.$neutral-neutral-gray-50};
 }

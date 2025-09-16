@@ -9,21 +9,24 @@ ul-list-header .clip {
 
 .#{variables.$prefix}list-header {
   align-items: center;
-  background-color: var(--list-bg);
+  background-color: var(--list-background);
+  border-color: transparent;
+  border-style: solid;
+  border-width: var(--list-item-border-width);
   display: flex;
   font-family: var(--list-title-font-family);
-  font-size:  1.125rem;
-  font-weight: bold;
-  gap: 1rem;
+  font-size: var(--list-title-font-size);
+  font-weight: var(--list-title-font-weight);
+  gap: var(--list-item-inter-gap);
   line-height: 1.5rem;
-  padding: 1rem 1rem 1rem 0.75rem;
+  padding: 1rem var(--list-item-padding-right) 1rem var(--list-item-padding-left);
 
   @include width.stretch;
 
   & > div {
     align-items: first baseline;
     display: flex;
-    gap: 0.5rem;
+    gap: var(--list-item-inter-gap);
 
     div {
       flex-grow: 0;
@@ -53,7 +56,7 @@ ul-list-header .clip {
     white-space: wrap;
   }
 
-  &:has(+ ul.#{variables.$prefix}list details):has(div.right) {
-    padding-right: 3rem;
+  &:has(+ ul.#{variables.$prefix}list details):has(.right) {
+    padding-right: var(--list-item-expand-gutter);
   }
 }

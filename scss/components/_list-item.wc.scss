@@ -1,0 +1,17 @@
+ul-list-item .clip {
+  flex: 1 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+ul-list-item .wrap {
+  flex: 1 1;
+  white-space: wrap;
+}
+
+ul-list-item ul-icon {
+  position: relative;
+  top: 0.2rem;
+}
+
