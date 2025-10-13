@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.14.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.13.0...design-system-v3.14.0) (2025-10-13)
+
+
+### Features
+
+* **themes:** add variable defaults ([#203](https://github.com/Underwriters-Labs/design-system/issues/203)) ([c5f035e](https://github.com/Underwriters-Labs/design-system/commit/c5f035e9f21a6c5eb8c3bfcf7719d3b456bedf7f))
+
 ## [3.13.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.12.0...design-system-v3.13.0) (2025-09-16)
 
 
