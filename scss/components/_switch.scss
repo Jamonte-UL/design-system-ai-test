@@ -73,12 +73,18 @@ $spinner-sizes: (
     width: pxtorem(60);
 
     &:checked {
-      background: var(--switch-active-color);
+      background: var(
+        --switch-active-color,
+        #{palette.$master-success-success-green}
+      );
     }
 
     &:hover {
       &:not(:focus) {
-        background: var(--switch-active-hover-color);
+        background: var(
+          --switch-active-hover-color,
+          #{palette.$master-success-success-green-hover}
+        );
 
         &:not(:checked) {
           background: palette.$master-transparent-black;
@@ -87,7 +93,11 @@ $spinner-sizes: (
     }
 
     &:focus {
-      outline: pxtorem(2) solid var(--switch-focus-outline-color);
+      outline: pxtorem(2) solid
+        var(
+          --switch-focus-outline-color,
+          #{palette.$master-primary-primary-blue-focus}
+        );
       outline-offset: pxtorem(2);
     }
 

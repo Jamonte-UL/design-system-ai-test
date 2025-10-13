@@ -17,7 +17,7 @@ $tabs-sizes: (
 );
 
 .#{variables.$prefix}tabs {
-  font-family: var(--app-font-family);
+  font-family: var(--app-font-family, 'Open Sans', sans-serif);
   font-weight: 400;
 
   &__group {
@@ -44,7 +44,7 @@ $tabs-sizes: (
 
       &.-active {
         background: variables.$ul-white;
-        border-top: pxtorem(3) solid var(--apphead-tab-nav-active-border);
+  border-top: pxtorem(3) solid var(--apphead-tab-nav-active-border, #{palette.$brand-ul-red});
         font-weight: 600;
         margin-top: pxtorem(-4);
       }

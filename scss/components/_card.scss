@@ -3,10 +3,13 @@
 
 .#{variables.$prefix}card {
   background-color: palette.$brand-ul-white;
-  border: var(--card-border);
-  border-radius: var(--card-border-radius);
-  box-shadow: var(--card-drop-shadow);
-  font-family: var(--app-font-family);
+  border: var(
+    --card-border,
+    #{pxtorem(1)} solid #{palette.$neutral-neutral-gray-50}
+  );
+  border-radius: var(--card-border-radius, none);
+  box-shadow: var(--card-drop-shadow, none);
+  font-family: var(--app-font-family, 'Open Sans', sans-serif);
   height: 100%;
   width: 100%;
 }

@@ -5,58 +5,58 @@
 
 $lozenge-colors: (
   'secondary': (
-    'background': var(--lozenge-secondary),
-    'border': var(--lozenge-secondary-border),
+    'background': var(--lozenge-secondary, #{palette.$neutral-neutral-gray-70}),
+    'border': var(--lozenge-secondary-border, #{pxtorem(1)} solid #{palette.$neutral-neutral-gray-50}),
     'color': palette.$neutral-neutral-gray-20,
     'isLightMode': false,
     'haveDefaultBorder': true
   ),
   'warning': (
-    'background': var(--lozenge-warning),
+    'background': var(--lozenge-warning, #{palette.$master-warning-warning-orange-light-1}),
     'color': palette.$neutral-neutral-gray-20,
     'isLightMode': true,
-    'background-light': var(--lozenge-warning-light),
-    'border-light': var(--lozenge-warning-light-border),
+  'background-light': var(--lozenge-warning-light, #{palette.$master-warning-warning-orange-light-2}),
+  'border-light': var(--lozenge-warning-light-border, #{pxtorem(1)} solid #{palette.$master-warning-warning-orange}),
     'color-light': palette.$neutral-neutral-gray-20,
     'haveDefaultBorder': false
   ),
   'danger': (
-    'background': var(--lozenge-danger),
+    'background': var(--lozenge-danger, #{palette.$master-danger-danger-red-disabled}),
     'color': palette.$brand-ul-white,
     'isLightMode': true,
-    'background-light': var(--lozenge-danger-light),
-    'border-light': var(--lozenge-danger-light-border),
-    'color-light': var(--lozenge-danger-light-color),
+  'background-light': var(--lozenge-danger-light, #{palette.$ultrus-critical-ul-bright-red-light}),
+  'border-light': var(--lozenge-danger-light-border, #{pxtorem(1)} solid #{palette.$master-danger-danger-red-disabled}),
+  'color-light': var(--lozenge-danger-light-color, #{palette.$master-danger-danger-red-hover}),
     'haveDefaultBorder': false
   ),
   'success': (
-    'background': var(--lozenge-success),
+    'background': var(--lozenge-success, #{palette.$master-success-success-green}),
     'color': palette.$brand-ul-white,
     'isLightMode': true,
-    'background-light': var(--lozenge-success-light),
-    'border-light': var(--lozenge-success-light-border),
-    'color-light': var(--lozenge-success-light-color),
+  'background-light': var(--lozenge-success-light, #{palette.$master-success-success-green-light-2}),
+  'border-light': var(--lozenge-success-light-border, #{pxtorem(1)} solid #{palette.$master-success-success-green-hover}),
+  'color-light': var(--lozenge-success-light-color, #{palette.$master-success-success-green-hover}),
     'haveDefaultBorder': false
   ),
   'info': (
-    'background': var(--lozenge-info),
+    'background': var(--lozenge-info, #{palette.$master-info-info-teal}),
     'color': palette.$brand-ul-white,
     'isLightMode': true,
-    'background-light': var(--lozenge-info-light),
-    'border-light': var(--lozenge-info-light-border),
-    'color-light': var(--lozenge-info-light-color),
+  'background-light': var(--lozenge-info-light, #{palette.$master-info-info-teal-light}),
+  'border-light': var(--lozenge-info-light-border, #{pxtorem(1)} solid #{palette.$master-success-success-green-hover}),
+  'color-light': var(--lozenge-info-light-color, #{palette.$master-success-success-green-hover}),
     'haveDefaultBorder': false
   ),
   'black': (
-    'background': var(--lozenge-black),
+    'background': var(--lozenge-black, #{palette.$brand-ul-black}),
     'color': palette.$brand-ul-white,
     'isLightMode': false,
     'haveDefaultBorder': false
   ),
   'white': (
-    'background': var(--lozenge-white),
-    'border': var(--lozenge-white-border),
-    'color': var(--lozenge-white-color),
+    'background': var(--lozenge-white, #{palette.$brand-ul-white}),
+    'border': var(--lozenge-white-border, #{pxtorem(1)} solid #{palette.$brand-ul-black}),
+    'color': var(--lozenge-white-color, #{palette.$brand-ul-black}),
     'isLightMode': false,
     'haveDefaultBorder': true
   )
@@ -64,13 +64,13 @@ $lozenge-colors: (
 
 .#{variables.$prefix}lozenge {
   align-items: center;
-  background: var(--lozenge-secondary);
-  border: 1px solid var(--lozenge-secondary-border);
+  background: var(--lozenge-secondary, #{palette.$neutral-neutral-gray-70});
+  border: 1px solid var(--lozenge-secondary-border, #{pxtorem(1)} solid #{palette.$neutral-neutral-gray-50});
   border-radius: pxtorem(3);
   box-sizing: border-box;
   color: palette.$neutral-neutral-gray-20;
   display: inline-flex;
-  font-family: var(--app-font-family);
+  font-family: var(--app-font-family, 'Open Sans', sans-serif);
   font-size: pxtorem(14);
   font-style: normal;
   font-weight: 700;

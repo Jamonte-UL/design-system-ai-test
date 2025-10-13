@@ -6,7 +6,7 @@
   align-items: center;
   background: none;
   border: none;
-  border-radius: var(--btn-border-radius);
+  border-radius: var(--btn-border-radius, #{variables.$border-radius});
   box-sizing: border-box;
   cursor: pointer;
   display: inline-flex;
@@ -26,7 +26,7 @@
   i,
   .ul-icon,
   ul-icon {
-    color: var(--icon-btn-text-color);
+    color: var(--icon-btn-text-color, #{variables.$text-primary});
   }
 
   &:hover,

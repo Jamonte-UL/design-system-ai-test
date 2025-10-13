@@ -15,7 +15,6 @@ $avatar-sizes: (
   'medium': (
     'size': pxtorem(40),
     'fontSize': pxtorem(18)
-
   ),
   'large': (
     'size': pxtorem(56),
@@ -25,14 +24,14 @@ $avatar-sizes: (
 
 .#{variables.$prefix}avatar {
   align-items: center;
-  background-color: var(--avatar-brand);
+  background-color: var(--avatar-brand, #{palette.$brand-ul-red});
   border-radius: pxtorem(160);
   box-sizing: content-box;
   color: palette.$brand-ul-white;
   cursor: default;
   display: flex;
-  font-family: var(--apphead-font-family);
-  font-weight: var(--font-weight);
+  font-family: var(--apphead-font-family, 'Poppins', 'Arial', sans-serif);
+  font-weight: var(--font-weight, #{variables.$font-weight});
   justify-content: center;
   min-width: pxtorem(24);
   position: relative;
@@ -47,47 +46,77 @@ $avatar-sizes: (
   }
 
   &.-initials-0 {
-    background-color: var(--avatar-team) !important;
-    color: var(--avatar-team-text) !important;
+    background-color: var(
+      --avatar-team,
+      #{palette.$neutral-neutral-gray-70}
+    ) !important;
+    color: var(
+      --avatar-team-text,
+      #{palette.$neutral-neutral-gray-20}
+    ) !important;
   }
 
   &.-initials-1 {
-    background-color: var(--avatar-team-1) !important;
-    color: var(--avatar-team-1-text) !important;
+    background-color: var(
+      --avatar-team-1,
+      #{palette.$master-color-brown-1}
+    ) !important;
+    color: var(--avatar-team-1-text, #{palette.$brand-ul-white}) !important;
   }
 
   &.-initials-2 {
-    background-color: var(--avatar-team-2) !important;
-    color: var(--avatar-team-2-text) !important;
+    background-color: var(
+      --avatar-team-2,
+      #{palette.$master-color-brown-2}
+    ) !important;
+    color: var(--avatar-team-2-text, #{palette.$brand-ul-white}) !important;
   }
 
   &.-initials-3 {
-    background-color: var(--avatar-team-3) !important;
-    color: var(--avatar-team-3-text) !important;
+    background-color: var(
+      --avatar-team-3,
+      #{palette.$master-color-brown-3}
+    ) !important;
+    color: var(--avatar-team-3-text, #{palette.$brand-ul-white}) !important;
   }
 
   &.-initials-4 {
-    background-color: var(--avatar-team-4) !important;
-    color: var(--avatar-team-4-text) !important;
+    background-color: var(
+      --avatar-team-4,
+      #{palette.$master-color-brown-4}
+    ) !important;
+    color: var(--avatar-team-4-text, #{palette.$brand-ul-black}) !important;
   }
 
   &.-initials-5 {
-    background-color: var(--avatar-team-5) !important;
-    color: var(--avatar-team-5-text) !important;
+    background-color: var(
+      --avatar-team-5,
+      #{palette.$master-color-green-2}
+    ) !important;
+    color: var(--avatar-team-5-text, #{palette.$brand-ul-black}) !important;
   }
 
   &.-initials-6 {
-    background-color: var(--avatar-team-6) !important;
-    color: var(--avatar-team-6-text) !important;
+    background-color: var(
+      --avatar-team-6,
+      #{palette.$master-color-green-1}
+    ) !important;
+    color: var(--avatar-team-6-text, #{palette.$brand-ul-white}) !important;
   }
 
   &.-initials-7 {
-    background-color: var(--avatar-team-7) !important;
-    color: var(--avatar-team-7-text) !important;
+    background-color: var(
+      --avatar-team-7,
+      #{palette.$master-color-green-3}
+    ) !important;
+    color: var(--avatar-team-7-text, #{palette.$brand-ul-black}) !important;
   }
 
   &.-initials-8 {
-    background-color: var(--avatar-team-8) !important;
-    color: var(--avatar-team-8-text) !important;
+    background-color: var(
+      --avatar-team-8,
+      #{palette.$master-color-blue-1}
+    ) !important;
+    color: var(--avatar-team-8-text, #{palette.$brand-ul-black}) !important;
   }
 }

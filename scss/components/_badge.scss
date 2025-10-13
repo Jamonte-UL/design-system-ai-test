@@ -5,36 +5,72 @@
 
 $badge-colors: (
   'warning': (
-    'background': var(--badge-warning-background-color),
-    'color': var(--badge-warning-color),
+    'background': var(
+        --badge-warning-background-color,
+        #{palette.$master-warning-warning-orange-light-1}
+      ),
+    'color': var(--badge-warning-color, #{palette.$neutral-neutral-gray-20}),
     'hasLightMode': true,
     'hasBorder': false,
-    'backgroundLight': var(--badge-warning-background-color-light),
-    'colorLight': var(--badge-warning-color-light)
+    'backgroundLight': var(
+        --badge-warning-background-color-light,
+        #{palette.$master-warning-warning-orange-light-2}
+      ),
+    'colorLight': var(
+        --badge-warning-color-light,
+        #{palette.$neutral-neutral-gray-20}
+      )
   ),
   'danger': (
-    'background': var(--badge-danger-background-color),
-    'color': var(--badge-danger-color),
+    'background': var(
+        --badge-danger-background-color,
+        #{palette.$master-danger-danger-red}
+      ),
+    'color': var(--badge-danger-color, #{palette.$brand-ul-white}),
     'hasLightMode': true,
     'hasBorder': false,
-    'backgroundLight': var(--badge-danger-background-color-light),
-    'colorLight': var(--badge-danger-color-light)
+    'backgroundLight': var(
+        --badge-danger-background-color-light,
+        #{palette.$master-danger-danger-red-light}
+      ),
+    'colorLight': var(
+        --badge-danger-color-light,
+        #{palette.$master-danger-danger-red-hover}
+      )
   ),
   'success': (
-    'background': var(--badge-success-background-color),
-    'color': var(--badge-success-color),
+    'background': var(
+        --badge-success-background-color,
+        #{palette.$master-success-success-green}
+      ),
+    'color': var(--badge-success-color, #{palette.$brand-ul-white}),
     'hasLightMode': true,
     'hasBorder': false,
-    'backgroundLight': var(--badge-success-background-color-light),
-    'colorLight': var(--badge-success-color-light)
+    'backgroundLight': var(
+        --badge-success-background-color-light,
+        #{palette.$master-success-success-green-light-2}
+      ),
+    'colorLight': var(
+        --badge-success-color-light,
+        #{palette.$master-success-success-green-hover}
+      )
   ),
   'info': (
-    'background': var(--badge-info-background-color),
-    'color': var(--badge-info-color),
+    'background': var(
+        --badge-info-background-color,
+        #{palette.$master-info-info-teal}
+      ),
+    'color': var(--badge-info-color, #{palette.$brand-ul-white}),
     'hasLightMode': true,
     'hasBorder': false,
-    'backgroundLight': var(--badge-info-background-color-light),
-    'colorLight': var(--badge-info-color-light)
+    'backgroundLight': var(
+        --badge-info-background-color-light,
+        #{palette.$master-info-info-teal-light}
+      ),
+    'colorLight': var(
+        --badge-info-color-light,
+        #{palette.$master-info-info-teal-hover}
+      )
   ),
   'black': (
     'background': palette.$brand-ul-black,

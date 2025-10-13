@@ -6,159 +6,413 @@
 // Map containing button styles for different button types
 $button-colors: (
   'primary': (
-    'background': var(--btn-primary-background),
-    'background-hover': var(--btn-primary-background-hover),
-    'background-active': var(--btn-primary-background-active),
-    'background-focus': var(--btn-primary-background-focus),
-    'background-disabled': var(--btn-primary-background-disabled),
-    'drop-shadow': var(--btn-primary-drop-shadow),
-    'border-color': var(--btn-primary-border-color),
-    'border-hover': var(--btn-primary-border-hover),
-    'border-active': var(--btn-primary-border-active),
-    'border-focus': var(--btn-primary-border-focus),
-    'border-disabled': var(--btn-primary-border-disabled),
-    'color': var(--btn-primary-text-color),
-    'color-hover': var(--btn-primary-text-color-hover),
-    'color-active': var(--btn-primary-text-color-active),
-    'color-focus': var(--btn-primary-text-color-focus),
-    'color-disabled': var(--btn-primary-text-color-disabled),
-    'padding': var(--btn-padding-vertical) var(--btn-padding-horizontal),
-    'padding-small': var(--btn-primary-padding-small),
-    'padding-icons': var(--btn-primary-padding-with-icons),
-    'opacity': var(--btn-primary-disabled-opacity),
-    'icon-padding': var(--btn-primary-icon-padding)
+    'background': var(
+        --btn-primary-background,
+        #{palette.$master-primary-primary-blue}
+      ),
+    'background-hover': var(
+        --btn-primary-background-hover,
+        #{palette.$master-primary-primary-blue-hover}
+      ),
+    'background-active': var(
+        --btn-primary-background-active,
+        #{palette.$master-primary-primary-blue-pressed}
+      ),
+    'background-focus': var(
+        --btn-primary-background-focus,
+        #{palette.$master-primary-primary-blue}
+      ),
+    'background-disabled': var(
+        --btn-primary-background-disabled,
+        #{palette.$master-primary-primary-blue}
+      ),
+    'drop-shadow': var(
+        --btn-primary-drop-shadow,
+        #{palette.$master-btn-drop-shadow}
+      ),
+    'border-color': var(--btn-primary-border-color, none),
+    'border-hover': var(--btn-primary-border-hover, none),
+    'border-active': var(--btn-primary-border-active, none),
+    'border-focus': var(
+        --btn-primary-border-focus,
+        #{pxtorem(1)} solid #{palette.$master-primary-primary-blue-focus}
+      ),
+    'border-disabled': var(--btn-primary-border-disabled, none),
+    'color': var(--btn-primary-text-color, #{palette.$brand-ul-white}),
+    'color-hover': var(
+        --btn-primary-text-color-hover,
+        #{palette.$brand-ul-white}
+      ),
+    'color-active': var(
+        --btn-primary-text-color-active,
+        #{palette.$brand-ul-white}
+      ),
+    'color-focus': var(
+        --btn-primary-text-color-focus,
+        #{palette.$brand-ul-white}
+      ),
+    'color-disabled': var(
+        --btn-primary-text-color-disabled,
+        #{palette.$brand-ul-white}
+      ),
+    'padding': var(--btn-padding-vertical, #{variables.$btn-padding-vertical})
+      var(--btn-padding-horizontal, #{variables.$btn-padding-horizontal}),
+    'padding-small': var(
+        --btn-primary-padding-small,
+        #{variables.$btn-padding-vertical} #{variables.$btn-padding-horizontal}
+      ),
+    'padding-icons': var(
+        --btn-primary-padding-with-icons,
+        #{variables.$btn-padding-vertical} #{variables.$btn-padding-horizontal}
+      ),
+    'opacity': var(--btn-primary-disabled-opacity, 0.5),
+    'icon-padding': var(
+        --btn-primary-icon-padding,
+        #{variables.$btn-padding-with-icon}
+      )
   ),
   'secondary': (
-    'background': var(--btn-secondary-background),
-    'background-hover': var(--btn-secondary-background-hover),
-    'background-active': var(--btn-secondary-background-active),
-    'background-focus': var(--btn-secondary-background-focus),
-    'background-disabled': var(--btn-secondary-background-disabled),
-    'drop-shadow': var(--btn-secondary-drop-shadow),
-    'border-color': var(--btn-secondary-border-color),
-    'border-hover': var(--btn-secondary-border-hover),
-    'border-active': var(--btn-secondary-border-active),
-    'border-focus': var(--btn-secondary-border-focus),
-    'border-disabled': var(--btn-secondary-border-disabled),
-    'color': var(--btn-secondary-text-color),
-    'color-hover': var(--btn-secondary-text-color-hover),
-    'color-active': var(--btn-secondary-text-color-active),
-    'color-focus': var(--btn-secondary-text-color-focus),
-    'color-disabled': var(--btn-secondary-text-color-disabled),
-    'padding': var(--btn-padding-vertical) var(--btn-padding-horizontal),
-    'padding-small': var(--btn-secondary-padding-small),
-    'padding-icons': var(--btn-secondary-padding-with-icons),
-    'opacity': var(--btn-secondary-disabled-opacity),
-    'icon-padding': var(--btn-secondary-icon-padding)
+    'background': var(
+        --btn-secondary-background,
+        #{palette.$neutral-neutral-gray-70}
+      ),
+    'background-hover': var(
+        --btn-secondary-background-hover,
+        #{palette.$neutral-neutral-gray-50}
+      ),
+    'background-active': var(
+        --btn-secondary-background-active,
+        #{palette.$neutral-neutral-gray-30}
+      ),
+    'background-focus': var(
+        --btn-secondary-background-focus,
+        #{palette.$neutral-neutral-gray-70}
+      ),
+    'background-disabled': var(
+        --btn-secondary-background-disabled,
+        #{palette.$neutral-neutral-gray-70}
+      ),
+    'drop-shadow': var(
+        --btn-secondary-drop-shadow,
+        #{palette.$master-btn-drop-shadow}
+      ),
+    'border-color': var(--btn-secondary-border-color, none),
+    'border-hover': var(--btn-secondary-border-hover, none),
+    'border-active': var(--btn-secondary-border-active, none),
+    'border-focus': var(
+        --btn-secondary-border-focus,
+        #{pxtorem(1)} solid #{palette.$master-primary-primary-blue-focus}
+      ),
+    'border-disabled': var(--btn-secondary-border-disabled, none),
+    'color': var(--btn-secondary-text-color, #{palette.$brand-ul-black}),
+    'color-hover': var(
+        --btn-secondary-text-color-hover,
+        #{palette.$brand-ul-black}
+      ),
+    'color-active': var(
+        --btn-secondary-text-color-active,
+        #{palette.$brand-ul-black}
+      ),
+    'color-focus': var(
+        --btn-secondary-text-color-focus,
+        #{palette.$brand-ul-black}
+      ),
+    'color-disabled': var(
+        --btn-secondary-text-color-disabled,
+        #{palette.$brand-ul-black}
+      ),
+    'padding': var(--btn-padding-vertical, #{variables.$btn-padding-vertical})
+      var(--btn-padding-horizontal, #{variables.$btn-padding-horizontal}),
+    'padding-small': var(
+        --btn-secondary-padding-small,
+        #{variables.$btn-padding-vertical} #{variables.$btn-padding-horizontal}
+      ),
+    'padding-icons': var(
+        --btn-secondary-padding-with-icons,
+        #{variables.$btn-padding-vertical} #{variables.$btn-padding-horizontal}
+      ),
+    'opacity': var(--btn-secondary-disabled-opacity, 0.5),
+    'icon-padding': var(
+        --btn-secondary-icon-padding,
+        #{variables.$btn-padding-with-icon}
+      )
   ),
   'tertiary': (
-    'background': var(--btn-tertiary-background),
-    'background-hover': var(--btn-tertiary-background-hover),
-    'background-active': var(--btn-tertiary-background-active),
-    'background-focus': var(--btn-tertiary-background-focus),
-    'background-disabled': var(--btn-tertiary-background-disabled),
-    'drop-shadow': var(--btn-tertiary-drop-shadow),
-    'border-color': var(--btn-tertiary-border-color),
-    'border-hover': var(--btn-tertiary-border-hover),
-    'border-active': var(--btn-tertiary-border-active),
-    'border-focus': var(--btn-tertiary-border-focus),
-    'border-disabled': var(--btn-tertiary-border-disabled),
-    'color': var(--btn-tertiary-text-color),
-    'color-hover': var(--btn-tertiary-text-color-hover),
-    'color-active': var(--btn-tertiary-text-color-active),
-    'color-focus': var(--btn-tertiary-text-color-focus),
-    'color-disabled': var(--btn-tertiary-text-color-disabled),
-    'padding': var(--btn-padding-vertical-small)
-      var(--btn-padding-horizontal-small),
-    'padding-small': var(--btn-tertiary-padding-small),
-    'padding-icons': var(--btn-tertiary-padding-with-icons),
-    'opacity': var(--btn-tertiary-disabled-opacity),
-    'icon-padding': var(--btn-tertiary-icon-padding)
+    'background': var(--btn-tertiary-background, transparent),
+    'background-hover': var(
+        --btn-tertiary-background-hover,
+        #{palette.$master-primary-primary-blue}
+      ),
+    'background-active': var(
+        --btn-tertiary-background-active,
+        #{palette.$master-primary-primary-blue-pressed}
+      ),
+    'background-focus': var(--btn-tertiary-background-focus, transparent),
+    'background-disabled': var(
+        --btn-tertiary-background-disabled,
+        #{palette.$master-transparent-white}
+      ),
+    'drop-shadow': var(
+        --btn-tertiary-drop-shadow,
+        #{palette.$master-btn-drop-shadow}
+      ),
+    'border-color': var(--btn-tertiary-border-color, none),
+    'border-hover': var(--btn-tertiary-border-hover, none),
+    'border-active': var(--btn-tertiary-border-active, none),
+    'border-focus': var(
+        --btn-tertiary-border-focus,
+        #{pxtorem(1)} solid #{palette.$master-primary-primary-blue-focus}
+      ),
+    'border-disabled': var(--btn-tertiary-border-disabled, none),
+    'color': var(
+        --btn-tertiary-text-color,
+        #{palette.$master-primary-primary-blue}
+      ),
+    'color-hover': var(
+        --btn-tertiary-text-color-hover,
+        #{palette.$brand-ul-white}
+      ),
+    'color-active': var(
+        --btn-tertiary-text-color-active,
+        #{palette.$brand-ul-white}
+      ),
+    'color-focus': var(
+        --btn-tertiary-text-color-focus,
+        #{palette.$master-primary-primary-blue}
+      ),
+    'color-disabled': var(
+        --btn-tertiary-text-color-disabled,
+        #{palette.$master-primary-primary-blue}
+      ),
+    'padding': var(
+        --btn-padding-vertical-small,
+        #{variables.$btn-padding-vertical}
+      )
+      var(--btn-padding-horizontal-small, #{variables.$btn-padding-horizontal}),
+    'padding-small': var(
+        --btn-tertiary-padding-small,
+        #{variables.$btn-padding-vertical} #{variables.$btn-padding-horizontal}
+      ),
+    'padding-icons': var(
+        --btn-tertiary-padding-with-icons,
+        #{variables.$btn-padding-vertical} #{variables.$btn-padding-horizontal}
+      ),
+    'opacity': var(--btn-tertiary-disabled-opacity, 0.5),
+    'icon-padding': var(
+        --btn-tertiary-icon-padding,
+        #{variables.$btn-padding-with-icon}
+      )
   ),
   'alternative': (
-    'background': var(--btn-alternative-background),
-    'background-hover': var(--btn-alternative-background-hover),
-    'background-active': var(--btn-alternative-background-active),
-    'background-focus': var(--btn-alternative-background-focus),
-    'background-disabled': var(--btn-alternative-background-disabled),
-    'drop-shadow': var(--btn-alternative-drop-shadow),
-    'border-color': var(--btn-alternative-border-color),
-    'border-hover': var(--btn-alternative-border-hover),
-    'border-active': var(--btn-alternative-border-active),
-    'border-focus': var(--btn-alternative-border-focus),
-    'border-disabled': var(--btn-alternative-border-disabled),
-    'color': var(--btn-alternative-text-color),
-    'color-hover': var(--btn-alternative-text-color-hover),
-    'color-active': var(--btn-alternative-text-color-active),
-    'color-focus': var(--btn-alternative-text-color-focus),
-    'color-disabled': var(--btn-alternative-text-color-disabled),
-    'padding': var(--btn-padding-vertical) var(--btn-padding-horizontal),
-    'padding-small': var(--btn-alternative-padding-small),
-    'padding-icons': var(--btn-alternative-padding-with-icons),
-    'opacity': var(--btn-alternative-disabled-opacity),
-    'icon-padding': var(--btn-alternative-icon-padding)
+    'background': var(--btn-alternative-background, #{palette.$brand-ul-white}),
+    'background-hover': var(
+        --btn-alternative-background-hover,
+        #{palette.$brand-ul-black}
+      ),
+    'background-active': var(
+        --btn-alternative-background-active,
+        #{palette.$brand-ul-black}
+      ),
+    'background-focus': var(
+        --btn-alternative-background-focus,
+        #{palette.$brand-ul-white}
+      ),
+    'background-disabled': var(
+        --btn-alternative-background-disabled,
+        #{palette.$master-transparent-white}
+      ),
+    'drop-shadow': var(
+        --btn-alternative-drop-shadow,
+        #{palette.$master-btn-drop-shadow}
+      ),
+    'border-color': var(
+        --btn-alternative-border-color,
+        #{pxtorem(1)} solid #{palette.$brand-ul-black}
+      ),
+    'border-hover': var(--btn-alternative-border-hover, none),
+    'border-active': var(--btn-alternative-border-active, none),
+    'border-focus': var(
+        --btn-alternative-border-focus,
+        #{pxtorem(1)} solid #{palette.$master-primary-primary-blue-focus}
+      ),
+    'border-disabled': var(
+        --btn-alternative-border-disabled,
+        #{pxtorem(1)} solid #{palette.$brand-ul-black}
+      ),
+    'color': var(--btn-alternative-text-color, #{palette.$brand-ul-black}),
+    'color-hover': var(
+        --btn-alternative-text-color-hover,
+        #{palette.$brand-ul-white}
+      ),
+    'color-active': var(
+        --btn-alternative-text-color-active,
+        #{palette.$brand-ul-white}
+      ),
+    'color-focus': var(
+        --btn-alternative-text-color-focus,
+        #{palette.$brand-ul-black}
+      ),
+    'color-disabled': var(
+        --btn-alternative-text-color-disabled,
+        #{palette.$brand-ul-black}
+      ),
+    'padding': var(--btn-padding-vertical, #{variables.$btn-padding-vertical})
+      var(--btn-padding-horizontal, #{variables.$btn-padding-horizontal}),
+    'padding-small': var(
+        --btn-alternative-padding-small,
+        #{variables.$btn-padding-vertical} #{variables.$btn-padding-horizontal}
+      ),
+    'padding-icons': var(
+        --btn-alternative-padding-with-icons,
+        #{variables.$btn-padding-vertical} #{variables.$btn-padding-horizontal}
+      ),
+    'opacity': var(--btn-alternative-disabled-opacity, 0.5),
+    'icon-padding': var(
+        --btn-alternative-icon-padding,
+        #{variables.$btn-padding-with-icon}
+      )
   ),
   'save': (
-    'background': var(--btn-save-background),
-    'background-hover': var(--btn-save-background-hover),
-    'background-active': var(--btn-save-background-active),
-    'background-focus': var(--btn-save-background-focus),
-    'background-disabled': var(--btn-save-background-disabled),
-    'drop-shadow': var(--btn-save-drop-shadow),
-    'border-color': var(--btn-save-border-color),
-    'border-hover': var(--btn-save-border-hover),
-    'border-active': var(--btn-save-border-active),
-    'border-focus': var(--btn-save-border-focus),
-    'border-disabled': var(--btn-save-border-disabled),
-    'color': var(--btn-save-text-color),
-    'color-hover': var(--btn-save-text-color-hover),
-    'color-active': var(--btn-save-text-color-active),
-    'color-focus': var(--btn-save-text-color-focus),
-    'color-disabled': var(--btn-save-text-color-disabled),
-    'padding': var(--btn-padding-vertical) var(--btn-padding-horizontal),
-    'padding-small': var(--btn-save-padding-small),
-    'padding-icons': var(--btn-save-padding-with-icons),
-    'opacity': var(--btn-save-disabled-opacity),
-    'icon-padding': var(--btn-save-icon-padding)
+    'background': var(
+        --btn-save-background,
+        #{palette.$master-success-success-green}
+      ),
+    'background-hover': var(
+        --btn-save-background-hover,
+        #{palette.$master-success-success-green-hover}
+      ),
+    'background-active': var(
+        --btn-save-background-active,
+        #{palette.$master-success-success-green-pressed}
+      ),
+    'background-focus': var(
+        --btn-save-background-focus,
+        #{palette.$master-success-success-green}
+      ),
+    'background-disabled': var(
+        --btn-save-background-disabled,
+        #{palette.$master-success-success-green-hover}
+      ),
+    'drop-shadow': var(
+        --btn-save-drop-shadow,
+        #{palette.$master-btn-drop-shadow}
+      ),
+    'border-color': var(--btn-save-border-color, none),
+    'border-hover': var(--btn-save-border-hover, none),
+    'border-active': var(--btn-save-border-active, none),
+    'border-focus': var(
+        --btn-save-border-focus,
+        #{pxtorem(1)} solid #{palette.$master-primary-primary-blue-focus}
+      ),
+    'border-disabled': var(--btn-save-border-disabled, none),
+    'color': var(--btn-save-text-color, #{palette.$brand-ul-white}),
+    'color-hover': var(--btn-save-text-color-hover, #{palette.$brand-ul-white}),
+    'color-active': var(
+        --btn-save-text-color-active,
+        #{palette.$brand-ul-white}
+      ),
+    'color-focus': var(--btn-save-text-color-focus, #{palette.$brand-ul-white}),
+    'color-disabled': var(
+        --btn-save-text-color-disabled,
+        #{palette.$brand-ul-white}
+      ),
+    'padding': var(--btn-padding-vertical, #{variables.$btn-padding-vertical})
+      var(--btn-padding-horizontal, #{variables.$btn-padding-horizontal}),
+    'padding-small': var(
+        --btn-save-padding-small,
+        #{variables.$btn-padding-vertical} #{variables.$btn-padding-horizontal}
+      ),
+    'padding-icons': var(
+        --btn-save-padding-with-icons,
+        #{variables.$btn-padding-vertical} #{variables.$btn-padding-horizontal}
+      ),
+    'opacity': var(--btn-save-disabled-opacity, 0.5),
+    'icon-padding': var(
+        --btn-save-icon-padding,
+        #{variables.$btn-padding-with-icon}
+      )
   ),
   'delete': (
-    'background': var(--btn-delete-background),
-    'background-hover': var(--btn-delete-background-hover),
-    'background-active': var(--btn-delete-background-active),
-    'background-focus': var(--btn-delete-background-focus),
-    'background-disabled': var(--btn-delete-background-disabled),
-    'drop-shadow': var(--btn-delete-drop-shadow),
-    'border-color': var(--btn-delete-border-color),
-    'border-hover': var(--btn-delete-border-hover),
-    'border-active': var(--btn-delete-border-active),
-    'border-focus': var(--btn-delete-border-focus),
-    'border-disabled': var(--btn-delete-border-disabled),
-    'color': var(--btn-delete-text-color),
-    'color-hover': var(--btn-delete-text-color-hover),
-    'color-active': var(--btn-delete-text-color-active),
-    'color-focus': var(--btn-delete-text-color-focus),
-    'color-disabled': var(--btn-delete-text-color-disabled),
-    'padding': var(--btn-padding-vertical) var(--btn-padding-horizontal),
-    'padding-small': var(--btn-delete-padding-small),
-    'padding-icons': var(--btn-delete-padding-with-icons),
-    'opacity': var(--btn-delete-disabled-opacity),
-    'icon-padding': var(--btn-delete-icon-padding)
+    'background': var(
+        --btn-delete-background,
+        #{palette.$master-danger-danger-red}
+      ),
+    'background-hover': var(
+        --btn-delete-background-hover,
+        #{palette.$master-danger-danger-red-hover}
+      ),
+    'background-active': var(
+        --btn-delete-background-active,
+        #{palette.$master-danger-danger-red-pressed}
+      ),
+    'background-focus': var(
+        --btn-delete-background-focus,
+        #{palette.$master-danger-danger-red}
+      ),
+    'background-disabled': var(
+        --btn-delete-background-disabled,
+        #{palette.$master-danger-danger-red}
+      ),
+    'drop-shadow': var(
+        --btn-delete-drop-shadow,
+        #{palette.$master-btn-drop-shadow}
+      ),
+    'border-color': var(--btn-delete-border-color, none),
+    'border-hover': var(--btn-delete-border-hover, none),
+    'border-active': var(--btn-delete-border-active, none),
+    'border-focus': var(
+        --btn-delete-border-focus,
+        #{pxtorem(1)} solid #{palette.$master-primary-primary-blue-focus}
+      ),
+    'border-disabled': var(--btn-delete-border-disabled, none),
+    'color': var(--btn-delete-text-color, #{palette.$brand-ul-white}),
+    'color-hover': var(
+        --btn-delete-text-color-hover,
+        #{palette.$brand-ul-white}
+      ),
+    'color-active': var(
+        --btn-delete-text-color-active,
+        #{palette.$brand-ul-white}
+      ),
+    'color-focus': var(
+        --btn-delete-text-color-focus,
+        #{palette.$brand-ul-white}
+      ),
+    'color-disabled': var(
+        --btn-delete-text-color-disabled,
+        #{palette.$brand-ul-white}
+      ),
+    'padding': var(--btn-padding-vertical, #{variables.$btn-padding-vertical})
+      var(--btn-padding-horizontal, #{variables.$btn-padding-horizontal}),
+    'padding-small': var(
+        --btn-delete-padding-small,
+        #{variables.$btn-padding-vertical} #{variables.$btn-padding-horizontal}
+      ),
+    'padding-icons': var(
+        --btn-delete-padding-with-icons,
+        #{variables.$btn-padding-vertical} #{variables.$btn-padding-horizontal}
+      ),
+    'opacity': var(--btn-delete-disabled-opacity, 0.5),
+    'icon-padding': var(
+        --btn-delete-icon-padding,
+        #{variables.$btn-padding-with-icon}
+      )
   )
 );
 
 .#{variables.$prefix}button {
   align-items: center;
   border: none;
-  border-radius: var(--btn-border-radius);
+  border-radius: var(--btn-border-radius, #{variables.$border-radius});
   box-sizing: border-box;
   cursor: pointer;
   display: inline-flex;
-  font-family: var(--apphead-font-family);
-  font-size: var(--btn-font-size-medium);
-  font-weight: var(--font-weight);
+  font-family: var(--apphead-font-family, 'Poppins', 'Arial', sans-serif);
+  font-size: var(--btn-font-size-medium, #{variables.$font-size-medium});
+  font-weight: var(--font-weight, #{variables.$font-weight});
   gap: pxtorem(8);
-  line-height: var(--btn-line-height-medium);
-  min-height: var(--btn-min-height);
+  line-height: var(--btn-line-height-medium, #{variables.$line-height-medium});
+  min-height: var(--btn-min-height, #{variables.$btn-min-height});
   outline-offset: -1px;
   text-align: center;
   text-decoration: none;
@@ -182,9 +436,15 @@ $button-colors: (
       }
 
       &.-small {
-        font-size: var(--btn-font-size-small);
-        line-height: var(--btn-line-height-small);
-        min-height: var(--btn-min-height-small);
+        font-size: var(--btn-font-size-small, #{variables.$font-size-small});
+        line-height: var(
+          --btn-line-height-small,
+          #{variables.$line-height-small}
+        );
+        min-height: var(
+          --btn-min-height-small,
+          #{variables.$btn-min-height-small}
+        );
         padding: map.get($color, 'padding-small');
 
         // Add styles when there is no text and icons are visible
@@ -214,7 +474,10 @@ $button-colors: (
       // Add styles when there is no text and icons are visible
       &:has(:is(svg, i, ul-icon):only-child) {
         max-width: pxtorem(40);
-        padding: var(--btn-padding-vertical);
+        padding: var(
+          --btn-padding-vertical,
+          #{variables.$btn-padding-vertical}
+        );
       }
 
       &:focus {
@@ -240,21 +503,33 @@ $button-colors: (
 
   &__input-btn {
     border-bottom-right-radius: 0;
-    border-left: var(--input-btn-border-left);
+    border-left: var(
+      --input-btn-border-left,
+      #{pxtorem(1)} solid #{palette.$brand-ul-black}
+    );
     border-top-right-radius: 0;
     font-size: pxtorem(18);
-    padding-right: var(--input-btn-padding-right) !important;
+    padding-right: var(
+      --input-btn-padding-right,
+      #{variables.$btn-padding-horizontal}
+    ) !important;
 
     &.-primary {
-      border-left: var(--input-btn-primary-border);
+      border-left: var(--input-btn-primary-border, none);
     }
 
     &.-secondary {
-      border-left: var(--input-btn-secondary-border);
+      border-left: var(
+        --input-btn-secondary-border,
+        #{pxtorem(1)} solid #{palette.$brand-ul-black}
+      );
     }
 
     &.-alternative {
-      border-left: var(--input-btn-alternative-border);
+      border-left: var(
+        --input-btn-alternative-border,
+        #{pxtorem(1)} solid #{palette.$brand-ul-black}
+      );
     }
   }
 }

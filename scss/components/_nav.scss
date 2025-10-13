@@ -4,7 +4,7 @@
 @use '../variables/variables';
 
 .#{variables.$prefix}nav {
-  font-family: var(--app-font-family);
+  font-family: var(--app-font-family, 'Open Sans', sans-serif);
   font-size: pxtorem(16);
 
   &__item {
@@ -17,7 +17,7 @@
     line-height: 1;
 
     &.-active {
-      border-bottom: pxtorem(3) solid var(--apphead-tab-nav-active-border);
+      border-bottom: pxtorem(3) solid var(--apphead-tab-nav-active-border, #{palette.$brand-ul-red});
     }
   }
 

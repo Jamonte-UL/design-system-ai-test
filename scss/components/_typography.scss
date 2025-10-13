@@ -5,17 +5,17 @@
 
 :host(#{variables.$prefix}page-title) {
   display: block;
-  margin: var(--page-title-margin);
+   margin: var(--page-title-margin, 0 0 pxtorem(16));
 }
 
 :host(#{variables.$prefix}section-title) {
   display: block;
-  margin: var(--section-title-margin);
+   margin: var(--section-title-margin, 0 0 pxtorem(16));
 }
 
 :host(#{variables.$prefix}paragraph-title) {
   display: block;
-  margin: var(--paragraph-title-margin);
+   margin: var(--paragraph-title-margin, 0 0 pxtorem(16));
 }
 
 :host(#{variables.$prefix}page-title:first-child),
@@ -28,14 +28,14 @@
    /* PageTitle */
    h1,
    h1.#{variables.$prefix}page-title {
-      color: var(--page-title-color);
-      font: var(--page-title-font);
-      line-height: var(--page-title-line-height);
-      margin: var(--page-title-margin);
+   color: var(--page-title-color, #{palette.$brand-ul-black});
+   font: var(--page-title-font, 600 #{pxtorem(32)}/1.2 'Open Sans', sans-serif);
+   line-height: var(--page-title-line-height, 1.2);
+   margin: var(--page-title-margin, 0 0 pxtorem(16));
       text-wrap: balance;
 
       &:first-child {
-         margin-top: var(--page-title-first-top-margin);
+         margin-top: var(--page-title-first-top-margin, 0);
       }
 
       &:has(+ div[role="doc-subtitle"]) {
@@ -45,25 +45,25 @@
 
    /* PageSubTitle */
    h1 + div[role="doc-subtitle"] {
-      color: var(--page-subtitle-color);
-      font: var(--page-subtitle-font);
-      line-height: var(--page-subtitle-line-height);
-      margin-bottom: var(--page-subtitle-bottom-margin);
-      margin-top: var(--page-subtitle-top-margin);
+   color: var(--page-subtitle-color, #{palette.$neutral-neutral-gray-20});
+   font: var(--page-subtitle-font, 400 #{pxtorem(20)}/1.4 'Open Sans', sans-serif);
+   line-height: var(--page-subtitle-line-height, 1.4);
+   margin-bottom: var(--page-subtitle-bottom-margin, pxtorem(16));
+   margin-top: var(--page-subtitle-top-margin, 0);
       text-wrap: balance;
    }
    
    /* SectionTitle */
    h2,
    h2.#{variables.$prefix}section-title {
-      color: var(--section-title-color);
-      font: var(--section-title-font);
-      line-height: var(--section-title-line-height);
-      margin: var(--section-title-margin);
+   color: var(--section-title-color, #{palette.$brand-ul-black});
+   font: var(--section-title-font, 600 #{pxtorem(24)}/1.3 'Open Sans', sans-serif);
+   line-height: var(--section-title-line-height, 1.3);
+   margin: var(--section-title-margin, 0 0 pxtorem(16));
       text-wrap: balance;
 
       &:first-child {
-         margin-top: var(--section-title-first-top-margin);
+         margin-top: var(--section-title-first-top-margin, 0);
       }
 
       &:has(+ div[role="doc-subtitle"]) {
@@ -73,34 +73,34 @@
 
    /* SectionSubTitle */
    h2 + div[role="doc-subtitle"] {
-      color: var(--section-subtitle-color);
-      font: var(--section-subtitle-font);
-      line-height: var(--section-subtitle-line-height);
-      margin-bottom: var(--section-subtitle-bottom-margin);
-      margin-top: var(--section-subtitle-top-margin);
+   color: var(--section-subtitle-color, #{palette.$neutral-neutral-gray-20});
+   font: var(--section-subtitle-font, 400 #{pxtorem(16)}/1.4 'Open Sans', sans-serif);
+   line-height: var(--section-subtitle-line-height, 1.4);
+   margin-bottom: var(--section-subtitle-bottom-margin, pxtorem(16));
+   margin-top: var(--section-subtitle-top-margin, 0);
       text-wrap: balance;
    }
 
    /* ParagraphTitle */
    h3,
    h3.#{variables.$prefix}paragraph-title {
-      color: var(--paragraph-title-color);
-      font: var(--paragraph-title-font);
-      line-height: var(--paragraph-title-line-height);
-      margin: var(--paragraph-title-margin);
+   color: var(--paragraph-title-color, #{palette.$brand-ul-black});
+   font: var(--paragraph-title-font, 600 #{pxtorem(20)}/1.3 'Open Sans', sans-serif);
+   line-height: var(--paragraph-title-line-height, 1.3);
+   margin: var(--paragraph-title-margin, 0 0 pxtorem(12));
       text-wrap: balance;
 
       &:first-child {
-         margin-top: var(--paragraph-title-first-top-margin);
+         margin-top: var(--paragraph-title-first-top-margin, 0);
       }
    }
 
    /* Overline */
    .overline {
-      color: var(--overline-color);
-      font: var(--overline-font);
-      margin: var(--overline-margin);
-      text-transform: var(--overline-text-transform);
+   color: var(--overline-color, #{palette.$brand-ul-red});
+   font: var(--overline-font, 600 #{pxtorem(12)}/1.2 'Open Sans', sans-serif);
+   margin: var(--overline-margin, 0 0 pxtorem(8));
+   text-transform: var(--overline-text-transform, uppercase);
       text-wrap: balance;
 
       & + h3,
@@ -116,25 +116,25 @@
 
    /* ParagraphSubTitle */ 
    h3 + div[role="doc-subtitle"] {
-      color: var(--paragraph-subtitle-color);
-      font: var(--paragraph-subtitle-font);
-      line-height: var(--paragraph-subtitle-line-height);
-      margin-bottom: var(--paragraph-subtitle-bottom-margin);
-      margin-top: var(--paragraph-subtitle-top-margin);
+   color: var(--paragraph-subtitle-color, #{palette.$neutral-neutral-gray-20});
+   font: var(--paragraph-subtitle-font, 400 #{pxtorem(14)}/1.4 'Open Sans', sans-serif);
+   line-height: var(--paragraph-subtitle-line-height, 1.4);
+   margin-bottom: var(--paragraph-subtitle-bottom-margin, pxtorem(12));
+   margin-top: var(--paragraph-subtitle-top-margin, 0);
       text-wrap: balance;
    }
 
    body {
-      color: var(--body-color);
-      font: var(--body-font);
+   color: var(--body-color, #{palette.$neutral-neutral-gray-20});
+   font: var(--body-font, 400 #{pxtorem(14)}/1.66 'Open Sans', sans-serif);
       line-height: 1.66;
    }
    
    a {
-      color: var(--link-color);
+   color: var(--link-color, #{palette.$master-primary-primary-blue});
    }
    
    .small {
-      font-size: var(--body-small);
+   font-size: var(--body-small, #{pxtorem(12)});
    }
 }

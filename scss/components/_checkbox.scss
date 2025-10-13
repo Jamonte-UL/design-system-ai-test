@@ -6,7 +6,7 @@
   align-items: center;
   color: palette.$brand-ul-black;
   display: inline-block;
-  font-family: var(--app-font-family);
+  font-family: var(--app-font-family, 'Open Sans', sans-serif);
   font-size: pxtorem(16);
   font-weight: 400;
   gap: pxtorem(8);
@@ -81,7 +81,7 @@
     }
 
     &:focus + label::before {
-      outline: var(--radio-btn-outline-focus);
+      outline: var(--radio-btn-outline-focus, pxtorem(2) solid palette.$master-primary-primary-blue-focus);
       outline-offset: max(pxtorem(2), pxtorem(2));
     }
 

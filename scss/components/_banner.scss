@@ -5,35 +5,71 @@
 
 $banner-colors: (
   'info': (
-    'backgroundColor': var(--alerts-info-highlight-color),
-    'iconColor': var(--alerts-default-background-color),
+    'backgroundColor': var(
+        --alerts-info-highlight-color,
+        #{palette.$master-info-info-teal}
+      ),
+    'iconColor': var(
+        --alerts-default-background-color,
+        #{palette.$master-transparent-white}
+      )
   ),
   'warning': (
-    'backgroundColor': var(--alerts-warning-highlight-color),
-    'iconColor': var(--alerts-default-highlight-color),
+    'backgroundColor': var(
+        --alerts-warning-highlight-color,
+        #{palette.$master-warning-warning-orange}
+      ),
+    'iconColor': var(
+        --alerts-default-highlight-color,
+        #{palette.$master-transparent-black}
+      )
   ),
   'critical': (
-    'backgroundColor': var(--alerts-critical-highlight-color),
-    'iconColor': var(--alerts-default-background-color),
+    'backgroundColor': var(
+        --alerts-critical-highlight-color,
+        #{palette.$master-danger-danger-red}
+      ),
+    'iconColor': var(
+        --alerts-default-background-color,
+        #{palette.$master-transparent-white}
+      )
   ),
   'success': (
-    'backgroundColor': var(--alerts-success-highlight-color),
-    'iconColor': var(--alerts-default-background-color),
+    'backgroundColor': var(
+        --alerts-success-highlight-color,
+        #{palette.$master-success-success-green}
+      ),
+    'iconColor': var(
+        --alerts-default-background-color,
+        #{palette.$master-transparent-white}
+      )
   ),
   'default': (
-    'backgroundColor': var(--alerts-banner-default-background-color),
-    'iconColor': var(--alerts-default-highlight-color),
+    'backgroundColor': var(
+        --alerts-banner-default-background-color,
+        #{palette.$neutral-neutral-gray-70}
+      ),
+    'iconColor': var(
+        --alerts-default-highlight-color,
+        #{palette.$master-transparent-black}
+      )
   ),
   'default-alternative': (
-    'backgroundColor': var(--alerts-default-highlight-color),
-    'iconColor': var(--alerts-default-background-color),
+    'backgroundColor': var(
+        --alerts-default-highlight-color,
+        #{palette.$master-transparent-black}
+      ),
+    'iconColor': var(
+        --alerts-default-background-color,
+        #{palette.$master-transparent-white}
+      )
   )
 );
 
 .#{variables.$prefix}banner {
   align-items: center;
-  display: flex;  
-  font-family: var(--app-font-family);
+  display: flex;
+  font-family: var(--app-font-family, 'Open Sans', sans-serif);
   font-size: pxtorem(14);
   font-weight: 400;
   justify-content: space-between;

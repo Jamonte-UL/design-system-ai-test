@@ -4,7 +4,7 @@
 @use '../functions/px-to-rem' as *;
 
 .#{variables.$prefix}progress {
-  font-family: var(--app-font-family);
+  font-family: var(--app-font-family, 'Open Sans', sans-serif);
   font-size: pxtorem(14);
   font-weight: 400;
   line-height: 1.36;
@@ -31,7 +31,7 @@
     width: 100%;
 
     &::-moz-progress-bar {
-      background: var(--progress-bar-background-colour);
+      background: var(--progress-bar-background-colour, #{palette.$master-primary-primary-blue-focus});
       border-radius: pxtorem(100);
     }
 
@@ -41,7 +41,7 @@
     }
 
     &::-webkit-progress-value {
-      background: var(--progress-bar-background-colour);
+      background: var(--progress-bar-background-colour, #{palette.$master-primary-primary-blue-focus});
       border-radius: pxtorem(100);
     }
   }
@@ -55,7 +55,7 @@
 
     &::before {
       animation: indeterminate 1s ease-out infinite;
-      background-color: var(--progress-bar-background-colour);
+      background-color: var(--progress-bar-background-colour, #{palette.$master-primary-primary-blue-focus});
       border-radius: pxtorem(100);
       content: '';
       height: pxtorem(4);

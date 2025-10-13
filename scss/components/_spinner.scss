@@ -37,7 +37,7 @@ progress.#{variables.$prefix}spinner {
   background: none;
   border: pxtorem(4) solid palette.$neutral-neutral-gray-80;
   border-radius: 50%;
-  border-top: pxtorem(4) solid var(--spinner-color);
+  border-top: pxtorem(4) solid var(--spinner-color, #{palette.$master-primary-primary-blue-focus});
   box-sizing: content-box;
   height: pxtorem(40);
   position: relative;
@@ -45,7 +45,7 @@ progress.#{variables.$prefix}spinner {
 
   &::before,
   &::after {
-    background: var(--spinner-color);
+  background: var(--spinner-color, #{palette.$master-primary-primary-blue-focus});
     border-radius: 50%;
     content: '';
     display: block;
@@ -71,7 +71,7 @@ progress.#{variables.$prefix}spinner {
         palette.$neutral-neutral-gray-80;
       border-top: map.get($settings, 'border-thickness')
         solid
-        var(--spinner-color);
+        var(--spinner-color, #{palette.$master-primary-primary-blue-focus});
       height: map.get($settings, 'radius');
       width: map.get($settings, 'radius');
 

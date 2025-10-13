@@ -41,7 +41,7 @@
     }
 
     &:focus {
-      border: pxtorem(1) solid var(--input-focus-color);
+      border: pxtorem(1) solid var(--input-focus-color, #{palette.$master-primary-primary-blue-focus});
     }
 
     &--pristine {
@@ -49,11 +49,11 @@
     }
 
     &--success {
-      border: pxtorem(1) solid var(--input-success-color);
+      border: pxtorem(1) solid var(--input-success-color, #{palette.$master-success-success-green});
     }
 
     &--error {
-      border: pxtorem(1) solid var(--input-error-color);
+      border: pxtorem(1) solid var(--input-error-color, #{palette.$master-danger-danger-red});
     }
   }
 
@@ -80,11 +80,11 @@
     display: flex;
 
     &--error {
-      color: var(--input-error-color);
+      color: var(--input-error-color, #{palette.$master-danger-danger-red});
     }
 
     &--success {
-      color: var(--input-success-color);
+      color: var(--input-success-color, #{palette.$master-success-success-green});
     }
   }
 

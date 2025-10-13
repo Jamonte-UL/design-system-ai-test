@@ -4,16 +4,16 @@
 
 $group-buttons: (
   'primary': (
-    'gap': var(--group-buttons-gap-primary),
-    'margin-left': var(--group-buttons-margin-left-primary)
+    'gap': var(--group-buttons-gap-primary, #{pxtorem(1)}),
+    'margin-left': var(--group-buttons-margin-left-primary, #{pxtorem(0)})
   ),
   'secondary': (
-    'gap': var(--group-buttons-gap-secondary),
-    'margin-left': var(--group-buttons-margin-left-secondary)
+    'gap': var(--group-buttons-gap-secondary, #{pxtorem(1)}),
+    'margin-left': var(--group-buttons-margin-left-secondary, #{pxtorem(0)})
   ),
   'alternative': (
-    'gap': var(--group-buttons-gap-alternative),
-    'margin-left': var(--group-buttons-margin-left-alternative)
+    'gap': var(--group-buttons-gap-alternative, #{pxtorem(-1)}),
+    'margin-left': var(--group-buttons-margin-left-alternative, #{pxtorem(-1)})
   )
 );
 
