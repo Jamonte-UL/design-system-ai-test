@@ -397,6 +397,72 @@ $button-colors: (
         --btn-delete-icon-padding,
         #{variables.$btn-padding-with-icon}
       )
+  ),
+  'widget': (
+    'background': var(
+        --btn-widget-background,
+        #{palette.$master-danger-danger-red}
+      ),
+    'background-hover': var(
+        --btn-widget-background-hover,
+        #{palette.$master-danger-danger-red-hover}
+      ),
+    'background-active': var(
+        --btn-widget-background-active,
+        #{palette.$master-danger-danger-red-pressed}
+      ),
+    'background-focus': var(
+        --btn-widget-background-focus,
+        #{palette.$master-danger-danger-red}
+      ),
+    'background-disabled': var(
+        --btn-widget-background-disabled,
+        #{palette.$master-danger-danger-red}
+      ),
+    'drop-shadow': var(
+        --btn-widget-drop-shadow,
+        #{palette.$master-btn-drop-shadow}
+      ),
+    'border-color': var(--btn-widget-border-color, none),
+    'border-hover': var(--btn-widget-border-hover, none),
+    'border-active': var(--btn-widget-border-active, none),
+    'border-focus': var(
+        --btn-widget-border-focus,
+        #{pxtorem(1)} solid #{palette.$master-primary-primary-blue-focus}
+      ),
+    'border-disabled': var(--btn-widget-border-disabled, none),
+    'color': var(--btn-widget-text-color, #{palette.$brand-ul-white}),
+    'color-hover': var(
+        --btn-widget-text-color-hover,
+        #{palette.$brand-ul-white}
+      ),
+    'color-active': var(
+        --btn-widget-text-color-active,
+        #{palette.$brand-ul-white}
+      ),
+    'color-focus': var(
+        --btn-widget-text-color-focus,
+        #{palette.$brand-ul-white}
+      ),
+    'color-disabled': var(
+        --btn-widget-text-color-disabled,
+        #{palette.$brand-ul-white}
+      ),
+    'padding': var(--btn-padding-vertical, #{variables.$btn-padding-vertical})
+      var(--btn-padding-horizontal, #{variables.$btn-padding-horizontal}),
+    'padding-small': var(
+        --btn-widget-padding-small,
+        #{variables.$btn-padding-vertical} #{variables.$btn-padding-horizontal}
+      ),
+    'padding-icons': var(
+        --btn-widget-padding-with-icons,
+        #{variables.$btn-padding-vertical} #{variables.$btn-padding-horizontal}
+      ),
+    'opacity': var(--btn-widget-disabled-opacity, 0.5),
+    'icon-padding': var(
+        --btn-widget-icon-padding,
+        #{variables.$btn-padding-with-icon}
+      )
   )
 );
 
@@ -418,6 +484,10 @@ $button-colors: (
   text-decoration: none;
   white-space: nowrap;
   width: fit-content;
+
+  &.-widget {
+    border-radius: var(--btn-widget-border-radius, pxtorem(100));
+  }
 
   @each $key, $color in $button-colors {
     &.-#{$key} {

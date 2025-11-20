@@ -203,6 +203,32 @@
     variables.$btn-padding-horizontal-small-ultrus};
   --btn-delete-icon-padding: #{variables.$btn-padding-horizontal-small-ultrus};
 
+  /* widget button */
+  --btn-widget-background: #{palette.$brand-ul-dark-red};
+  --btn-widget-background-hover: #{palette.$ultrus-primary-hover};
+  --btn-widget-background-active: #{palette.$ultrus-primary-pressed};
+  --btn-widget-background-focus: #{palette.$brand-ul-dark-red};
+  --btn-widget-background-disabled: #{palette.$ultrus-disabled-gray};
+  --btn-widget-drop-shadow: #{palette.$ultrus-btn-drop-shadow};
+  --btn-widget-border-color: none;
+  --btn-widget-border-hover: none;
+  --btn-widget-border-active: none;
+  --btn-widget-border-focus: #{pxtorem(1)} solid
+    #{palette.$master-primary-primary-blue-focus};
+  --btn-widget-border-disabled: none;
+  --btn-widget-text-color: #{palette.$brand-ul-white};
+  --btn-widget-text-color-hover: #{palette.$brand-ul-white};
+  --btn-widget-text-color-active: #{palette.$brand-ul-white};
+  --btn-widget-text-color-focus: #{palette.$brand-ul-white};
+  --btn-widget-text-color-disabled: #{palette.$ultrus-disabled-text};
+  --btn-widget-disabled-opacity: 1;
+  --btn-widget-padding-with-icons: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-with-icons-ultrus};
+  --btn-widget-padding-small: #{variables.$btn-padding-vertical-small-ultrus
+    variables.$btn-padding-horizontal-small-ultrus};
+  --btn-widget-icon-padding: #{variables.$btn-padding-horizontal-small-ultrus};
+  --btn-widget-border-radius: #{pxtorem(10)};
+
   /* other button variables */
   --btn-border-radius: #{variables.$border-radius-ultrus};
   --font-weight: #{variables.$font-weight-ultrus};
@@ -296,7 +322,7 @@
   --lozenge-white: #{palette.$brand-ul-white};
   --lozenge-white-color: #{palette.$brand-ul-black};
   --lozenge-white-border: #{pxtorem(1) solid palette.$brand-ul-black};
-  
+
   /* switch */
   --switch-active-color: #{palette.$ultrus-moss};
   --switch-active-hover-color: #{palette.$ultrus-switch-hover-color};

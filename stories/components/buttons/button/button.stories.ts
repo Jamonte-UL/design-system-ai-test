@@ -19,7 +19,8 @@ const meta = {
       'tertiary',
       'alternative',
       'save',
-      'delete'
+      'delete',
+      'widget'
     ];
 
     const renderButtons = (variations, overrides, chipRenderer) => {
@@ -95,7 +96,8 @@ const meta = {
           tertiary: 'Tertiary',
           alternative: 'Alternative',
           save: 'Save',
-          delete: 'Delete'
+          delete: 'Delete',
+          widget: 'Widget'
         }
       },
       options: [
@@ -104,7 +106,8 @@ const meta = {
         'tertiary',
         'alternative',
         'save',
-        'delete'
+        'delete',
+        'widget'
       ]
     }
   }

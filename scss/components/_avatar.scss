@@ -119,4 +119,9 @@ $avatar-sizes: (
     ) !important;
     color: var(--avatar-team-8-text, #{palette.$brand-ul-black}) !important;
   }
+
+  &.-widget {
+    background-color: var(--avatar-widget, #{palette.$brand-ul-red}) !important;
+    color: var(--avatar-widget-text, #{palette.$brand-ul-black}) !important;
+  }
 }

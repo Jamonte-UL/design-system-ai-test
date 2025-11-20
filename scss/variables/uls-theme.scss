@@ -201,6 +201,32 @@
     variables.$btn-padding-horizontal};
   --btn-delete-icon-padding: #{variables.$btn-padding-with-icon};
 
+  /* widget button */
+  --btn-widget-background: #{palette.$master-danger-danger-red};
+  --btn-widget-background-hover: #{palette.$master-danger-danger-red-hover};
+  --btn-widget-background-active: #{palette.$master-danger-danger-red-pressed};
+  --btn-widget-background-focus: #{palette.$master-danger-danger-red};
+  --btn-widget-background-disabled: #{palette.$master-danger-danger-red};
+  --btn-widget-drop-shadow: #{palette.$master-btn-drop-shadow};
+  --btn-widget-border-color: none;
+  --btn-widget-border-hover: none;
+  --btn-widget-border-active: none;
+  --btn-widget-border-focus: #{pxtorem(1)} solid
+    #{palette.$master-primary-primary-blue-focus};
+  --btn-widget-border-disabled: none;
+  --btn-widget-text-color: #{palette.$brand-ul-white};
+  --btn-widget-text-color-hover: #{palette.$brand-ul-white};
+  --btn-widget-text-color-active: #{palette.$brand-ul-white};
+  --btn-widget-text-color-focus: #{palette.$brand-ul-white};
+  --btn-widget-text-color-disabled: #{palette.$brand-ul-white};
+  --btn-widget-disabled-opacity: 0.5;
+  --btn-widget-padding-with-icons: #{variables.$btn-padding-vertical
+    variables.$btn-padding-horizontal};
+  --btn-widget-padding-small: #{variables.$btn-padding-vertical
+    variables.$btn-padding-horizontal};
+  --btn-widget-icon-padding: #{variables.$btn-padding-with-icon};
+  --btn-widget-border-radius: #{pxtorem(100)};
+
   /* other button variables */
   --btn-border-radius: #{variables.$border-radius};
   --font-weight: #{variables.$font-weight};

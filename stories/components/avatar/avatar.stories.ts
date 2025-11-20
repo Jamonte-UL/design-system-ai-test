@@ -51,7 +51,8 @@ const meta = {
         '-initials-5',
         '-initials-6',
         '-initials-7',
-        '-initials-8'
+        '-initials-8',
+        '-widget'
       ]
     },
     isAvatarImageVisible: {
