@@ -1,6 +1,6 @@
 {
   "name": "@underwriters-labs/design-system",
-  "version": "3.14.0",
+  "version": "3.15.0",
   "description": "UL design system",
   "main": "index.css",
   "scripts": {

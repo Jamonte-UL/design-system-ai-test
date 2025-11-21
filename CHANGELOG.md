@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.15.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.14.0...design-system-v3.15.0) (2025-11-20)
+
+
+### Features
+
+* **button/avatar:** added new styles for widget ([#208](https://github.com/Underwriters-Labs/design-system/issues/208)) ([1f85977](https://github.com/Underwriters-Labs/design-system/commit/1f85977744672c8c12eb50de24ca25f5967f2a36))
+
 ## [3.14.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.13.0...design-system-v3.14.0) (2025-10-13)
 
 
