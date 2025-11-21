@@ -487,6 +487,7 @@ $button-colors: (
 
   &.-widget {
     border-radius: var(--btn-widget-border-radius, pxtorem(100));
+    font-size: var(--btn-widget-font-size, #{pxtorem(14)});
   }
 
   @each $key, $color in $button-colors {

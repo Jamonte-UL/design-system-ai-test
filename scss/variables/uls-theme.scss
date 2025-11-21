@@ -226,6 +226,7 @@
     variables.$btn-padding-horizontal};
   --btn-widget-icon-padding: #{variables.$btn-padding-with-icon};
   --btn-widget-border-radius: #{pxtorem(100)};
+  --btn-widget-font-size: #{pxtorem(14)};
 
   /* other button variables */
   --btn-border-radius: #{variables.$border-radius};
