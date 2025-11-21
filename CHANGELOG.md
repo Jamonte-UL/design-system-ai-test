@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.15.1](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.15.0...design-system-v3.15.1) (2025-11-21)
+
+
+### Bug Fixes
+
+* **button:** font size for uls widget button ([#210](https://github.com/Underwriters-Labs/design-system/issues/210)) ([c050328](https://github.com/Underwriters-Labs/design-system/commit/c050328076f519a639577bc374fe1b88402d99aa))
+
 ## [3.15.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.14.0...design-system-v3.15.0) (2025-11-20)
 
 
