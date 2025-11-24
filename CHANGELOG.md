@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.15.2](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.15.1...design-system-v3.15.2) (2025-11-24)
+
+
+### Bug Fixes
+
+* **label:** add line height to label ([#212](https://github.com/Underwriters-Labs/design-system/issues/212)) ([e19215e](https://github.com/Underwriters-Labs/design-system/commit/e19215e4bb92b5a19b4441aeb5962a9f8d8e16ea))
+
 ## [3.15.1](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.15.0...design-system-v3.15.1) (2025-11-21)
 
 
