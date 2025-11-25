@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.16.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.15.2...design-system-v3.16.0) (2025-11-25)
+
+
+### Features
+
+* **avatar:** add avatar variables to theme files ([#214](https://github.com/Underwriters-Labs/design-system/issues/214)) ([dda0289](https://github.com/Underwriters-Labs/design-system/commit/dda02899047c1ff41592bf2e84ad327f57e8815c))
+
 ## [3.15.2](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.15.1...design-system-v3.15.2) (2025-11-24)
 
 
