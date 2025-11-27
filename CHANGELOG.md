@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.16.2](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.16.1...design-system-v3.16.2) (2025-11-27)
+
+
+### Bug Fixes
+
+* **progress:** typo in pxtorem function ([#218](https://github.com/Underwriters-Labs/design-system/issues/218)) ([c531a5d](https://github.com/Underwriters-Labs/design-system/commit/c531a5d17f102204cbd2940dd5c8dcbbb7667106))
+
 ## [3.16.1](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.16.0...design-system-v3.16.1) (2025-11-27)
 
 
