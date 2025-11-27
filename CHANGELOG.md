@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.16.1](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.16.0...design-system-v3.16.1) (2025-11-27)
+
+
+### Bug Fixes
+
+* **button:** use correct colours for button ([#216](https://github.com/Underwriters-Labs/design-system/issues/216)) ([ed48fc1](https://github.com/Underwriters-Labs/design-system/commit/ed48fc1f85d2da67dcd93e7e6f988dc454858109))
+
 ## [3.16.0](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.15.2...design-system-v3.16.0) (2025-11-25)
 
 
