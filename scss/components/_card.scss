@@ -1,5 +1,6 @@
 @use '../variables/palette';
 @use '../variables/variables';
+@use '../functions/px-to-rem' as *;
 
 .#{variables.$prefix}card {
   background-color: palette.$brand-ul-white;

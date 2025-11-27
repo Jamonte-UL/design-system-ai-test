@@ -204,11 +204,11 @@
   --btn-delete-icon-padding: #{variables.$btn-padding-with-icon};
 
   /* widget button */
-  --btn-widget-background: #{palette.$master-danger-danger-red};
-  --btn-widget-background-hover: #{palette.$master-danger-danger-red-hover};
-  --btn-widget-background-active: #{palette.$master-danger-danger-red-pressed};
-  --btn-widget-background-focus: #{palette.$master-danger-danger-red};
-  --btn-widget-background-disabled: #{palette.$master-danger-danger-red};
+  --btn-widget-background: #{palette.$brand-ul-red};
+  --btn-widget-background-hover: #{palette.$master-widget-hover};
+  --btn-widget-background-active: #{palette.$master-widget-active};
+  --btn-widget-background-focus: #{palette.$brand-ul-red};
+  --btn-widget-background-disabled: #{palette.$master-widget-disabled};
   --btn-widget-drop-shadow: #{palette.$master-btn-drop-shadow};
   --btn-widget-border-color: none;
   --btn-widget-border-hover: none;
