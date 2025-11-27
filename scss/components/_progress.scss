@@ -22,7 +22,7 @@
   progress,
   progress[value] {
     appearance: none;
-    background: none; 
+    background: none;
     background: palette.$neutral-neutral-gray-70;
     border: none;
     border-radius: pxtorem(100);
@@ -31,17 +31,23 @@
     width: 100%;
 
     &::-moz-progress-bar {
-      background: var(--progress-bar-background-colour, #{palette.$master-primary-primary-blue-focus});
+      background: var(
+        --progress-bar-background-colour,
+        #{palette.$master-primary-primary-blue-focus}
+      );
       border-radius: pxtorem(100);
     }
 
     &::-webkit-progress-bar {
       background: palette.$neutral-neutral-gray-70;
-      border-radius: pxtorem(100); 
+      border-radius: pxtorem(100);
     }
 
     &::-webkit-progress-value {
-      background: var(--progress-bar-background-colour, #{palette.$master-primary-primary-blue-focus});
+      background: var(
+        --progress-bar-background-colour,
+        #{palette.$master-primary-primary-blue-focus}
+      );
       border-radius: pxtorem(100);
     }
   }
@@ -50,12 +56,15 @@
     background-color: palette.$neutral-neutral-gray-70;
     border-radius: pxtorem(100);
     clip-path: inset(0);
-    height: pxtrorem(4);
+    height: pxtorem(4);
     overflow: hidden;
 
     &::before {
       animation: indeterminate 1s ease-out infinite;
-      background-color: var(--progress-bar-background-colour, #{palette.$master-primary-primary-blue-focus});
+      background-color: var(
+        --progress-bar-background-colour,
+        #{palette.$master-primary-primary-blue-focus}
+      );
       border-radius: pxtorem(100);
       content: '';
       height: pxtorem(4);
@@ -69,12 +78,12 @@
         left: -30%;
         right: 0%;
       }
-    
+
       25% {
         left: 0%;
         right: 30%;
       }
-    
+
       50% {
         left: 30%;
         right: 60%;
