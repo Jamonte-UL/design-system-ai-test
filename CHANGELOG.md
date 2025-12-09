@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.16.4](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.16.3...design-system-v3.16.4) (2025-12-09)
+
+
+### Bug Fixes
+
+* **button/avatar:** font-size/weight tweaks ([#223](https://github.com/Underwriters-Labs/design-system/issues/223)) ([0c1351f](https://github.com/Underwriters-Labs/design-system/commit/0c1351f00f8732892ca1950950f0db09f3261d43))
+
 ## [3.16.3](https://github.com/Underwriters-Labs/design-system/compare/design-system-v3.16.2...design-system-v3.16.3) (2025-11-28)
 
 
