@@ -123,5 +123,13 @@ $avatar-sizes: (
   &.-widget {
     background-color: var(--avatar-widget, #{palette.$brand-ul-red}) !important;
     color: var(--avatar-widget-text, #{palette.$brand-ul-black}) !important;
+    font-family: var(
+      --app-font-family,
+      'Poppins',
+      'Arial',
+      sans-serif
+    ) !important;
+    font-size: var(--avatar-widget-font-size, pxtorem(12)) !important;
+    font-weight: var(--avatar-widget-font-weight, 400) !important;
   }
 }

@@ -32,6 +32,8 @@
   --avatar-team-8-text: #{palette.$brand-ul-white};
   --avatar-widget: #{palette.$ultrus-default-background};
   --avatar-widget-text: #{palette.$brand-ul-white};
+  --avatar-widget-font-weight: 400;
+  --avatar-widget-font-size: #{pxtorem(12)};
 
   /* badge */
   --badge-warning-background-color: #{palette.$ultrus-orange};
@@ -230,6 +232,8 @@
     variables.$btn-padding-horizontal-small-ultrus};
   --btn-widget-icon-padding: #{variables.$btn-padding-horizontal-small-ultrus};
   --btn-widget-border-radius: #{pxtorem(10)};
+  --btn-widget-font-size: #{pxtorem(12)};
+  --btn-widget-font-weight: 500;
 
   /* other button variables */
   --btn-border-radius: #{variables.$border-radius-ultrus};

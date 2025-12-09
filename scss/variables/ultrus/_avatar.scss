@@ -1,4 +1,5 @@
 @use '../palette';
+@use '../../functions/px-to-rem' as *;
 
 .ultrus {
   --avatar-team: #{palette.$neutral-neutral-gray-70};
@@ -22,4 +23,6 @@
   --avatar-team-8-text: #{palette.$brand-ul-white};
   --avatar-widget: #{palette.$ultrus-default-background};
   --avatar-widget-text: #{palette.$brand-ul-white};
+  --avatar-widget-font-weight: 400;
+  --avatar-widget-font-size: #{pxtorem(12)};
 }

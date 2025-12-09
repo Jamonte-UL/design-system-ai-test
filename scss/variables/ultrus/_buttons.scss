@@ -182,6 +182,8 @@
     variables.$btn-padding-horizontal-small-ultrus};
   --btn-widget-icon-padding: #{variables.$btn-padding-horizontal-small-ultrus};
   --btn-widget-border-radius: #{pxtorem(10)};
+  --btn-widget-font-size: #{pxtorem(12)};
+  --btn-widget-font-weight: 500;
 
   /* other button variables */
   --btn-border-radius: #{variables.$border-radius-ultrus};

@@ -33,6 +33,8 @@
   --avatar-team-8-text: #{palette.$brand-ul-black};
   --avatar-widget: #{palette.$brand-ul-red};
   --avatar-widget-text: #{palette.$brand-ul-white};
+  --avatar-widget-font-weight: 700;
+  --avatar-widget-font-size: #{pxtorem(14)};
 
   /* badge */
   --badge-warning-background-color: #{palette.$master-warning-warning-orange-light-1};
@@ -229,6 +231,7 @@
   --btn-widget-icon-padding: #{variables.$btn-padding-with-icon};
   --btn-widget-border-radius: #{pxtorem(100)};
   --btn-widget-font-size: #{pxtorem(14)};
+  --btn-widget-font-weight: 600;
 
   /* other button variables */
   --btn-border-radius: #{variables.$border-radius};

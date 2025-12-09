@@ -487,7 +487,11 @@ $button-colors: (
 
   &.-widget {
     border-radius: var(--btn-widget-border-radius, pxtorem(100));
+    font-family: var(--app-font-family, 'Poppins', 'Arial', sans-serif);
     font-size: var(--btn-widget-font-size, #{pxtorem(14)});
+    font-weight: var(--btn-widget-font-weight, #{variables.$font-weight});
+    line-height: pxtorem(16);
+    min-height: 0;
   }
 
   @each $key, $color in $button-colors {
